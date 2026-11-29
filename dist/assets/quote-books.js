@@ -9088,7 +9088,7 @@ window.FN_QUOTE_BOOKS = [
    },
    {
     "type": "note",
-    "text": "Anna Akhmatova, 1911. The published English versions (Andrey Kneller, Judith Hemschemeyer and others) are still under copyright, so the English here is Claude's, line by line; Kneller's rhymed translation is linked below."
+    "text": "Anna Akhmatova, 1911. English by Andrey Kneller."
    },
    {
     "type": "table",
@@ -9099,13 +9099,13 @@ window.FN_QUOTE_BOOKS = [
     "rows": [
      [
       "Я живу, как кукушка в часах,\nНе завидую птицам в лесах.\nЗаведут — и кукую.\nЗнаешь, долю такую\nЛишь врагу\nПожелать я могу.",
-      "I live like the cuckoo in a clock,\nI don’t envy the birds in the woods.\nThey wind me up, and I cuckoo.\nYou know, a fate like this\nOnly on an enemy\nCould I wish."
+      "I live, like a cuckoo in a clock,\nI don’t resent the forest flock.\nWind me — and I sing each time.\nSuch a fate as mine,\nYou know,\nI could only wish my foe."
      ]
     ]
    },
    {
     "type": "note",
-    "text": "English translation by Claude, line by line."
+    "text": "Translated by Andrey Kneller, with his permission."
    },
    {
     "type": "link",
@@ -14458,7 +14458,7 @@ window.FN_POEMS = [
     "lang": "en",
     "label": "English",
     "stanzas": [
-     "I live like the cuckoo in a clock,\nI don’t envy the birds in the woods.\nThey wind me up, and I cuckoo.\nYou know, a fate like this\nOnly on an enemy\nCould I wish."
+     "I live, like a cuckoo in a clock,\nI don’t resent the forest flock.\nWind me — and I sing each time.\nSuch a fate as mine,\nYou know,\nI could only wish my foe."
     ]
    }
   ]
