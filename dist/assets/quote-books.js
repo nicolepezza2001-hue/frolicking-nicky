@@ -9104,6 +9104,10 @@ window.FN_QUOTE_BOOKS = [
     ]
    },
    {
+    "type": "note",
+    "text": "English translation by Claude, line by line."
+   },
+   {
     "type": "link",
     "text": "Andrey Kneller's translation, on Ruverses",
     "href": "https://ruverses.com/anna-akhmatova/i-live-like-a-cuckoo-in-a-clock/4771/"
