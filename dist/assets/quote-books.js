@@ -9076,6 +9076,41 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
+  "id": "quote-akhmatova",
+  "title": "Я живу, как кукушка в часах",
+  "author": "Anna Akhmatova",
+  "genre": "Poetry",
+  "kicker": "Anna Akhmatova · Poetry",
+  "blocks": [
+   {
+    "type": "heading",
+    "text": "The whole poem"
+   },
+   {
+    "type": "note",
+    "text": "Anna Akhmatova, 1911. The published English versions (Andrey Kneller, Judith Hemschemeyer and others) are still under copyright, so the English here is Claude's, line by line; Kneller's rhymed translation is linked below."
+   },
+   {
+    "type": "table",
+    "head": [
+     "Русский",
+     "English"
+    ],
+    "rows": [
+     [
+      "Я живу, как кукушка в часах,\nНе завидую птицам в лесах.\nЗаведут — и кукую.\nЗнаешь, долю такую\nЛишь врагу\nПожелать я могу.",
+      "I live like the cuckoo in a clock,\nI don’t envy the birds in the woods.\nThey wind me up, and I cuckoo.\nYou know, a fate like this\nOnly on an enemy\nCould I wish."
+     ]
+    ]
+   },
+   {
+    "type": "link",
+    "text": "Andrey Kneller's translation, on Ruverses",
+    "href": "https://ruverses.com/anna-akhmatova/i-live-like-a-cuckoo-in-a-clock/4771/"
+   }
+  ]
+ },
+ {
   "id": "quote-agamemnon",
   "title": "Agamemnon",
   "author": "Seneca",
@@ -14397,6 +14432,29 @@ window.FN_POEMS = [
     "stanzas": [
      "Ночь, улица, фонарь, аптека,\nБессмысленный и тусклый свет.\nЖиви ещё хоть четверть века —\nВсё будет так. Исхода нет.",
      "Умрёшь — начнёшь опять сначала\nИ повторится всё, как встарь:\nНочь, ледяная рябь канала,\nАптека, улица, фонарь."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "akhmatova-cuckoo",
+  "book": "quote-akhmatova",
+  "title": "Я живу, как кукушка в часах",
+  "author": "Anna Akhmatova",
+  "heading": "The whole poem",
+  "versions": [
+   {
+    "lang": "ru",
+    "label": "Русский",
+    "stanzas": [
+     "Я живу, как кукушка в часах,\nНе завидую птицам в лесах.\nЗаведут — и кукую.\nЗнаешь, долю такую\nЛишь врагу\nПожелать я могу."
+    ]
+   },
+   {
+    "lang": "en",
+    "label": "English",
+    "stanzas": [
+     "I live like the cuckoo in a clock,\nI don’t envy the birds in the woods.\nThey wind me up, and I cuckoo.\nYou know, a fate like this\nOnly on an enemy\nCould I wish."
     ]
    }
   ]

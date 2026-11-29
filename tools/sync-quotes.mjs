@@ -218,7 +218,8 @@ const ON_PAGE = ['en', 'it', 'ru'];
 for (const [, poem] of poems) {
   const shown = poem.versions.filter(v => ON_PAGE.includes(v.lang));
   books[poem.book]?.blocks.push({ type: 'heading', text: poem.heading }, { type: 'note', text: poem.note },
-    { type: 'table', head: shown.map(v => v.label), rows: shown[0].stanzas.map((_, i) => shown.map(v => v.stanzas[i])) });
+    { type: 'table', head: shown.map(v => v.label), rows: shown[0].stanzas.map((_, i) => shown.map(v => v.stanzas[i])) },
+    ...(poem.links || []).map(l => ({ type: 'link', text: l.text, href: l.href })));
 }
 
 const sortTitle = t => t.replace(/^(?:(?:the|an?|il|lo|la|le|les|gli|i)\s+|l[’'])/i, ''); // "The Prophet" under P, "L’ombra" under O
