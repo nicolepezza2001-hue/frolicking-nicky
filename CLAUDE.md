@@ -229,8 +229,8 @@ a separate Europe close-up, the map legend or the trip buttons under the map on 
   **Examples go on the left** (Nicky, Nov 2026): example sentences, alternatives, synonyms and any French/Russian
   belong in `word`; `en` holds only the English meaning (short labels like "slang" are fine), so hiding one side never
   gives the answer away. Correct a seed already in her list by keeping its old wording in `was`.
-- **Irregular verbs** (`#french-verbs`, `assets/french-verbs.js`; Nicky asked for it): a French path step before Vocabulary. 31
-  irregular verbs, each a drop-down with its tables (présent, passé composé, imparfait, futur, conditionnel, subjonctif,
+- **Irregular verbs** (`#french-verbs`, `assets/french-verbs.js`; Nicky asked for it): a French path step before Vocabulary. 32
+  irregular verbs (the last, se plaindre, pronominal: its forms carry me/te/se, typed with it), each a drop-down with its tables (présent, passé composé, imparfait, futur, conditionnel, subjonctif,
   passé simple), built from a few forms per verb (`VERBS`, `SUBJ`). "Test yourself": pick tenses, then one form at a time,
   a whole tense to fill in, or "The ones I miss"; accents are gently corrected ("mind the accent"), a typed pronoun or
   agreement doesn't matter. Misses live in `fn-study-verbs-v1` (synced), come up more often and show on Today.
