@@ -4,11 +4,12 @@
    (today.js); they live in fn-study-verbs-v1, synced with the other study keys (study-sync.js).
    The tables are built from a few forms per verb: the six present forms, the past participle and auxiliary, the future
    stem, the passé simple stem and type; the imparfait comes from "nous", the subjunctive from "ils" and "nous", except
-   where a verb has its own (SUBJ). */
+   where a verb has its own (SUBJ). A pronominal verb (a 1 in the last field, e.g. se plaindre) carries its own pronoun in
+   every form (me plains, nous nous plaignons, me suis plaint(e)), so it is learned and typed with it. */
 (() => {
   const main = document.querySelector('.fn-study-main'); if (!main) return;
 
-  // [infinitive, English, présent ×6, participle, être?, future stem, passé simple stem + type (i, u, in, a)]
+  // [infinitive, English, présent ×6, participle, être?, future stem, passé simple stem + type (i, u, in, a), pronominal?]
   const VERBS = [
     ['être', 'to be', 'suis es est sommes êtes sont', 'été', 0, 'ser', 'f u'],
     ['avoir', 'to have', 'ai as a avons avez ont', 'eu', 0, 'aur', 'e u'],
@@ -40,7 +41,8 @@
     ['naître', 'to be born', 'nais nais naît naissons naissez naissent', 'né', 1, 'naîtr', 'naqu i'],
     ['suivre', 'to follow', 'suis suis suit suivons suivez suivent', 'suivi', 0, 'suivr', 'suiv i'],
     ['conduire', 'to drive', 'conduis conduis conduit conduisons conduisez conduisent', 'conduit', 0, 'conduir', 'conduis i'],
-    ['envoyer', 'to send', 'envoie envoies envoie envoyons envoyez envoient', 'envoyé', 0, 'enverr', 'envoy a']
+    ['envoyer', 'to send', 'envoie envoies envoie envoyons envoyez envoient', 'envoyé', 0, 'enverr', 'envoy a'],
+    ['se plaindre', 'to complain', 'plains plains plaint plaignons plaignez plaignent', 'plaint', 1, 'plaindr', 'plaign i', 1]
   ];
   const SUBJ = {
     être: 'sois sois soit soyons soyez soient', avoir: 'aie aies ait ayons ayez aient',
@@ -57,7 +59,14 @@
   const PS = { i: 's s t ^mes ^tes rent', u: 's s t ^mes ^tes rent', in: 's s t ^mes ^tes rent', a: 'ai as a âmes âtes èrent' };
   const HAT = { i: 'î', u: 'û', in: 'în' };
 
+  // A pronominal verb's own pronoun, elided before a vowel or mute h: me plains, m’ennuie
+  const REFL = ['me', 'te', 'se', 'nous', 'vous', 'se'];
+  const reflexive = (list, i0 = 0) => list.map((f, i) => { const r = REFL[i0 + i]; return /^[aeéèêiîoôuh]/i.test(f) && r.length === 2 ? r[0] + '’' + f : r + ' ' + f; });
   const forms = v => {
+    const t = simpleForms(v); if (!v[7]) return t;
+    Object.keys(t).forEach(k => { t[k] = reflexive(t[k]); }); return t;
+  };
+  const simpleForms = v => {
     const [inf, , pres, pp, etre, fut, ps] = v, p = pres.split(' ');
     const imp = inf === 'être' ? 'ét' : p[3].slice(0, -3);
     const ils = p[5].slice(0, -3), subj = SUBJ[inf] ? SUBJ[inf].split(' ') : [...end(ils, 'e es e'), imp + 'ions', imp + 'iez', ils + 'ent'];
@@ -87,18 +96,19 @@
   const chosen = () => saved.tenses || ['present', 'pc', 'imparfait', 'futur', 'conditionnel', 'subjonctif'];
 
   // Answers: case, apostrophes, a typed pronoun or "que" and the (e)/(s) of agreement don't matter; accents do, gently
-  const bare = t => t.toLowerCase().replace(/[’']/g, '’').replace(/\s+/g, ' ').trim()
-    .replace(/^qu(e |’)/, '').replace(/^(je |j’|tu |il |elle |on |nous |vous |ils |elles )/, '').trim();
+  // (With "nous nous plaignons" the first "nous" may be typed or not, so the answer is tried with and without it.)
+  const clean = t => t.toLowerCase().replace(/[’']/g, '’').replace(/\s+/g, ' ').trim().replace(/^qu(e |’)/, '');
+  const bare = t => clean(t).replace(/^(je |j’|tu |il |elle |on |nous |vous |ils |elles )/, '').trim();
   const flat = t => t.normalize('NFD').replace(/[̀-ͯ]/g, '');
   const answers = form => {
     const m = form.match(/^(.*)\(e\)(\(?s\)?)?$/); if (!m) return [form];
     return m[2] ? [m[1] + 's', m[1] + 'es'] : [m[1], m[1] + 'e'];
   };
   const judge = (typed, form) => {
-    const t = bare(typed); if (!t) return 0;
+    const ts = [...new Set([bare(typed), clean(typed)])]; if (!ts[0]) return 0;
     const ok = answers(form);
-    if (ok.includes(t)) return 2;
-    return ok.some(a => flat(a) === flat(t)) ? 1 : 0; // 1: right but for an accent
+    if (ts.some(t => ok.includes(t))) return 2;
+    return ts.some(t => ok.some(a => flat(a) === flat(t))) ? 1 : 0; // 1: right but for an accent
   };
 
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
