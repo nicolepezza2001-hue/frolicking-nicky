@@ -1186,6 +1186,59 @@ window.FN_FRENCH_LESSONS = [
       },
       {
         "type": "heading",
+        "text": "Stressing a pronoun: moi je, toi tu"
+      },
+      {
+        "type": "note",
+        "text": "Si toi tu sais pas, alors moi non plus. = If YOU don’t know, then neither do I."
+      },
+      {
+        "type": "note",
+        "text": "Si toi tu viens pas, moi je serai pas là. = If YOU’RE not coming, I won’t be there either."
+      },
+      {
+        "type": "note",
+        "text": "French can’t put weight on a little word like je or tu, so in speech it adds the stressed pronoun (le pronom tonique) in front: toi tu = YOU (as opposed to someone else). It marks a contrast between two people, or simply insists."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Stressed + subject",
+          "Example",
+          "English"
+        ],
+        "rows": [
+          ["moi je", "Moi, je reste ici.", "I’m staying here (whatever you do)."],
+          ["toi tu", "Toi, tu exagères !", "You’re going too far!"],
+          ["lui il", "Lui, il comprend rien.", "He doesn’t understand a thing."],
+          ["elle elle", "Elle, elle est toujours en retard.", "She’s always late."],
+          ["nous on", "Nous, on part demain.", "We’re leaving tomorrow."],
+          ["vous vous", "Vous, vous êtes français ?", "Are YOU French?"],
+          ["eux ils, elles elles", "Eux, ils s’en fichent.", "They don’t care."]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "Nous on is the everyday spoken form; nous nous sounds bookish. The stressed pronoun can also go at the end: Je sais pas, moi. Tu exagères, toi !"
+      },
+      {
+        "type": "note",
+        "text": "With no verb after it, the stressed pronoun stands alone: Moi non plus (me neither), Moi aussi (me too), Et toi ? (what about you?), Pas moi (not me), C’est lui ! (it’s him!)."
+      },
+      {
+        "type": "note",
+        "text": "Two people at once: Toi et moi, on y va. Lui et sa sœur, ils se parlent plus."
+      },
+      {
+        "type": "note",
+        "text": "Mind the trap: never moi aussi after a negative. Je l’aime pas. Moi non plus. (Moi aussi would mean you DO like it.)"
+      },
+      {
+        "type": "note",
+        "text": "In writing it is fine too, just a little less common: Moi, je pense que… opens a personal opinion."
+      },
+      {
+        "type": "heading",
         "text": "Set phrases"
       },
       {
@@ -3813,5 +3866,10 @@ window.FN_FRENCH_VOCAB = [
   "id": "fr-95",
   "word": "une preuve (les preuves)",
   "en": "proof, evidence"
+  },
+  {
+  "id": "fr-96",
+  "word": "moi non plus (Si toi tu sais pas, alors moi non plus.)",
+  "en": "me neither"
   }
 ];

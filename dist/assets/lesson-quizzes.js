@@ -194,7 +194,14 @@ window.FN_LESSON_QUIZZES = {
     ['lol, in a French text', 'mdr'],
     ['That sucks.', 'Ça craint'],
     ['to get it, to understand (slang)', 'piger'],
-    ['a car (slang)', 'une bagnole / une caisse / bagnole / caisse']
+    ['a car (slang)', 'une bagnole / une caisse / bagnole / caisse'],
+    ['If YOU don’t know, then neither do I. (spoken)', 'Si toi tu sais pas, alors moi non plus / Si toi tu ne sais pas, alors moi non plus'],
+    ['If YOU’RE not coming, I won’t be there either. (spoken)', 'Si toi tu viens pas, moi je serai pas là / Si toi tu ne viens pas, moi je ne serai pas là'],
+    ['Me neither.', 'Moi non plus'],
+    ['Stressed form for nous in speech: nous …', 'on / nous on'],
+    ['He doesn’t understand a thing (stress HE, spoken).', 'Lui, il comprend rien / Lui il comprend rien / Lui, il ne comprend rien'],
+    ['Stressed pronoun + subject for they (men)', 'eux ils / eux, ils'],
+    ['I don’t like it. – Me neither. (Je l’aime pas. – …)', 'Moi non plus']
   ],
   // French: her class notes
   'french-past-lessons': [
