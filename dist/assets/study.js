@@ -119,6 +119,7 @@
         ['Le discours indirect', 'Reporting what someone said.'],
         ['Les connecteurs', 'Linking ideas when you speak and write.'],
         ['Slang and spoken French', 'Verlan, argot and how people really talk.'],
+        ['This, that and the whole', 'Ce, cette, celui-ci, ça, tout le.'],
         ['Past lessons', 'Class notes, newest first.']
       ],
       shelf: [
@@ -265,6 +266,11 @@
   if (!state.moved.frSlang) {
     if (state.done['french:16']) { state.done['french:17'] = true; delete state.done['french:16']; }
     state.moved.frSlang = 1; save();
+  }
+  // And for "This, that and the whole", French step 18: Past lessons moves down one again (once)
+  if (!state.moved.frDemonstratives) {
+    if (state.done['french:17']) { state.done['french:18'] = true; delete state.done['french:17']; }
+    state.moved.frDemonstratives = 1; save();
   }
   // And for "Alexander Blok", Silver Age step 3 (lesson 3): the steps after Symbolism move down one (once)
   if (!state.moved.saBlok) {
