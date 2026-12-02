@@ -306,6 +306,22 @@
     .concat((state.extra[t.id] || []).map(s => ({ key: `${t.id}:x${s.id}`, title: s.text, note: '', extra: s.id })));
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
+  // The study is one page that stays open for days: when Nicky comes back to it (or moves between topics, at most every
+  // 5 minutes) it checks whether a newer version was published and, if so, reloads at the same spot.
+  let lastCheck = Date.now();
+  const scriptsOf = html => (html.match(/<script src="[^"]+"/g) || []).join('|');
+  const mineNow = () => [...document.querySelectorAll('script[src]')].map(x => '<script src="' + x.getAttribute('src') + '"').join('|');
+  const checkFresh = async () => {
+    if (Date.now() - lastCheck < 5 * 60 * 1000 || !navigator.onLine) return; lastCheck = Date.now();
+    try {
+      const res = await fetch(location.pathname, { cache: 'no-store' }); if (!res.ok) return;
+      const theirs = scriptsOf(await res.text());
+      if (theirs && theirs !== mineNow() && !document.querySelector('.fn-lesson-editor:not([hidden]), dialog[open]')) location.reload();
+    } catch (_) {}
+  };
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') checkFresh(); });
+  window.addEventListener('hashchange', checkFresh);
+
   const root = document.getElementById('fn-study');
   const mine = document.getElementById('fn-study-mine'); // topics Nicky adds, listed on the crystal's page
   if (!root) return;
@@ -599,6 +615,41 @@
       input.value = ''; count(t, counter); input.focus();
     });
     if (!pathless) left.append(list, form);
+    // French: a search box above the path finds topics by title, and words inside their pages (Nicky asked, Dec 2026)
+    if (t.id === 'french' && !pathless) {
+      const plain = v => String(v || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘]/g, "'").toLowerCase();
+      const blockText = b => b.type === 'table' ? [b.head, ...b.rows].map(r => r.join(' · ')).join(' · ') : (b.text || '');
+      const rows = steps(t).map((st, i) => {
+        const lesson = st.href && lessonsOf(t.id).find(l => '#' + l.id === st.href);
+        const parts = lesson ? lesson.blocks.map(blockText).filter(Boolean) : [];
+        return { li: list.children[i], head: plain(st.title + ' ' + (st.note || '')), parts, plainParts: parts.map(plain) };
+      });
+      const find = el('input', 'fn-vocab-search fn-topic-search'); find.type = 'search';
+      find.placeholder = 'Find a topic or a word…'; find.setAttribute('aria-label', 'Find a topic or a word');
+      const none = el('p', 'fn-topic-search-none', 'Nothing found.'); none.hidden = true;
+      find.addEventListener('input', () => {
+        const q = plain(find.value.trim()); let shown = 0;
+        rows.forEach(r => {
+          if (!r.li) return;
+          r.li.querySelector('.fn-topic-hit')?.remove();
+          if (!q) { r.li.hidden = false; return; }
+          let ok = r.head.includes(q);
+          if (!ok) {
+            const k = r.plainParts.findIndex(x => x.includes(q));
+            if (k >= 0) {
+              ok = true; const text = r.parts[k], at = r.plainParts[k].indexOf(q);
+              const from = Math.max(0, at - 40), to = Math.min(text.length, at + q.length + 50);
+              const hit = el('small', 'fn-topic-hit');
+              hit.append((from ? '…' : '') + text.slice(from, at), el('mark', null, text.slice(at, at + q.length)), text.slice(at + q.length, to) + (to < text.length ? '…' : ''));
+              r.li.querySelector('.fn-study-step-text')?.append(hit);
+            }
+          }
+          r.li.hidden = !ok; if (ok) shown++;
+        });
+        none.hidden = !q || shown > 0;
+      });
+      list.before(find); list.after(none);
+    }
 
     const right = el('div');
     if (t.shelf.length) {

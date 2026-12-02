@@ -277,6 +277,11 @@ a separate Europe close-up, the map legend or the trip buttons under the map on 
   bottom, at most once a day, asking her to read a few pages: "Read The Nose", "Not now", "Done, stop reminding me".
   It is the only thing ever shown over the painting, and only until dismissed. Kept in `fn-study-v1` under `remind` (synced).
   A new book = change `reading` (new `id`, so the reminder starts again).
+- **French search** (Nicky asked, Dec 2026): a "Find a topic or a word…" box above the French path filters its steps by title, note
+  or any word inside their pages (accents ignored), showing the matching line under each step.
+- **Fresh versions**: the study stays open for days, so `checkFresh` in `study.js` re-fetches `/hub/` when she returns to the tab
+  or changes topic (at most every 5 min) and reloads if its script list (`?v=` numbers) changed; `sw.js` fetches pages with
+  `cache: 'no-cache'`. (Dec 2026: she twice couldn't see a just-published change.)
 - **Search and Surprise me** (top of Quotes, `assets/quotes.js`): search finds words in every quote, author and book (up to 60
   shown); a result opens its book page at that quote with a soft glow. "Surprise me" opens a random quote the same way.
 - **Read aloud**: a small fine-line speaker beside each poem's and quote's Learn by heart link, in the read step and after
