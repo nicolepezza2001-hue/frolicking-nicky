@@ -245,6 +245,9 @@ a separate Europe close-up, the map legend or the trip buttons under the map on 
 - Every built-in lesson page has **Edit lesson**: it opens the page as text in the same editor (`fnLessonText` in
   `study.js`: # heading, - note, | table rows, [text](url), ![alt](src), [image:id]); the edit is saved on her device
   (`overrides` in `fn-study-lessons-v1`) and shown instead of the original until she presses Restore original.
+  A section added later to a built-in lesson must carry `"added": "<key>"` on each of its blocks: if she has an edited copy,
+  `mergeAdded` in `study.js` writes the new section into it once (before the heading that follows it in the original) and
+  remembers the key in `merged`, so she sees it without losing her edits (Dec 2026: she couldn't see "moi je, toi tu").
 - Highlights follow their words, not their position (`study-annotations.js`): each range keeps its `text` plus a little
   `prefix`/`suffix`, and on every render it is found again in the current text (best context match, then nearest), so
   editing a lesson never shifts them. Words that were deleted keep their highlight saved but hidden. Older highlights
