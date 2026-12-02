@@ -1294,6 +1294,222 @@ window.FN_FRENCH_LESSONS = [
     ]
   },
   {
+    "id": "french-demonstratives",
+    "kicker": "Study notes · French",
+    "title": "This, that and the whole",
+    "blocks": [
+      {
+        "type": "note",
+        "text": "Demonstratives point at something: this, that, these, those, this one, that one. French has three families: adjectives before a noun (ce, cette, ces), pronouns that replace the noun (celui, celle, ceux, celles), and neutral pronouns for a thing or an idea (ça, cela, ceci)."
+      },
+      {
+        "type": "heading",
+        "text": "Before a noun: ce, cet, cette, ces"
+      },
+      {
+        "type": "table",
+        "head": [
+          "",
+          "Masculine",
+          "Feminine"
+        ],
+        "rows": [
+          [
+            "Singular",
+            "ce livre; cet ami, cet hôtel (before a vowel or silent h)",
+            "cette maison, cette amie"
+          ],
+          [
+            "Plural",
+            "ces livres, ces amis",
+            "ces maisons, ces amies"
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "One word does both jobs: ce livre = this book or that book. Context usually decides."
+      },
+      {
+        "type": "note",
+        "text": "To insist, put -ci (here, this) or -là (there, that) on the NOUN: ce livre-ci = this book, ce livre-là = that book, cette robe-ci, ces gens-là."
+      },
+      {
+        "type": "note",
+        "text": "Never cette-ci or ce-là: ce, cet, cette and ces always need a noun after them."
+      },
+      {
+        "type": "note",
+        "text": "Time: ce matin (this morning), ce soir (tonight), cette semaine (this week), cette année (this year); ce jour-là (that day), à ce moment-là (at that moment), cette année-là (that year)."
+      },
+      {
+        "type": "heading",
+        "text": "Without a noun: celui, celle, ceux, celles"
+      },
+      {
+        "type": "table",
+        "head": [
+          "",
+          "Masculine",
+          "Feminine"
+        ],
+        "rows": [
+          [
+            "Singular",
+            "celui",
+            "celle"
+          ],
+          [
+            "Plural",
+            "ceux",
+            "celles"
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "They replace a noun already mentioned, agreeing with it: Quel gâteau ? Celui-ci. (Which cake? This one.) Quelle robe ? Celle-là. (Which dress? That one.)"
+      },
+      {
+        "type": "note",
+        "text": "They can never stand alone. They always need one of three things after them:"
+      },
+      {
+        "type": "note",
+        "text": "1. -ci or -là: celui-ci (this one), celle-là (that one), ceux-ci (these), celles-là (those). In speech -là is far more common, even for “this one”: Je prends celle-là."
+      },
+      {
+        "type": "note",
+        "text": "2. de + noun, for whose: Ce n’est pas mon sac, c’est celui de Marie. (It’s not my bag, it’s Marie’s.) Mes enfants et ceux de ma sœur. (My children and my sister’s.)"
+      },
+      {
+        "type": "note",
+        "text": "3. a relative pronoun (qui, que, dont, où): Celui qui parle est mon frère. (The one who is talking is my brother.) Ceux que j’ai vus. (The ones I saw.) Celle dont je t’ai parlé. (The one I told you about.)"
+      },
+      {
+        "type": "note",
+        "text": "Ceux qui… = those who, people who: Ceux qui veulent venir peuvent venir."
+      },
+      {
+        "type": "note",
+        "text": "Celui-ci… celui-là… = the latter… the former (written French): Pierre et Paul sont arrivés; celui-ci était fatigué (= Paul)."
+      },
+      {
+        "type": "heading",
+        "text": "For a thing or an idea: ça, cela, ceci"
+      },
+      {
+        "type": "note",
+        "text": "ça is the spoken form of cela: Ça me plaît. (I like that.) C’est ça ! (That’s it!) Ça va ? Qu’est-ce que c’est, ça ?"
+      },
+      {
+        "type": "note",
+        "text": "cela is the written, slightly formal version: Cela ne me regarde pas. (That’s none of my business.)"
+      },
+      {
+        "type": "note",
+        "text": "ceci = this, mostly in writing, to announce what comes next: Retenez bien ceci : … (Remember this: …)"
+      },
+      {
+        "type": "note",
+        "text": "ce + être: C’est vrai. Ce sont mes amis. And ce qui / ce que = what: Ce qui m’énerve, c’est… (What annoys me is…) Je comprends ce que tu dis. (I understand what you’re saying.)"
+      },
+      {
+        "type": "heading",
+        "text": "The whole, all, every"
+      },
+      {
+        "type": "table",
+        "head": [
+          "",
+          "Masculine",
+          "Feminine"
+        ],
+        "rows": [
+          [
+            "Singular",
+            "tout le monde, tout le temps",
+            "toute la journée, toute la nuit"
+          ],
+          [
+            "Plural",
+            "tous les jours, tous les deux",
+            "toutes les semaines, toutes les deux"
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "tout le / toute la + noun = the whole: toute la ville (the whole town), tout le film (the whole film)."
+      },
+      {
+        "type": "note",
+        "text": "tous les / toutes les + noun = every, all the: tous les matins (every morning), toutes les filles (all the girls)."
+      },
+      {
+        "type": "note",
+        "text": "entier / entière after the noun = whole, entire, a little stronger: la ville entière, le monde entier, une journée entière."
+      },
+      {
+        "type": "note",
+        "text": "tout ça = all that, the whole thing: Tout ça pour rien ! (All that for nothing!) Tout ce qui… / tout ce que… = everything that: Tout ce que je veux, c’est dormir."
+      },
+      {
+        "type": "note",
+        "text": "Pronunciation: tous on its own as a pronoun sounds the s (Ils sont tous là = tooss); before a noun it doesn’t (tous les jours = too)."
+      },
+      {
+        "type": "heading",
+        "text": "Quick check"
+      },
+      {
+        "type": "table",
+        "head": [
+          "English",
+          "French"
+        ],
+        "rows": [
+          [
+            "this/that book",
+            "ce livre (ce livre-ci / ce livre-là)"
+          ],
+          [
+            "this friend",
+            "cet ami"
+          ],
+          [
+            "this one (fem.)",
+            "celle-ci (spoken: celle-là)"
+          ],
+          [
+            "the ones who",
+            "ceux qui / celles qui"
+          ],
+          [
+            "Marie’s (one)",
+            "celui de Marie / celle de Marie"
+          ],
+          [
+            "that (idea)",
+            "ça / cela"
+          ],
+          [
+            "what (= the thing that)",
+            "ce qui / ce que"
+          ],
+          [
+            "the whole day",
+            "toute la journée"
+          ],
+          [
+            "every day",
+            "tous les jours"
+          ]
+        ]
+      }
+    ]
+  },
+  {
     "id": "french-past-lessons",
     "kicker": "Class notes · French",
     "title": "Past lessons",

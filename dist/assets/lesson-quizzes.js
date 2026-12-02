@@ -203,6 +203,24 @@ window.FN_LESSON_QUIZZES = {
     ['Stressed pronoun + subject for they (men)', 'eux ils / eux, ils'],
     ['I don’t like it. – Me neither. (Je l’aime pas. – …)', 'Moi non plus']
   ],
+  'french-demonstratives': [
+    ['this friend (masc.)', 'cet ami'],
+    ['this house', 'cette maison'],
+    ['these/those books', 'ces livres'],
+    ['that day (in the past)', 'ce jour-là'],
+    ['this morning', 'ce matin'],
+    ['Which dress? This one. (Quelle robe ? …)', 'Celle-ci / Celle-là'],
+    ['It’s not my bag, it’s Marie’s.', 'Ce n’est pas mon sac, c’est celui de Marie / C’est pas mon sac, c’est celui de Marie'],
+    ['The one who is talking is my brother.', 'Celui qui parle est mon frère'],
+    ['those who (people)', 'ceux qui'],
+    ['I like that. (spoken)', 'Ça me plaît'],
+    ['I understand what you’re saying.', 'Je comprends ce que tu dis'],
+    ['the whole day', 'toute la journée'],
+    ['every day', 'tous les jours'],
+    ['the whole world (with entier)', 'le monde entier'],
+    ['All I want is to sleep. (Tout …)', 'Tout ce que je veux, c’est dormir'],
+    ['Is “cette-ci” correct? Give the right word for “this one” (fem.).', 'celle-ci']
+  ],
   // French: her class notes
   'french-past-lessons': [
     ['un remboursement', 'a refund / refund'],
