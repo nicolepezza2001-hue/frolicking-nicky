@@ -751,6 +751,29 @@
   };
   window.fnLessonText = lessonText;
   const edited = id => { try { return JSON.parse(localStorage.getItem('fn-study-lessons-v1'))?.overrides?.[id]; } catch (_) { return null; } };
+  // A section Claude adds later to a built-in lesson carries "added": "<key>" on its blocks. If Nicky has an edited copy of
+  // that lesson, the new section is written into her copy once (before the heading that follows it in the original, else at
+  // the end) and the key remembered in "merged", so her edits stay and deleting the section later sticks.
+  const mergeAdded = original => {
+    let saved; try { saved = JSON.parse(localStorage.getItem('fn-study-lessons-v1')); } catch (_) { return; }
+    const o = saved?.overrides?.[original.id]; if (!o || typeof o.text !== 'string') return;
+    const merged = o.merged || [], keys = [...new Set(original.blocks.map(b => b.added).filter(Boolean))].filter(k => !merged.includes(k));
+    if (!keys.length) return;
+    keys.forEach(key => {
+      const run = original.blocks.filter(b => b.added === key), piece = lessonText.toText({ blocks: run });
+      const lastIndex = original.blocks.lastIndexOf(run[run.length - 1]);
+      const next = original.blocks.slice(lastIndex + 1).find(b => b.type === 'heading' && !b.added);
+      const already = run[0].type === 'heading' && o.text.split('\n').some(l => l.replace(/^#+\s/, '').trim() === run[0].text);
+      if (!already) {
+        const lines = o.text.split('\n'), at = next ? lines.findIndex(l => /^#+\s/.test(l) && l.replace(/^#+\s/, '').trim() === next.text) : -1;
+        if (at >= 0) { lines.splice(at, 0, piece, ''); o.text = lines.join('\n'); }
+        else o.text = o.text.replace(/\s*$/, '') + '\n\n' + piece;
+      }
+      merged.push(key);
+    });
+    o.merged = merged;
+    try { localStorage.setItem('fn-study-lessons-v1', JSON.stringify(saved)); window.fnStudyChanged?.(); } catch (_) {}
+  };
 
   // Readable lesson views use the same hash navigation as the study topics.
   // Silver Age poetry and French (imported from Nicky's notes) share one reading layout.
@@ -774,7 +797,7 @@
     verseDialog.replaceChildren(inner); verseDialog.showModal(); close.focus();
   };
   const renderLesson = (topic, name, lessons, index) => {
-    const original = lessons[index], o = edited(original.id);
+    const original = lessons[index]; mergeAdded(original); const o = edited(original.id);
     const lesson = o ? { ...original, title: o.title || original.title, blocks: lessonText.parse(o.text || ''), images: o.images || {}, originalBlocks: original.blocks } : original;
     const sec = el('article', 'fn-study-view fn-lesson'); sec.id = lesson.id; sec.hidden = true;
     const back = el('a', 'fn-study-back', '← ' + name); back.href = '#' + topic;

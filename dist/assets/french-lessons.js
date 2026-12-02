@@ -1185,22 +1185,27 @@ window.FN_FRENCH_LESSONS = [
         "text": "Cut-down words: un appart, un resto, la fac, le ciné, l’apéro, sympa, d’acc, à plus, à toute (à tout à l’heure)."
       },
       {
+        "added": "stressed-pronouns",
         "type": "heading",
         "text": "Stressing a pronoun: moi je, toi tu"
       },
       {
+        "added": "stressed-pronouns",
         "type": "note",
         "text": "Si toi tu sais pas, alors moi non plus. = If YOU don’t know, then neither do I."
       },
       {
+        "added": "stressed-pronouns",
         "type": "note",
         "text": "Si toi tu viens pas, moi je serai pas là. = If YOU’RE not coming, I won’t be there either."
       },
       {
+        "added": "stressed-pronouns",
         "type": "note",
         "text": "French can’t put weight on a little word like je or tu, so in speech it adds the stressed pronoun (le pronom tonique) in front: toi tu = YOU (as opposed to someone else). It marks a contrast between two people, or simply insists."
       },
       {
+        "added": "stressed-pronouns",
         "type": "table",
         "head": [
           "Stressed + subject",
@@ -1218,22 +1223,27 @@ window.FN_FRENCH_LESSONS = [
         ]
       },
       {
+        "added": "stressed-pronouns",
         "type": "note",
         "text": "Nous on is the everyday spoken form; nous nous sounds bookish. The stressed pronoun can also go at the end: Je sais pas, moi. Tu exagères, toi !"
       },
       {
+        "added": "stressed-pronouns",
         "type": "note",
         "text": "With no verb after it, the stressed pronoun stands alone: Moi non plus (me neither), Moi aussi (me too), Et toi ? (what about you?), Pas moi (not me), C’est lui ! (it’s him!)."
       },
       {
+        "added": "stressed-pronouns",
         "type": "note",
         "text": "Two people at once: Toi et moi, on y va. Lui et sa sœur, ils se parlent plus."
       },
       {
+        "added": "stressed-pronouns",
         "type": "note",
         "text": "Mind the trap: never moi aussi after a negative. Je l’aime pas. Moi non plus. (Moi aussi would mean you DO like it.)"
       },
       {
+        "added": "stressed-pronouns",
         "type": "note",
         "text": "In writing it is fine too, just a little less common: Moi, je pense que… opens a personal opinion."
       },
