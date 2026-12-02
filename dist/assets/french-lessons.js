@@ -1299,6 +1299,196 @@ window.FN_FRENCH_LESSONS = [
     "title": "Past lessons",
     "blocks": [
       {
+        "added": "class-2-december",
+        "type": "heading",
+        "text": "2 December"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "Il n'y a personne sauf nous = There's nobody here except us"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "L'actualité = The news, current events"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "tremblement de terre = earthquake"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "séisme = earthquake (more formal)"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "effrayant = frightening, scary"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "le lit = the bed"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "Est-ce que tu secoues = Are you shaking (it)?"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "son copain = her/his boyfriend"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "sa copine = his/her girlfriend"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "La terre a commencé à trembler = The ground started to shake"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "Ils ont un peu été endommagés = They were slightly damaged"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "Sauf la pluie = Except the rain"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "l'eau gazeuse = sparkling water"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "Je n'ai pas envie de = I don't feel like"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "J'ai arrêté de fumer = I stopped smoking, I quit smoking"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "effet secondaire = side effect"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "Nausées = Nausea"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "une aiguille = a needle"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "une seringue = a syringe"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "estomac = stomach"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "ce type de médicament = this type of medicine"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "Tu peux espacer les prises = You can space out the doses"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "Réduire la dose = To reduce the dose"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "le brevet = the patent"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "J'avais un manque de confiance en moi = I lacked self-confidence"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "Ça rend la peau très sèche = It makes the skin very dry"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "Grossesse = Pregnancy"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "Seulement si tu es enceinte = Only if you're pregnant"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "Si tu ne tombes pas enceinte = If you don't get pregnant"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "la dose dépend de ton poids = the dose depends on your weight"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "Ta peau se régénère vite = Your skin regenerates quickly"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "moustiquaire = mosquito net"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "J'ai essayé de les convaincre = I tried to convince them"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "objecteur de conscience = conscientious objector"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "extrême droite = far right"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "jupe = skirt"
+      },
+      {
+        "added": "class-2-december",
+        "type": "note",
+        "text": "Harcèlement sexuel = Sexual harassment"
+      },
+      {
         "type": "heading",
         "text": "25 November"
       },
@@ -3881,5 +4071,20 @@ window.FN_FRENCH_VOCAB = [
   "id": "fr-96",
   "word": "moi non plus (Si toi tu sais pas, alors moi non plus.)",
   "en": "me neither"
+  },
+  {
+  "id": "fr-97",
+  "word": "un effet secondaire (les effets secondaires)",
+  "en": "a side effect"
+  },
+  {
+  "id": "fr-98",
+  "word": "avoir envie de (Je n’ai pas envie de sortir.)",
+  "en": "to feel like, to want to"
+  },
+  {
+  "id": "fr-99",
+  "word": "sauf (Il n’y a personne sauf nous.)",
+  "en": "except"
   }
 ];
