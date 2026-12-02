@@ -21,7 +21,8 @@ self.addEventListener('fetch', e => {
   if (req.mode === 'navigate') {
     e.respondWith((async () => {
       try {
-        const res = await fetch(req);
+        // no-cache: always ask the server (a cheap 304 when nothing changed), so a new version shows straight away
+        const res = await fetch(req.url, { cache: 'no-cache', credentials: 'same-origin' });
         if (res.ok) (await caches.open(RUNTIME)).put(req, res.clone());
         return res;
       } catch (_) {

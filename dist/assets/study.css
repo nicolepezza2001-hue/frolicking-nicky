@@ -569,3 +569,11 @@ article.fn-lesson[id^="quote-"] .fn-lesson-notes p.fn-verse-ref+p{margin-top:0}
 .fn-reminder-btn{background:none;border:0;padding:0;color:var(--st-soft);font:italic 400 .95rem 'Cormorant Garamond',Georgia,serif;cursor:pointer}
 .fn-reminder-btn:hover{color:var(--st-yellow)}
 @media (prefers-reduced-motion:reduce){.fn-reminder{transition:none}}
+
+/* French topic search (Dec 2026) */
+.fn-topic-search{margin:4px 0 16px}
+.fn-study-path li[hidden]{display:none}
+.fn-topic-hit{display:block;margin-top:4px;font-style:italic;opacity:.85}
+.fn-topic-hit mark{background:#f3d99540;color:inherit;border-radius:3px;padding:0 2px}
+.fn-topic-search-none{font-style:italic;opacity:.75;margin:0 0 12px}
+.fn-topic-search-none[hidden]{display:none}
