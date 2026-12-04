@@ -1047,6 +1047,478 @@ window.FN_SILVER_AGE_LESSONS = [
     ]
   },
   {
+    "id": "silver-age-bunin",
+    "number": 5,
+    "title": "Ivan Bunin",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "The last classic"
+      },
+      {
+        "type": "note",
+        "text": "Ivan Alekseyevich Bunin (Иван Алексеевич Бунин, 1870–1953) was a writer, poet, translator and memoirist, and a man of the 20th century: the first Russian writer to receive the Nobel Prize in Literature (1933)."
+      },
+      {
+        "type": "note",
+        "text": "His career began in the last decades of the Russian Empire and carried on through the Revolution, the Civil War and thirty years of emigration."
+      },
+      {
+        "type": "note",
+        "text": "He is rooted in 19th-century realism, but the psychological complexity of his writing puts him among the modernists: he combines the precision of the realists with the inner life and the aesthetic experiment of modernism."
+      },
+      {
+        "type": "note",
+        "text": "His great themes: the passage of time, memory, love, death, nature, and the disappearance of traditional Russian society."
+      },
+      {
+        "type": "note",
+        "text": "D. H. Lawrence translated Bunin into English (The Gentleman from San Francisco, with S. S. Koteliansky, 1922) and was his champion in the English-speaking world."
+      },
+      {
+        "type": "heading",
+        "text": "Origins: an old family and a lost paradise"
+      },
+      {
+        "type": "note",
+        "text": "Bunin was born on 22 October 1870 (10 October, Old Style) in Voronezh, into a very old noble family, traceable back to medieval times: a family so old it didn’t need a title."
+      },
+      {
+        "type": "note",
+        "text": "He was born after the reform of 1861, when the gentry lost their serfs and, with them, their estates: they no longer had the money to keep them up. All the Bunins had left was one little estate, Ozerki in the Oryol region, which had been in the family for hundreds of years."
+      },
+      {
+        "type": "note",
+        "text": "The old relationship between masters and peasants survived, even though the peasants had been liberated. The boy grew up surrounded by a beautiful landscape and by stories of his ancestors, and he was allowed to play with the peasants’ children."
+      },
+      {
+        "type": "note",
+        "text": "For all his life he carried a nostalgia for that simple, lost past (much like Faulkner, who loved Russian literature, carried his for the lost South). Lost, because the village was changing, and so were the relationships between people, above all after 1917."
+      },
+      {
+        "type": "note",
+        "text": "The family was impoverished and couldn’t pay for tutors, so his brilliant mother educated him herself (she taught him French). At eleven he was sent to the gymnasium, a boarding school in the nearest city, Yelets. The family couldn’t afford university, so he never went: the rest he learned from his elder brother Yuly and from his own reading."
+      },
+      {
+        "type": "note",
+        "text": "Emigration, later, would be an attempt to recreate that lost paradise in words. The memory of the family estate and of vanished provincial Russia stays at the heart of his fiction to the end."
+      },
+      {
+        "type": "heading",
+        "text": "Journalist, poet, then prose"
+      },
+      {
+        "type": "note",
+        "text": "He started earning money as a journalist for provincial newspapers, as Chekhov did. A journalist then had to write about everything, and he travelled a great deal for it."
+      },
+      {
+        "type": "note",
+        "text": "He began as a poet: he published poems from the 1880s, and his first collection came out in 1891. His poetry follows the classical Russian tradition: visual precision, musicality, landscape, and an awareness that everything passes. Then, like Lermontov and Pushkin, he progressed from poetry to prose, in the 1890s."
+      },
+      {
+        "type": "note",
+        "text": "He wrote about nature and landscape, but poetry alone could not express everything he wanted to say: all his feelings about losing the paradise of his childhood. Chekhov and Tolstoy were still writing, and both knew and encouraged him (Bunin and Chekhov were close friends)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Вечер (1909)",
+          "Evening"
+        ],
+        "rows": [
+          [
+            "О счастье мы всегда лишь вспоминаем.",
+            "We only ever remember happiness."
+          ],
+          [
+            "А счастье всюду. Может быть, оно —",
+            "Yet happiness is everywhere. Perhaps it is"
+          ],
+          [
+            "Вот этот сад осенний за сараем",
+            "This autumn garden here behind the barn"
+          ],
+          [
+            "И чистый воздух, льющийся в окно.",
+            "And the clean air pouring through the window."
+          ],
+          [
+            "В бездонном небе лёгким белым краем",
+            "In the bottomless sky, with a light white edge,"
+          ],
+          [
+            "Встаёт, сияет облако. Давно",
+            "A cloud rises and shines. For a long while"
+          ],
+          [
+            "Слежу за ним... Мы мало видим, знаем,",
+            "I have watched it... We see little, we know little,"
+          ],
+          [
+            "А счастье только знающим дано.",
+            "And happiness is given only to those who know."
+          ],
+          [
+            "Окно открыто. Пискнула и села",
+            "The window is open. A little bird chirped"
+          ],
+          [
+            "На подоконник птичка. И от книг",
+            "And landed on the sill. And from my books"
+          ],
+          [
+            "Усталый взгляд я отвожу на миг.",
+            "I lift my tired eyes for a moment."
+          ],
+          [
+            "День вечереет, небо опустело.",
+            "The day turns to evening, the sky has emptied."
+          ],
+          [
+            "Гул молотилки слышен на гумне...",
+            "The threshing machine hums on the threshing floor..."
+          ],
+          [
+            "Я вижу, слышу, счастлив. Всё во мне.",
+            "I see, I hear, I am happy. All is within me."
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "A sonnet: happiness is not in the past we long for but here, in the garden and the open window, for whoever knows how to see it. Everything in the poem is seen, heard and breathed."
+      },
+      {
+        "type": "heading",
+        "text": "Bunin and Chekhov"
+      },
+      {
+        "type": "note",
+        "text": "Many people prefer Bunin to Chekhov, because his style is so fine: he feels the language better. Chekhov came to literature after ten years of flash fiction for magazines and newspapers, stories written in ten or twenty minutes, with little time to polish the style. Bunin had more time and could polish his writing."
+      },
+      {
+        "type": "note",
+        "text": "So when Bunin started writing prose, he already had his own, well-practised style. Chekhov is more interested in what happens psychologically than in lyrical description; Bunin cares about description much more."
+      },
+      {
+        "type": "note",
+        "text": "Their backgrounds were opposite too. Chekhov didn’t come from the landed gentry and had no extensive education: his family was very poor, and his father was a shopkeeper (his grandfather had been a serf). Bunin was a nobleman, educated by his brilliant mother."
+      },
+      {
+        "type": "heading",
+        "text": "Realism, concentrated"
+      },
+      {
+        "type": "note",
+        "text": "Bunin didn’t reject 19th-century realism. Realist novels had to be long to count as real novels (and writers were paid by the word). Bunin wrote short narrative stories instead, and that was his step into modernism: concentrated, shorter, lyrical prose."
+      },
+      {
+        "type": "note",
+        "text": "His prose is restrained in its narration, rich in sensory detail, lyrical in its descriptions and understated in its psychology. He took the descriptive techniques of realism and distilled them."
+      },
+      {
+        "type": "heading",
+        "text": "Antonov Apples (1900): the smell of the past"
+      },
+      {
+        "type": "note",
+        "text": "Antonov Apples (Антоновские яблоки, 1900) is named after a local variety of apple that grows only in the region Bunin came from, a symbol of Russia: his village was famous for its orchards. The smell of the apples is the most important feature of the novella."
+      },
+      {
+        "type": "note",
+        "text": "There is no conventional plot. The story unfolds through memories, impressions and sensory associations: the smell of ripe Antonovka brings back autumn, the harvest, the country estates, hunts, balls, lavish dinners, the whole rhythm of gentry life in the country."
+      },
+      {
+        "type": "note",
+        "text": "It is the story of a disappearing world, the world of the landed gentry, and of the erasure of his own noble past and family: the people left are feeble, weak, disabled."
+      },
+      {
+        "type": "note",
+        "text": "The beauty of the past is there, you can smell it, but you can’t retrieve it. The past is like a butterfly: if you touch it, it dies. The story moves between celebration and melancholy, because the beauty of the past can’t be separated from knowing it is gone."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Антоновские яблоки (1900), the opening",
+          "Antonov Apples"
+        ],
+        "rows": [
+          [
+            "…Вспоминается мне ранняя погожая осень.",
+            "…I remember an early, fine autumn."
+          ],
+          [
+            "Помню большой, весь золотой, подсохший и поредевший сад,",
+            "I remember a big orchard, all golden, dried out and thinning,"
+          ],
+          [
+            "помню кленовые аллеи, тонкий аромат опавшей листвы",
+            "I remember the maple avenues, the delicate scent of fallen leaves"
+          ],
+          [
+            "и — запах антоновских яблок, запах мёда и осенней свежести.",
+            "and the smell of Antonov apples, the smell of honey and autumn freshness."
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "The reception was great. Critics compared him with Proust, which Bunin hated: Proust was too modernist for him. Still, the sensory details, and memory waking through a smell or a taste, are very similar."
+      },
+      {
+        "type": "heading",
+        "text": "The Village (1910): no idyll"
+      },
+      {
+        "type": "note",
+        "text": "The Village (Деревня, 1910) was the turning point that made Bunin a major prose writer. It follows two brothers, Tikhon and Kuzma Krasov, in a provincial village, and shows the old village disappearing as a new social and economic order takes over the traditional way of life."
+      },
+      {
+        "type": "note",
+        "text": "He paints no idyllic picture: alcoholism, small lives, poverty, no social mobility. It is far less optimistic than Antonov Apples. The social order has changed: before, the squire loved the peasant and the peasant loved the squire; now it is different."
+      },
+      {
+        "type": "note",
+        "text": "The 19th century had a romantic idea of the Russian peasantry as simple, religious and beautiful. Think of Anna Karenina: Levin is a squire, and his village is an idealisation of his own ideas. Bunin has no such idealisation."
+      },
+      {
+        "type": "note",
+        "text": "In The Village there is violence, ignorance and social inequality, not the rosy world of the 19th century, with its nobleman walking about with his gun and his dog, visiting the peasants, but detached. Bunin had been forced to live in close contact with them, so he knew the truth."
+      },
+      {
+        "type": "note",
+        "text": "The book challenged the romantic image of the peasantry and caused a great debate. Bunin’s Russia is neither an idyllic homeland nor just a target for political criticism: it is a complex, contradictory world. And The Village anticipates the catastrophe that would transform Russia in the following decade."
+      },
+      {
+        "type": "heading",
+        "text": "Love as a destructive force"
+      },
+      {
+        "type": "note",
+        "text": "Bunin writes a great deal about love, and love is never good: it is a destructive force of jealousy and uncontrolled desire, and it always ends tragically. In Anna Karenina there is at least one happy couple, Levin and Kitty; in Bunin, none."
+      },
+      {
+        "type": "note",
+        "text": "Physical desire and spiritual longing are inseparable in his stories, and he never prettifies either. Desire, jealousy, separation, ageing and death shape them, and the most intense moments are brief, while their consequences last for ever."
+      },
+      {
+        "type": "note",
+        "text": "Even if you hate Dostoevsky, you can’t escape Dostoevsky. Bunin hated him, but he had his psychological intensity, and his love is always tragic too."
+      },
+      {
+        "type": "note",
+        "text": "Key works: The Grammar of Love (1915), Mitya’s Love and Sunstroke (1925), and later the collection Dark Avenues (1943)."
+      },
+      {
+        "type": "heading",
+        "text": "His own love: Vera"
+      },
+      {
+        "type": "note",
+        "text": "He loved twice in earnest. His first wife, Anna Tsakni, refused him a divorce (their only son died as a small boy)."
+      },
+      {
+        "type": "note",
+        "text": "Then, in 1906, he fell for Vera Muromtseva, much younger than him. They simply began living together without marrying: a huge scandal, because her uncle, Sergey Muromtsev, was the chairman of the first Duma. They had to leave Russia for a while and travelled through Europe, Egypt and the Holy Land. When they came back, things had settled; then the war started."
+      },
+      {
+        "type": "note",
+        "text": "They could only marry in 1922, in Paris, when the divorce finally came through. Bunin was fairly traditional, yet this scandalous relationship lasted almost fifty years, until his death, with no children. Nor was it calm: in the 1920s and 1930s the young writer Galina Kuznetsova lived with them in Grasse as Bunin’s lover."
+      },
+      {
+        "type": "heading",
+        "text": "The Gentleman from San Francisco (1915)"
+      },
+      {
+        "type": "note",
+        "text": "When the Titanic went down in 1912, humanity learned it had been wrong to think itself all-powerful: the human factor was still killing people. There was enormous media coverage; the ship had been hailed as the pinnacle of civilisation. Bunin wrote about it, and the story is about the sinking of a human life."
+      },
+      {
+        "type": "note",
+        "text": "A rich American businessman, never named, sails to Europe with his wife and daughter on a luxurious liner, the Atlantis. His whole life has been organised around money, prestige and comfort, and now he expects to enjoy the reward. In a hotel on Capri he suddenly dies."
+      },
+      {
+        "type": "note",
+        "text": "The luxurious world of the living is set against his coffin, his body treated as an inconvenience: it goes home in a soda-water crate, then in the dark hold of the same ship, while upstairs the passengers dance. Material prosperity doesn’t matter; death unites everyone, as it did on the Titanic. The Atlantis is a civilisation that looks powerful and is fundamentally unstable."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Господин из Сан-Франциско (1915), the epigraph",
+          "The Gentleman from San Francisco"
+        ],
+        "rows": [
+          [
+            "Горе тебе, Вавилон, город крепкий!",
+            "Woe to thee, Babylon, that mighty city!"
+          ],
+          [
+            "Апокалипсис",
+            "Revelation 18:10"
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "D. H. Lawrence translated it into English (with Koteliansky, 1922): the story that made Bunin’s name abroad."
+      },
+      {
+        "type": "heading",
+        "text": "Revolution and Cursed Days"
+      },
+      {
+        "type": "note",
+        "text": "Bunin wasn’t left-wing. He was more of a centrist, not a conservative, but not someone who went around shouting slogans either."
+      },
+      {
+        "type": "note",
+        "text": "The February Revolution of 1917 people of his circle accepted: it wasn’t outrageous to them, and the Provisional Government was full of wealthy men from Bunin’s own world."
+      },
+      {
+        "type": "note",
+        "text": "The October Revolution he rejected at once. For him it was the world of The Village come back: violence born of ignorance, and the alcoholic peasants now in power. He saw it as the destruction of Russia’s historical and cultural continuity."
+      },
+      {
+        "type": "note",
+        "text": "In 1918 he went south to Odessa. The White forces held the ports, but people still waited to see what would happen: nobody thought the Reds would win. In early 1920 he sailed from Odessa and settled in France, first in the south, at Grasse, and later in Paris."
+      },
+      {
+        "type": "note",
+        "text": "He kept a diary of those years, Cursed Days (Окаянные дни, 1918–1920), a vivid account of what was happening in revolutionary Moscow and Odessa."
+      },
+      {
+        "type": "heading",
+        "text": "Exile"
+      },
+      {
+        "type": "note",
+        "text": "In France his voice was slow to come back. He refused to write in French, and it took him years to understand that there would be no return, that he would never go back. Then the great émigré works came: Mitya’s Love, Sunstroke, The Life of Arseniev."
+      },
+      {
+        "type": "note",
+        "text": "The Soviets invited many intellectuals home, such as Prokofiev, Alexei Tolstoy and Gorky. Bunin wasn’t even asked: they knew he would say no. He never returned and never made peace with the Soviet homeland."
+      },
+      {
+        "type": "note",
+        "text": "He wrote about the loss of the homeland, the catastrophe ‘we didn’t survive as a nation’: the émigrés were no longer the same people as those who stayed at home."
+      },
+      {
+        "type": "note",
+        "text": "Émigré literature became a separate force, and Bunin was its head. Before 1917 he had already won the Pushkin Prize more than once (1903, 1909) and become an honorary academician."
+      },
+      {
+        "type": "heading",
+        "text": "The Nobel Prize, 1933"
+      },
+      {
+        "type": "note",
+        "text": "Tolstoy, when he heard he might be nominated, wrote to his Finnish translator, Arvid Järnefelt, asking that the prize never be given to him: he would refuse it (he was nominated every year anyway)."
+      },
+      {
+        "type": "note",
+        "text": "So Bunin was the first Russian to win, in 1933, ‘for the strict artistry with which he has carried on the classical Russian traditions in prose writing’. It was humiliating for the Soviet Union: they had taught the people to read and spent money and resources building a new socialist literary tradition, and who won the prize? The Bolshevik-hater, the émigré."
+      },
+      {
+        "type": "note",
+        "text": "The Swedish Academy recognised the man who held on to tradition after all the experiments of modernism. It also brought the world’s attention to Russian literature in exile. The money didn’t last: he gave much of it away, and the 1930s and the war years were poor and isolated."
+      },
+      {
+        "type": "heading",
+        "text": "The Life of Arseniev and Dark Avenues"
+      },
+      {
+        "type": "note",
+        "text": "The Life of Arseniev (Жизнь Арсеньева, 1927–1939; the main part was published in 1930) is his only novel and the book most tied to his Nobel: autobiographical, a provincial boy becoming a writer. In it he was more open with his readers than ever, which is very unusual in Russian literature."
+      },
+      {
+        "type": "note",
+        "text": "Dostoevsky speaks about himself through many characters; Chekhov is the most private of writers; Bunin is just as private, except in this novel. Its stream of consciousness, memory flowing from one impression to the next, shows the technique was not invented by Joyce."
+      },
+      {
+        "type": "note",
+        "text": "Dark Avenues (Тёмные аллеи, New York 1943, complete in Paris 1946) is a collection of short stories, each a different aspect of love: passion, memory, sexual desire, missed chances and the time that can’t be turned back. All are set in Russia before 1917. Love here is at once intensely physical, transforming and bound up with loss: the culmination of his whole work."
+      },
+      {
+        "type": "note",
+        "text": "The title comes from a poem by Nikolai Ogarev, which the hero of the first story half remembers when he meets, at a coaching inn, the woman he seduced and left thirty years before. She never forgave him, and never stopped loving him."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Огарёв, «Обыкновенная повесть»",
+          "Ogarev, An Ordinary Tale"
+        ],
+        "rows": [
+          [
+            "Кругом шиповник алый цвёл,",
+            "All around the red wild roses bloomed,"
+          ],
+          [
+            "Стояла тёмных лип аллея...",
+            "There stood an avenue of dark lindens..."
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Death and legacy"
+      },
+      {
+        "type": "note",
+        "text": "Bunin died in Paris on 8 November 1953 and is buried at Sainte-Geneviève-des-Bois, the cemetery of the Russian émigrés."
+      },
+      {
+        "type": "note",
+        "text": "He kept the descriptive richness and the linguistic precision of 19th-century Russian literature (Pushkin, Turgenev, Tolstoy) while building a modern way of telling: plot gives way to memory, sensory impressions, association and psychological intensity."
+      },
+      {
+        "type": "note",
+        "text": "His works are a record of the disappearance of pre-revolutionary Russia. His politics made him awkward for Soviet literary history (he was banned at home until the Thaw), but his landscapes, memory, desire and mortality remain central to Russian prose."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Слово (1915)",
+          "The Word"
+        ],
+        "rows": [
+          [
+            "Молчат гробницы, мумии и кости, —",
+            "Tombs, mummies and bones are silent:"
+          ],
+          [
+            "Лишь слову жизнь дана:",
+            "Only the word is given life."
+          ],
+          [
+            "Из древней тьмы, на мировом погосте,",
+            "Out of the ancient dark, in the graveyard of the world,"
+          ],
+          [
+            "Звучат лишь Письмена.",
+            "Only the Written Letters sound."
+          ],
+          [
+            "И нет у нас иного достоянья!",
+            "And we have no other heritage!"
+          ],
+          [
+            "Умейте же беречь",
+            "So learn to guard,"
+          ],
+          [
+            "Хоть в меру сил, в дни злобы и страданья,",
+            "As far as your strength allows, in days of malice and suffering,"
+          ],
+          [
+            "Наш дар бессмертный — речь.",
+            "Our immortal gift: speech."
+          ]
+        ]
+      }
+    ]
+  },
+  {
     "id": "silver-age-bely-ivanov",
     "kicker": "Study notes · Silver Age poetry",
     "title": "Andrei Bely & Vyacheslav Ivanov",
