@@ -21,8 +21,10 @@ self.addEventListener('fetch', e => {
   if (req.mode === 'navigate') {
     e.respondWith((async () => {
       try {
-        // no-cache: always ask the server (a cheap 304 when nothing changed), so a new version shows straight away
-        const res = await fetch(req.url, { cache: 'no-cache', credentials: 'same-origin' });
+        // no-cache: always ask the server (a cheap 304 when nothing changed), so a new version shows straight away.
+        // redirect 'manual': GitHub Pages redirects /japan to /japan/, and a page load must be handed that redirect
+        // untouched. Following it here makes browsers refuse the page (Dec 2026: every link without a final slash broke).
+        const res = await fetch(req.url, { cache: 'no-cache', credentials: 'same-origin', redirect: 'manual' });
         if (res.ok) (await caches.open(RUNTIME)).put(req, res.clone());
         return res;
       } catch (_) {
