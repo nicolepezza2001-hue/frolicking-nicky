@@ -40,11 +40,13 @@
 
   /* 11 · Cards lift, tilt and zoom their photo */
   .fn-card .fn-photo img { transition: scale .8s cubic-bezier(.2,.8,.2,1); }
-  .fn-card:hover .fn-photo img { scale: 1.06; }
+  @media (hover: hover) { .fn-card:hover .fn-photo img { scale: 1.06; } }
 
   /* 12 · Arrows nudge outwards; nav underline draws in */
   .fn-arrow { display: inline-block; transition: translate .3s cubic-bezier(.3,1.6,.5,1); }
-  a:hover .fn-arrow, button:hover .fn-arrow, a:focus-visible .fn-arrow { translate: 3px -3px; }
+  /* hover only where there is a mouse: on iPhones a hover style made the first tap count as the hover, not the tap */
+  a:focus-visible .fn-arrow { translate: 3px -3px; }
+  @media (hover: hover) { a:hover .fn-arrow, button:hover .fn-arrow { translate: 3px -3px; } }
   body .fn-header .fn-nav > a { background-image: linear-gradient(var(--fn-red), var(--fn-red)); background-repeat: no-repeat; background-position: 0 100%; background-size: 0 2px; transition: background-size .35s cubic-bezier(.2,.8,.2,1), color .2s; }
   body .fn-header .fn-nav > a:hover, body .fn-header .fn-nav > a:focus-visible { background-size: 100% 2px; }
   .fn-logo em { display: inline-block; transition: rotate .4s cubic-bezier(.3,1.6,.5,1); }

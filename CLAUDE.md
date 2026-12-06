@@ -151,6 +151,11 @@ dragged and zoomed with + / − (`zoomable()` in `motion.js`); when zoomed, pins
 and tiny-country dots are counter-scaled and borders use non-scaling strokes, so only the countries grow. Nicky didn't want
 a separate Europe close-up, the map legend or the trip buttons under the map on phones. On touch screens the turned-away side is hidden with `visibility` because iPhone Safari can show it mirrored.
 
+- **Destination cards open on one tap** (Nicky, Dec 2026): the cards on the home and My travels pages no longer turn
+  (`fn-card-fixed`); the Open the itinerary link is stretched over the whole card (`fixed-card.css`), so a tap anywhere
+  opens it. Card and arrow hover effects sit inside `@media (hover: hover)`: on iPhones a hover style made the first tap
+  count as the hover, so it took two taps. Keep new hover effects on tappable things inside that media query.
+
 ## Working with Nicky
 
 - Make every finished change live without asking: open a pull request into
