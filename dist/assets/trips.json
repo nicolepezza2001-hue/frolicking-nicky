@@ -55,6 +55,15 @@
   },
   {
     "country": "Mexico",
+    "city": "Playa del Carmen",
+    "length": "3 nights · planned",
+    "url": "/mexico/playa-del-carmen",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Playa_del_Carmen%2C_Mexico_%2841787392400%29.jpg/1280px-Playa_del_Carmen%2C_Mexico_%2841787392400%29.jpg",
+    "alt": "The seafront at Parque Fundadores in Playa del Carmen",
+    "desc": "Three nights on Quinta Avenida: beaches after work, tacos, and a Saturday that is either Cozumel or a slow day in town."
+  },
+  {
+    "country": "Mexico",
     "city": "Puerto Escondido",
     "length": "8 nights · planned",
     "url": "/mexico/puerto-escondido",

@@ -78,6 +78,48 @@ export const visitSeasons = {
             ]
       ]
   },
+  'playa-del-carmen': {
+      "scope": "Per Playa del Carmen e Cozumel.",
+      "ratings": [
+            "Best",
+            "Best",
+            "Best",
+            "Good",
+            "Okay",
+            "Okay",
+            "Okay",
+            "Okay",
+            "Avoid",
+            "Okay",
+            "Good",
+            "Best"
+      ],
+      "note": "La mia scelta: febbraio, per le giornate asciutte, il mare calmo e le spiagge pulite. La stagione secca va da novembre ad aprile. Il sargasso aumenta più o meno da aprile a ottobre, e settembre è il picco della stagione degli uragani.",
+      "reasons": [
+            "Asciutto, caldo e affollato.",
+            "Asciutto, con mare caldo e poco sargasso.",
+            "Asciutto e caldo; folla dello spring break.",
+            "Ancora asciutto; può iniziare il sargasso.",
+            "Più caldo e più umido; il sargasso aumenta.",
+            "Iniziano le piogge; sargasso sulle spiagge.",
+            "Caldo e umido, con pioggia il pomeriggio; sargasso.",
+            "Caldo e umido, con pioggia il pomeriggio; sargasso.",
+            "Picco della stagione degli uragani; il mese più economico.",
+            "Pioggia e rischio di tempeste calano nel corso del mese.",
+            "Le piogge finiscono e la folla non è ancora arrivata.",
+            "Asciutto e caldo; affollato e più caro da metà mese."
+      ],
+      "sources": [
+            [
+                  "Lonely Planet · Best time to visit Playa del Carmen",
+                  "https://www.lonelyplanet.com/articles/best-time-to-visit-playa-del-carmen"
+            ],
+            [
+                  "Mexico Travel & Leisure · mese per mese",
+                  "https://www.mexicotravelandleisure.com/blog/best-time-to-visit-playa-del-carmen/"
+            ]
+      ]
+  },
   'san-cristobal-de-las-casas': {
       "scope": "Per San Cristóbal de las Casas e le gite di questo itinerario.",
       "ratings": [

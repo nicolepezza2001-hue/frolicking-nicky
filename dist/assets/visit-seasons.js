@@ -78,6 +78,48 @@ export const visitSeasons = {
             ]
       ]
   },
+  'playa-del-carmen': {
+      "scope": "For Playa del Carmen and Cozumel.",
+      "ratings": [
+            "Best",
+            "Best",
+            "Best",
+            "Good",
+            "Okay",
+            "Okay",
+            "Okay",
+            "Okay",
+            "Avoid",
+            "Okay",
+            "Good",
+            "Best"
+      ],
+      "note": "My pick: February, for dry days, a calm sea and clean beaches. The dry season runs from November to April. Seaweed builds from about April to October, and September is the peak of hurricane season.",
+      "reasons": [
+            "Dry, warm and busy.",
+            "Dry, with a warm sea and little seaweed.",
+            "Dry and warm; spring-break crowds.",
+            "Still dry; seaweed can start.",
+            "Hotter and more humid; seaweed builds.",
+            "The rains begin; seaweed on the beaches.",
+            "Hot and humid, with afternoon rain; seaweed.",
+            "Hot and humid, with afternoon rain; seaweed.",
+            "Peak of hurricane season; the cheapest month.",
+            "Rain and storm risk ease through the month.",
+            "The rains end and the crowds are still thin.",
+            "Dry and warm; busy and pricier from mid-month."
+      ],
+      "sources": [
+            [
+                  "Lonely Planet · Best time to visit Playa del Carmen",
+                  "https://www.lonelyplanet.com/articles/best-time-to-visit-playa-del-carmen"
+            ],
+            [
+                  "Mexico Travel & Leisure · month by month",
+                  "https://www.mexicotravelandleisure.com/blog/best-time-to-visit-playa-del-carmen/"
+            ]
+      ]
+  },
   'san-cristobal-de-las-casas': {
       "scope": "For San Cristóbal de las Casas and the day trips in this itinerary.",
       "ratings": [
