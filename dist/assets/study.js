@@ -821,7 +821,25 @@
     let saved; try { saved = JSON.parse(localStorage.getItem('fn-study-lessons-v1')); } catch (_) { return; }
     const o = saved?.overrides?.[original.id]; if (!o || typeof o.text !== 'string') return;
     const merged = o.merged || [], keys = [...new Set(original.blocks.map(b => b.added).filter(Boolean))].filter(k => !merged.includes(k));
-    if (!keys.length) return;
+    // A section later taken out ("dropped": {key: heading}) is removed from her copy once, up to the next heading
+    const drops = Object.entries(original.dropped || {}).filter(([k]) => !merged.includes(k));
+    // Rows added later to a table ("addedRows": {key: how many, at its end}) go in after the row before them, once
+    const rowAdds = original.blocks.filter(b => b.type === 'table' && b.addedRows)
+      .flatMap(b => Object.entries(b.addedRows).filter(([k]) => !merged.includes(k)).map(([k, n]) => [k, b, n]));
+    if (!keys.length && !drops.length && !rowAdds.length) return;
+    const rowLine = r => '| ' + r.map(c => c.replace(/\|/g, '\\|')).join(' | ');
+    drops.forEach(([key, heading]) => {
+      const lines = o.text.split('\n'), isHead = l => /^#+\s/.test(l), at = lines.findIndex(l => isHead(l) && l.replace(/^#+\s/, '').trim() === heading);
+      if (at >= 0) { let to = lines.findIndex((l, i) => i > at && isHead(l)); if (to < 0) to = lines.length; lines.splice(at, to - at); o.text = lines.join('\n'); }
+      merged.push(key);
+    });
+    rowAdds.forEach(([key, table, n]) => {
+      const lines = o.text.split('\n'), before = table.rows[table.rows.length - n - 1], fresh = table.rows.slice(-n).map(rowLine);
+      const at = before ? lines.findIndex(l => l.trim() === rowLine(before)) : -1;
+      if (at >= 0) { let end = at; while (end + 1 < lines.length && lines[end + 1].trim().startsWith('|')) end++;
+        lines.splice(end + 1, 0, ...fresh.filter(f => !lines.some(l => l.trim() === f))); o.text = lines.join('\n'); }
+      merged.push(key);
+    });
     keys.forEach(key => {
       const run = original.blocks.filter(b => b.added === key), piece = lessonText.toText({ blocks: run });
       const lastIndex = original.blocks.lastIndexOf(run[run.length - 1]);
@@ -834,7 +852,7 @@
       }
       merged.push(key);
     });
-    o.merged = merged;
+    o.merged = [...new Set(merged)];
     try { localStorage.setItem('fn-study-lessons-v1', JSON.stringify(saved)); window.fnStudyChanged?.(); } catch (_) {}
   };
 
