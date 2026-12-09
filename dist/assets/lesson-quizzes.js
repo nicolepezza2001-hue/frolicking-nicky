@@ -1299,3 +1299,177 @@ Object.assign(window.FN_LESSON_QUIZZES, {
     ]
   ]
 });
+
+// Wrong options for the multiple-choice and true/false quizzes, written by hand, keyed by lesson and question
+// (Dec 2026). Questions not listed here take their wrong options from the other answers of their lesson (study.js).
+window.FN_QUIZ_CHOICES = {
+  'french-subjunctive': {
+    'The subjunctive endings, je to ils': ['-s -s -t -ons -ez -ent', '-ais -ais -ait -ions -iez -aient', '-e -es -e -ons -ez -ent']
+  },
+  'ling-alignment': {
+    'The four alignment types in Harris & Campbell': ['ergative, passive, accusative, split', 'nominative, dative, active, inverse', 'ergative, tripartite, neutral, direct']
+  },
+  'silver-age-lesson-1': {
+    'Roughly when was the Silver Age?': ['1820s–1840s', '1860s–1880s', '1930s–1950s'],
+    'The age of Pushkin and Gogol': ['the Bronze Age', 'the Iron Age', 'the Age of Realism'],
+    'Who made the term Silver Age established, in the 1920s–1930s?': ['Soviet critics', 'the Futurists themselves', 'French Slavists'],
+    'Acmeism comes from the Greek akmē, meaning…': ['dawn', 'stone', 'clarity'],
+    'The most radical movement, breaking with the past': ['Acmeism', 'Symbolism', 'Decadence'],
+    'The Futurist manifesto of 1912': ['A Cloud in Trousers', 'Victory over the Sun', 'Morning of Acmeism'],
+    'Literacy among people aged ten and over in 1897': ['8%', '51%', '73%'],
+    'Fyodor Sologub’s novel of the darker psyche': ['The Silver Dove', 'Petersburg', 'The Village'],
+    'Andreyev’s story inspired by real political executions': ['The Gentleman from San Francisco', 'The Petty Demon', 'Antonov Apples']
+  },
+  'silver-age-lesson-2': {
+    'Symbolism challenged the dominance of…': ['Romanticism', 'Futurism', 'Classicism'],
+    'Four French Symbolists': ['Hugo, Balzac, Flaubert, Zola', 'Baudelaire, Hugo, Proust, Sand', 'Rimbaud, Apollinaire, Breton, Éluard'],
+    'Symbolists rejected utilitarian art for…': ['art for the people', 'art for the state', 'art as a mirror of life'],
+    'Merezhkovsky’s essay of 1893 was On the Causes of the…': ['Triumph', 'Revolution', 'Silence'],
+    'Who brought French Symbolism over to Russia?': ['Gumilev', 'Mayakovsky', 'Bunin'],
+    'Balmont’s collection of 1903': ['Gold in Azure', 'Stone', 'Evening'],
+    'Whom did Balmont introduce in Russia?': ['Walt Whitman', 'Oscar Wilde', 'Lord Byron'],
+    'The theorist of collective memory, with gatherings at the Tower': ['Valery Bryusov', 'Dmitry Merezhkovsky', 'Fyodor Sologub'],
+    'Westernisers vs …': ['Eurasians', 'Populists', 'Nihilists'],
+    'Decadence is resistance to…': ['the Church', 'the avant-garde', 'foreign influence']
+  },
+  'silver-age-blok': {
+    'Blok’s wife, the daughter of Mendeleev': ['Zinaida Gippius', 'Lyudmila Mendeleeva', 'Natalya Volokhova'],
+    'The poet who made a throuple with Blok and Lyubov': ['Valery Bryusov', 'Vyacheslav Ivanov', 'Nikolai Gumilev'],
+    'Solovyov’s idea behind the Beautiful Lady: the Eternal…': ['Return', 'Mother', 'City'],
+    'Instead of the Middle Ages, Blok and Bely turned to … spirituality': ['Gothic', 'Greek', 'Protestant'],
+    'Moscow as the heir of Byzantium is the …': ['second Jerusalem', 'new Athens', 'northern Venice'],
+    'In Russia, Mary is more … than Virgin': ['Queen', 'Saint', 'Bride'],
+    'The woman in the restaurant, in a hat with black feathers': ['The Beautiful Lady', 'The Snow Mask', 'Katka'],
+    'Night, street, lamp, …': ['church', 'canal', 'bridge'],
+    'In the poem Russia he calls her “my…”': ['mother', 'bride', 'sister'],
+    'Who walks in front of the twelve guards, in white?': ['Lenin', 'the Beautiful Lady', 'a dog'],
+    'The year Blok died': ['1917', '1925', '1912']
+  },
+  'silver-age-bely': {
+    'Andrey Bely’s real name': ['Alexander Bugaev', 'Boris Bryusov', 'Andrei Belinsky'],
+    'What was Bely’s father?': ['a priest', 'a painter', 'a general'],
+    'The year Bely and Blok were both born': ['1870', '1886', '1891'],
+    'The document that made Russia a constitutional monarchy in 1905': ['the Emancipation Manifesto', 'the April Theses', 'the Stolypin Reform'],
+    'The Symbolist painter of Demon Seated': ['Ilya Repin', 'Valentin Serov', 'Kazimir Malevich'],
+    'Bely’s first poetry collection (1904)': ['Ashes', 'The Urn', 'Let Us Be Like the Sun'],
+    'For Solovyov, Sophia is the image of the Eternal…': ['Return', 'Mother', 'Logos'],
+    'Bely’s early musical prose works are called…': ['Sonatas', 'Fugues', 'Nocturnes'],
+    'Bely’s first novel (1909)': ['Petersburg', 'Kotik Letaev', 'The Petty Demon'],
+    'In The Silver Dove, the dove stands for…': ['peace', 'the Russian soul', 'the Virgin Mary'],
+    'Daryalsky gets involved with a …': ['band of terrorists', 'theatre company', 'monastery'],
+    'In Petersburg, the son is ordered to kill…': ['the Tsar', 'his tutor', 'a police spy'],
+    'The senator’s son in Petersburg': ['Pyotr', 'Apollon', 'Dudkin'],
+    'Petersburg is named after Peter the Great, but also after…': ['St Paul', 'Peter II', 'Peter III'],
+    'Bely became a follower of Rudolf …': ['Otto', 'Eucken', 'Bultmann'],
+    'How did Bely earn his living under the Bolsheviks?': ['as a teacher of mathematics', 'as a journalist', 'as a theatre director'],
+    'The year Bely died, the true end of Symbolism': ['1921', '1928', '1941'],
+    'The novel of 1922 that sounded familiar to Russian intellectuals': ['The Waste Land', 'Mrs Dalloway', 'The Magic Mountain']
+  },
+  'silver-age-bunin': {
+    'The year Bunin won the Nobel Prize, the first Russian to do so': ['1920', '1929', '1958'],
+    'The English novelist who translated and championed Bunin': ['Virginia Woolf', 'Joseph Conrad', 'E. M. Forster'],
+    'The region of the family’s last little estate': ['Tula', 'Ryazan', 'Smolensk'],
+    'Who educated Bunin at home?': ['his father', 'his older brother', 'a French governess'],
+    'Like Chekhov, Bunin first earned money as a…': ['doctor', 'schoolteacher', 'clerk'],
+    'Why is Chekhov’s style less polished, according to the lesson?': ['he wrote for the stage', 'he was a doctor first', 'he hated revising'],
+    'The 1900 novella built on the smell of fruit': ['The Cherry Orchard', 'Dark Avenues', 'Sukhodol'],
+    'The past is like a …: if you touch it, it dies': ['flower', 'candle flame', 'snowflake'],
+    'The French writer Bunin hated being compared to': ['Flaubert', 'Maupassant', 'Zola'],
+    'The 1910 novella with no idyll of peasant life': ['Sukhodol', 'Antonov Apples', 'Mitya’s Love'],
+    'The happy couple in Anna Karenina': ['Anna and Vronsky', 'Dolly and Stiva', 'Natasha and Pierre'],
+    'The writer Bunin hated but whose intensity he shared': ['Tolstoy', 'Turgenev', 'Gorky'],
+    'The woman Bunin lived with for almost fifty years': ['Galina Kuznetsova', 'Varvara Pashchenko', 'Anna Tsakni'],
+    'The disaster behind The Gentleman from San Francisco': ['the Lusitania', 'the 1906 earthquake', 'the eruption of Vesuvius'],
+    'The name of the liner in that story': ['Olympia', 'Neptune', 'Aurora'],
+    'Where does the gentleman die?': ['Naples', 'Sorrento', 'on board the liner'],
+    'Bunin’s diary of 1918–1920': ['Untimely Thoughts', 'Dark Avenues', 'Requiem'],
+    'The port he left Russia from in 1920': ['Sevastopol', 'Novorossiysk', 'Yalta'],
+    'Bunin’s only novel, autobiographical': ['The Village', 'Mitya’s Love', 'The Life of Klim Samgin'],
+    'His 1943 collection of love stories': ['Sunstroke', 'Cursed Days', 'Light Breathing'],
+    'The cemetery of the Russian émigrés where he is buried': ['Père Lachaise', 'Montparnasse', 'Tegel'],
+    'The Russian who asked never to be given the Nobel': ['Chekhov', 'Gorky', 'Pasternak']
+  },
+  'silver-age-bely-ivanov': {
+    'Ivanov’s salon on Tavricheskaya Street was called…': ['the Stray Dog', 'the Guild', 'the Dome'],
+    'The philosopher behind the younger Symbolists': ['Nikolai Berdyaev', 'Friedrich Nietzsche', 'Pavel Florensky'],
+    'The Greek god Ivanov saw as a forerunner of Christ': ['Apollo', 'Orpheus', 'Prometheus'],
+    'Andrei Bely’s real name': ['Alexander Bugaev', 'Boris Bryusov', 'Andrei Belinsky'],
+    'Bely’s novel with a bomb in a sardine tin': ['The Silver Dove', 'Kotik Letaev', 'Moscow'],
+    'Bely followed Rudolf Steiner’s…': ['theosophy', 'spiritualism', 'Rosicrucianism'],
+    '“A realibus ad realiora”: whose motto?': ['Bely', 'Blok', 'Bryusov']
+  },
+  'silver-age-gumilev': {
+    'The movement Gumilev founded': ['Symbolism', 'Futurism', 'Imaginism'],
+    'The group he founded in 1911': ['the Tower', 'Hylaea', 'the Poets’ Workshop of Petrograd'],
+    'The journal that printed the Acmeist manifestos (1913)': ['The Scales', 'The World of Art', 'The Golden Fleece'],
+    'His poem about an animal by Lake Chad': ['The Lion', 'The Leopard', 'The Elephant'],
+    'Where he travelled several times': ['Persia', 'India', 'Egypt'],
+    'The year he was shot': ['1918', '1924', '1937'],
+    'Заблудившийся трамвай in English': ['The Last Tram', 'The Night Tram', 'The Runaway Train']
+  },
+  'silver-age-akhmatova': {
+    'Akhmatova’s real surname': ['Gumileva', 'Akhmatovskaya', 'Kuzmina'],
+    'Her first book (1912)': ['Rosary', 'White Flock', 'Stone'],
+    'Her cycle for the women outside the Leningrad prisons': ['Poem without a Hero', 'Rosary', 'The Way of All the Earth'],
+    '“А это вы можете описать?” Her answer': ['Нет', 'Не знаю', 'Попробую'],
+    'The party official who called her “half nun, half harlot”': ['Lunacharsky', 'Trotsky', 'Beria'],
+    'The painter who drew her in Paris': ['Picasso', 'Chagall', 'Matisse'],
+    'The long poem she rewrote for twenty-five years': ['Requiem', 'By the Seashore', 'The Twelve']
+  },
+  'silver-age-mandelstam': {
+    'Mandelstam’s definition of Acmeism: nostalgia for…': ['the Middle Ages', 'ancient Greece', 'lost childhood'],
+    'His first book (1913)': ['Evening', 'Rosary', 'Gold in Azure'],
+    'His second book, titled after Ovid': ['Metamorphoses', 'Ars Amatoria', 'Heroides'],
+    'The poem that led to his arrest was an epigram on…': ['Lenin', 'Trotsky', 'Zhdanov'],
+    'The town of his exile and its notebooks': ['Yelabuga', 'Tashkent', 'Vologda'],
+    'His widow, who kept his poems by heart': ['Lydia Chukovskaya', 'Nadezhda Krupskaya', 'Olga Ivinskaya'],
+    'His essay on the Italian poet': ['On Petrarch', 'Reading Ariosto', 'Letter about Tasso']
+  },
+  'silver-age-tsvetaeva': {
+    'Tsvetaeva’s father founded which museum?': ['the Tretyakov Gallery', 'the Hermitage', 'the Russian Museum'],
+    'Her first book (1910)': ['Evening', 'Mileposts', 'Magic Lantern'],
+    'Her husband': ['Sergei Esenin', 'Osip Brik', 'Konstantin Rodzevich'],
+    'The year she emigrated': ['1917', '1920', '1925'],
+    'The town where she died in 1941': ['Voronezh', 'Chistopol', 'Tashkent'],
+    'The punctuation mark her poems are known for': ['the semicolon', 'the exclamation mark', 'the ellipsis'],
+    'The German poet she wrote to in 1926': ['Stefan George', 'Hermann Hesse', 'Thomas Mann']
+  },
+  'silver-age-futurists': {
+    'The 1912 manifesto: A Slap in the Face of…': ['the Old World', 'the Academy', 'the Symbolists'],
+    'Throw Pushkin off the steamship of…': ['history', 'the future', 'the revolution'],
+    'Beyond-sense language': ['skaz', 'byt', 'ostranenie'],
+    '“Дыр бул щыл”: whose lines?': ['Khlebnikov', 'Mayakovsky', 'Burliuk'],
+    'Khlebnikov’s poem built on смех': ['Victory over the Sun', 'Grasshopper', 'A Cloud in Trousers'],
+    'Mayakovsky’s A Cloud in…': ['Boots', 'a Hat', 'the Sky'],
+    'The 1913 Futurist opera': ['A Slap in the Face', 'The Bedbug', 'Zangezi'],
+    'The leader of the Ego-Futurists': ['David Burliuk', 'Velimir Khlebnikov', 'Vadim Shershenevich']
+  },
+  'silver-age-pasternak': {
+    'Pasternak’s 1917 book: My Sister…': ['Night', 'Moscow', 'Snow'],
+    'The German university where he studied philosophy': ['Heidelberg', 'Göttingen', 'Jena'],
+    'The composer who encouraged his music': ['Rachmaninoff', 'Stravinsky', 'Prokofiev'],
+    'The publisher of Doctor Zhivago in Milan': ['Einaudi', 'Mondadori', 'Gallimard'],
+    'The year of his Nobel Prize': ['1953', '1956', '1962'],
+    '“Свеча горела на столе…”: the poem’s title': ['Гамлет', 'Февраль', 'Зимнее утро'],
+    'Two works he translated': ['Don Quixote and The Divine Comedy', 'Ulysses and Madame Bovary', 'Paradise Lost and Werther']
+  },
+  'silver-age-stray-dog': {
+    'Бродячая собака in English': ['The Lost Dog', 'The Barking Dog', 'The Dog’s Heart'],
+    'When it opened': ['1905', '1908', '1917'],
+    'The actor who ran it': ['Vsevolod Meyerhold', 'Konstantin Stanislavski', 'Nikolai Evreinov'],
+    'What artists called the rich guests': ['bankers', 'philistines', 'merchants'],
+    'The book where guests wrote verses': ['the Dog Book', 'the Golden Book', 'the Black Book'],
+    'Mayakovsky’s insulting poem read there in 1915': ['A Cloud in Trousers', 'Listen!', 'Left March'],
+    'Its successor (1916–1919)': ['The Tower', 'The Bat', 'The Poets’ Café']
+  },
+  'silver-age-one-poem': {
+    'бессонница': ['loneliness', 'nightmare', 'silence'],
+    'тугие паруса': ['torn sails', 'white sails', 'slack sails'],
+    'список кораблей': ['the wreck of ships', 'the fleet’s return', 'the harbour of ships'],
+    'журавлиный клин': ['a flock of swans', 'a cry of cranes', 'a line of storks'],
+    'Когда бы не Елена…': ['if Helen had stayed', 'all for Helen', 'when Helen returns'],
+    'изголовье': ['the foot of the bed', 'the pillow’s edge', 'the headland'],
+    '“Всё движется любовью” echoes which poet?': ['Homer', 'Petrarch', 'Ovid'],
+    'The metre of the poem': ['trochaic tetrameter', 'dactylic hexameter', 'iambic pentameter']
+  }
+};

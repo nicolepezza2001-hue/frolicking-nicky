@@ -711,6 +711,37 @@
   // A lesson-quiz question she got wrong comes back after a few days (2, then 4, then 8) until she has it right three
   // times running; state.review[lesson] keeps them, and the Today page (today.js) lists the lessons with some due
   const DAY = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 864e5), AGAIN = [0, 2, 4, 8];
+  // Lesson quizzes are multiple choice and true/false, not typed (Nicky, Dec 2026: "not a memorising lines competition").
+  // The wrong options are hand-written where FN_QUIZ_CHOICES (lesson-quizzes.js) has them, keyed by lesson and question,
+  // or a third item [question, answer, [wrong, wrong, wrong]]; otherwise they are drawn from the other answers of the
+  // same lesson and topic, the ones most like the right answer (same script, same kind of thing, similar length), and a
+  // year gets nearby years.
+  const QSEP = /\s\/\s/, firstAnswer = a => a.split(QSEP)[0].trim();
+  const topicKey = id => (id || '').split('-')[0];
+  const choicesFor = (quizId, [question, answer, own]) => {
+    const alts = new Set(answer.split(QSEP).map(plain)), first = firstAnswer(answer), taken = new Set(alts), out = [];
+    const add = c => { const k = plain(c || ''); if (k && !taken.has(k)) { taken.add(k); out.push(c.trim()); } };
+    const hand = own || window.FN_QUIZ_CHOICES?.[quizId]?.[question];
+    if (hand) { hand.forEach(add); if (out.length >= 3) return out.slice(0, 3); }
+    if (/^\d{3,4}$/.test(first)) {
+      const y = +first, steps = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 15].flatMap(d => [y - d, y + d]).sort(() => Math.random() - .5);
+      steps.forEach(v => out.length < 3 && add(String(v))); return out;
+    }
+    const all = window.FN_LESSON_QUIZZES || {}, words = t => t.split(/\s+/).length, cyr = t => /[а-яё]/i.test(t);
+    const shape = t => [cyr(t), /^\d/.test(t), /^[A-ZÀ-ÖА-ЯЁ]/.test(t), /^(the|a|an|le|la|les|un|une)\s/i.test(t), /^-/.test(t)];
+    const me = shape(first), pool = [];
+    Object.entries(all).forEach(([id, list]) => {
+      const same = id === quizId; if (!same && topicKey(id) !== topicKey(quizId)) return;
+      list.forEach(([q, a]) => { if (q !== question) pool.push([firstAnswer(a), same]); });
+    });
+    const score = ([c, same]) => {
+      const s = shape(c); if (s[0] !== me[0]) return -1e3;
+      return (same ? 3 : 0) + s.reduce((n, v, k) => n + (v === me[k] ? [0, 4, 1.5, .8, 6][k] : 0), 0)
+        - Math.abs(words(c) - words(first)) * 1.2 - Math.abs(Math.log((c.length + 2) / (first.length + 2))) * 3 + Math.random() * 1.5;
+    };
+    pool.map(p => [score(p), p[0]]).filter(p => p[0] > -100).sort((a, b) => b[0] - a[0]).forEach(([, c]) => out.length < 3 && add(c));
+    return out;
+  };
   const lessonQuiz = (items, code, lesson = {}) => {
     const due = () => { const r = state.review?.[lesson.id]?.q || {}; return items.filter(([q]) => r[q] && r[q].d <= DAY()); };
     const remember = (question, right) => {
@@ -733,7 +764,7 @@
     const button = (cls, text, on) => { const b = el('button', cls, text); b.type = 'button'; b.addEventListener('click', on); return b; };
     const row = (...items) => { const r = el('div', 'fn-vocab-modes'); r.append(...items); return r; };
     const n = Math.min(items.length, 10), sep = /\s\/\s/;
-    const intro = () => (only(false), peek.hidden = true, body.replaceChildren(el('p', 'fn-quiz-progress', `${n} questions on this page. Type the answer, then check it.`
+    const intro = () => (only(false), peek.hidden = true, body.replaceChildren(el('p', 'fn-quiz-progress', `${n} questions on this page: pick the right answer, or say whether it’s true or false.`
       + (due().length ? ` ${due().length === 1 ? 'One you missed before comes' : due().length + ' you missed before come'} first.` : '')),
       row(button('fn-study-btn', 'Start the quiz', run))));
     const run = () => {
@@ -742,34 +773,43 @@
       only(true); peek.hidden = false; box.scrollIntoView({ block: 'start' });
       const ask = () => {
         if (i === round.length) return finish();
-        const [question, answer] = round[i], [first, ...also] = answer.split(sep);
-        const form = el('form', 'fn-study-add fn-quiz-answer'), input = el('input');
-        input.type = 'text'; input.autocomplete = 'off'; input.spellcheck = false; input.setAttribute('autocapitalize', 'off');
-        input.lang = code; input.placeholder = 'Your answer…'; input.setAttribute('aria-label', 'Your answer');
-        const check = el('button', 'fn-study-btn', 'Check'); check.type = 'submit';
-        form.append(input, check);
-        const keys = cyrillicKeys(input); if (keys) form.append(keys);
+        const [question, answer] = round[i], [first, ...also] = answer.split(sep).map(x => x.trim());
+        const others = choicesFor(lesson.quiz, round[i]);
+        // About one question in three is true or false: the statement shows the right answer or one of the wrong ones
+        const tf = others.length && Math.random() < 1 / 3, claim = tf && Math.random() < .5 ? first : others[0];
         const result = el('div', 'fn-quiz-result'); result.setAttribute('aria-live', 'polite');
+        const picks = el('div', 'fn-quiz-choices' + (tf ? ' fn-quiz-tf' : ''));
         const next = () => { i++; ask(); };
-        form.addEventListener('submit', e => {
-          e.preventDefault(); if (input.disabled) return;
-          const right = matches(input.value, answer, sep);
-          input.disabled = check.disabled = true;
+        const answered = (right, chosen, correctButton) => {
+          [...picks.children].forEach(b => b.disabled = true);
+          chosen.classList.add(right ? 'fn-quiz-right' : 'fn-quiz-wrong'); if (!right) correctButton?.classList.add('fn-quiz-right');
           if (right) score++; else missed.push(round[i]);
-          const before = state.review?.[lesson.id]?.q?.[question]; remember(question, right);
+          remember(question, right);
           const sol = el('p', 'fn-quiz-solution', first); sol.lang = code;
-          result.replaceChildren(el('p', 'fn-quiz-verdict', right ? 'Right.' : input.value.trim() ? 'Not quite. The answer:' : 'The answer:'), sol);
-          if (also.length) { const more = el('p', 'fn-quiz-verdict', 'Also right: ' + also.slice(0, 4).join(' · ') + (also.length > 4 ? ' · and other ways' : '')); more.lang = code; result.append(more); }
-          const go = button('fn-study-btn', i + 1 === round.length ? 'See my score' : 'Next', next), buttons = [go];
-          if (!right) buttons.push(button('fn-highlight-mode', 'I was right', () => {
-            missed.pop(); score++;
-            // "I was right" counts as right: put back what was saved before the miss, then move it on
-            const rec = state.review?.[lesson.id]; if (rec) { if (before) rec.q[question] = before; else delete rec.q[question]; }
-            remember(question, true); next(); }));
-          result.append(row(...buttons)); go.focus();
-        });
-        body.replaceChildren(el('p', 'fn-quiz-progress', `${i + 1} of ${round.length}`), el('p', 'fn-quiz-q', question), form, result);
-        input.focus({ preventScroll: true }); box.scrollIntoView({ block: 'nearest' });
+          result.replaceChildren(el('p', 'fn-quiz-verdict', right ? 'Right.' : 'Not quite. The answer:'), sol);
+          const more = also.filter(a => plain(a) !== plain(first)).slice(0, 4);
+          if (more.length) { const p = el('p', 'fn-quiz-verdict', 'Also said: ' + more.join(' · ')); p.lang = code; result.append(p); }
+          const go = button('fn-study-btn', i + 1 === round.length ? 'See my score' : 'Next', next);
+          result.append(row(go)); go.focus({ preventScroll: true });
+        };
+        const ask_ = el('p', 'fn-quiz-q');
+        if (tf) {
+          // a question with a blank (…) is filled in; any other shows its question with the proposed answer under it
+          const blank = /\s*(?:…|\.\.\.)\s*\??/;
+          if (blank.test(question)) ask_.textContent = question.replace(blank, (m, at, all) => ' ' + claim + (/^[\s]*[^\s,.;:!?)]/.test(all.slice(at + m.length)) ? ' ' : '')).trim();
+          else { ask_.textContent = question; const c = el('span', 'fn-quiz-claim', claim); c.lang = code; ask_.append(c); }
+          const yes = button('fn-quiz-choice', 'True', () => answered(claim === first, yes, claim === first ? null : no));
+          const no = button('fn-quiz-choice', 'False', () => answered(claim !== first, no, claim === first ? yes : null));
+          // when the statement was true, a wrong "False" lights up "True" as the right one, and the other way round
+          picks.append(yes, no);
+        } else {
+          ask_.textContent = question;
+          const opts = [first, ...others].map(x => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+          let right;
+          opts.forEach(o => { const b = button('fn-quiz-choice', o, () => answered(o === first, b, right)); b.lang = code; if (o === first) right = b; picks.append(b); });
+        }
+        body.replaceChildren(el('p', 'fn-quiz-progress', `${i + 1} of ${round.length}` + (tf ? ' · true or false?' : '')), ask_, picks, result);
+        box.scrollIntoView({ block: 'nearest' });
       };
       const finish = () => {
         only(false); peek.hidden = true; // the notes come back to look things up
@@ -938,7 +978,7 @@
       const p = el('p', 'fn-lesson-exercise'), a = el('a', null, x.text + ' →'); a.href = x.href; p.append(a); sec.append(p);
     });
     const quiz = (window.FN_LESSON_QUIZZES || {})[lesson.id];
-    if (quiz?.length) sec.append(lessonQuiz(quiz, VOCAB[topic]?.[1] || 'en', { id: original.id, title: lesson.title + ' · ' + name }));
+    if (quiz?.length) sec.append(lessonQuiz(quiz, VOCAB[topic]?.[1] || 'en', { id: original.id, quiz: lesson.id, title: lesson.title + ' · ' + name }));
     const footer = el('nav', 'fn-lesson-footer'); footer.setAttribute('aria-label', 'Other lessons');
     const prev = lessons[index - 1], next = lessons[index + 1];
     if (prev) { const link = el('a', 'fn-study-back', '← Previous: ' + prev.title); link.href = '#' + prev.id; footer.append(link); }

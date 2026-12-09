@@ -268,9 +268,13 @@ a separate Europe close-up, the map legend or the trip buttons under the map on 
   Schleicher's fable), mapped by `pages` like Opera. No path for Hittite (Nicky's call). Opera keeps its "Further study" list
   (Nicky's call): each step opens study notes (`opera-study-lessons.js`) where her First Nights notes don't discuss it,
   and her own Voices page for voice types (`pages` in its TOPICS entry).
-- Every French, Russian, Linguistics, Silver Age, Tocharian, Avestan, Opera and PIE study-notes lesson ends with a typed quiz (`FN_LESSON_QUIZZES` in `assets/lesson-quizzes.js`,
-  `[question, answer]`, alternatives split by " / "): up to ten questions shuffled, Check shows the answer, "I was right"
-  overrides. While a quiz runs the page's notes are hidden (Nicky could see the answers just above); "Show my notes"
+- Every French, Russian, Linguistics, Silver Age, Tocharian, Avestan, Opera, PIE and Hittite study-notes lesson ends with a quiz (`FN_LESSON_QUIZZES` in `assets/lesson-quizzes.js`,
+  `[question, answer]`, alternatives split by " / "): up to ten questions shuffled. **Multiple choice and true/false, never typed**
+  (Nicky, Dec 2026: "not a memorising lines competition"): about one in three is true/false (a blank "…" is filled in with the right or a
+  wrong answer, otherwise the proposed answer shows under the question), the rest are four options. Wrong options are hand-written in
+  `FN_QUIZ_CHOICES` (same file, by lesson id and exact question; all of Silver Age has them) or a third item `[q, a, [w, w, w]]`;
+  otherwise `choicesFor` in `study.js` draws them from the other answers of the lesson and topic most like the right one, and years get
+  nearby years. Write hand-made ones for new lessons. While a quiz runs the page's notes are hidden (Nicky could see the answers just above); "Show my notes"
   brings them back, and they return by themselves at the score. New lessons need a quiz entry too.
 - **Teachers' exercises** (`assets/french-exercises.js`, loaded before `study.js`): handouts her teachers give, word for word, each its own
   lesson-styled page with a typed box per blank, Check (accents gently corrected, "I was right"), and a short "why" per answer (Claude's key,
