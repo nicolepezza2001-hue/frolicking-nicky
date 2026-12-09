@@ -369,7 +369,11 @@ window.FN_LESSON_QUIZZES = {
     ['The puff of air in English pin is called…', 'aspiration'],
     ['Square brackets or slashes for phonemic transcription?', 'slashes'],
     ['The mid central vowel is called…', 'schwa'],
-    ['The IPA mark for a long sound', 'ː']
+    ['The IPA mark for a long sound', 'ː'],
+    ['Plosives, fricatives and affricates together are called…', 'obstruents'],
+    ['Zulu clicks and Georgian ejectives use a different… (what?)', 'airstream / airstream mechanism'],
+    ['Mandarin mā / mǎ: pitch that changes the word is called…', 'tone'],
+    ['The dark [ɫ] of Russian hard л is…', 'velarised / velarized / velarisation']
   ],
   'ling-phonology': [
     ['Two words that differ in one sound only', 'a minimal pair / minimal pair'],
@@ -380,7 +384,11 @@ window.FN_LESSON_QUIZZES = {
     ['Latin hominem → Spanish hombre (b added). The process?', 'epenthesis'],
     ['The rules for which sound clusters a language allows', 'phonotactics'],
     ['In cat, [t] is the syllable’s…', 'coda'],
-    ['In Hindi, [p] and [pʰ] are separate…', 'phonemes']
+    ['In Hindi, [p] and [pʰ] are separate…', 'phonemes'],
+    ['Russian луг and лук both sound [luk]. The term for the lost contrast?', 'neutralisation / neutralization'],
+    ['Turkish ev-ler but at-lar. The process?', 'vowel harmony'],
+    ['Russian за́мок / замо́к show that stress is…', 'phonemic / contrastive / distinctive'],
+    ['The ranking vowels > glides > liquids > nasals > fricatives > stops', 'the sonority hierarchy / sonority hierarchy / sonority']
   ],
   'ling-morphology': [
     ['The smallest unit with meaning', 'morpheme / a morpheme'],
@@ -392,7 +400,11 @@ window.FN_LESSON_QUIZZES = {
     ['Latin pe-pul-ī: the process?', 'reduplication'],
     ['German ge-spiel-t: the process?', 'circumfixation'],
     ['Turkish ev-ler-im-de: which type of language?', 'agglutinative'],
-    ['One ending, several meanings at once (Russian -ам)', 'fusional']
+    ['One ending, several meanings at once (Russian -ам)', 'fusional'],
+    ['Russian книг (genitive plural, no ending) has a … morpheme', 'zero'],
+    ['колхоз from коллективное хозяйство is a … compound', 'stump'],
+    ['One form for several cells of a paradigm (книги)', 'syncretism'],
+    ['editor → to edit is called…', 'back-formation / backformation']
   ],
   'ling-syntax': [
     ['The word that gives a phrase its type', 'head / the head'],
@@ -402,7 +414,11 @@ window.FN_LESSON_QUIZZES = {
     ['le case bianche, all feminine plural: agreement or government?', 'agreement'],
     ['OV languages tend to have prepositions or postpositions?', 'postpositions'],
     ['Optional detail like quickly in eat quickly', 'adjunct / an adjunct'],
-    ['A group of words that works as a unit', 'constituent / a constituent / phrase']
+    ['A group of words that works as a unit', 'constituent / a constituent / phrase'],
+    ['Книгу читает мама: where does Russian put new information?', 'at the end / end / last'],
+    ['Specifier, head, complement: the theory that every phrase has this shape', 'X-bar / X-bar theory / x bar'],
+    ['Мне нравится музыка: the person who likes is in which case?', 'dative'],
+    ['Russian в школу (motion): which case?', 'accusative']
   ],
   'ling-alignment': [
     ['The four alignment types in Harris & Campbell', 'ergative, active, accusative, double oblique / ergative active accusative double oblique'],
@@ -432,7 +448,11 @@ window.FN_LESSON_QUIZZES = {
     ['Comparing close dialects one difference at a time (Kayne)', 'microparameters / microparametric syntax'],
     ['All variation lies in functional features of the lexicon: the … conjecture', 'Borer-Chomsky / Borer Chomsky'],
     ['The one operation of Minimalism', 'Merge'],
-    ['Unstressed clitics in second position: … law', 'Wackernagel’s / Wackernagel']
+    ['Unstressed clitics in second position: … law', 'Wackernagel’s / Wackernagel'],
+    ['In Jean ne mange pas, the verb has moved to the left of which word?', 'pas'],
+    ['*Who do you think that left? shows the … effect', 'that-trace'],
+    ['The operation that combines two items into a set', 'Merge'],
+    ['Florentine la Maria la parla: la before parla is a subject…', 'clitic']
   ],
   'ling-semantics-pragmatics': [
     ['Rose is a … of flower', 'hyponym'],
@@ -444,7 +464,11 @@ window.FN_LESSON_QUIZZES = {
     ['Can you pass the salt? is an … speech act', 'indirect'],
     ['Grice’s maxim: be relevant', 'relation'],
     ['Grice’s maxim: say as much as is needed', 'quantity'],
-    ['Some of the students passed suggests not all did. This inference is an…', 'implicature']
+    ['Some of the students passed suggests not all did. This inference is an…', 'implicature'],
+    ['buy / sell: which kind of antonyms?', 'converse / converses'],
+    ['A robin is a better bird than a penguin. The theory?', 'prototype theory / prototypes / prototype'],
+    ['Which can be cancelled: implicature or entailment?', 'implicature'],
+    ['TIME IS MONEY is a conceptual…', 'metaphor']
   ],
   'ling-historical': [
     ['PIE *p → Germanic …', 'f'],
@@ -456,7 +480,11 @@ window.FN_LESSON_QUIZZES = {
     ['Who said sound laws have no exceptions (1870s)?', 'the Neogrammarians / Neogrammarians'],
     ['Latin cantare habeo → Italian canterò: the process?', 'grammaticalisation / grammaticalization'],
     ['deer once meant any animal: broadening or narrowing?', 'narrowing'],
-    ['The symbol that marks a reconstructed form', '*']
+    ['The symbol that marks a reconstructed form', '*'],
+    ['Pitā́ / fadar but bhrā́tā / broþar: whose law?', 'Verner / Verner’s law / Verners law'],
+    ['Greek θρίξ / τριχός: whose law?', 'Grassmann / Grassmann’s law / Grassmanns law'],
+    ['Who matched Hittite ḫ with the predicted laryngeals (1927)?', 'Kuryłowicz / Kurylowicz'],
+    ['ne → ne…pas → pas: the name of this cycle', 'Jespersen’s cycle / Jespersen / Jespersens cycle']
   ],
   'ling-families-typology': [
     ['The family of Swahili, Yoruba and Zulu', 'Niger-Congo'],
@@ -468,7 +496,11 @@ window.FN_LESSON_QUIZZES = {
     ['Latin centum, Avestan satəm: the two groups', 'centum and satem'],
     ['Unrelated languages grown alike through contact', 'Sprachbund / a Sprachbund'],
     ['A pidgin that children learn as a first language becomes a…', 'creole'],
-    ['If a language is VSO, it has…', 'prepositions']
+    ['If a language is VSO, it has…', 'prepositions'],
+    ['Which branch probably split from Indo-European first?', 'Anatolian'],
+    ['Russian сто beside Latin centum: Russian is a … language', 'satem'],
+    ['French nouns with Cree verbs: the mixed language', 'Michif'],
+    ['Greek θα, Bulgarian ще: a Balkan future formed with which verb?', 'want / to want']
   ],
   'ling-sociolinguistics': [
     ['A variety tied to a region', 'dialect / a dialect'],
@@ -479,7 +511,11 @@ window.FN_LESSON_QUIZZES = {
     ['Two varieties with separate jobs, high and low', 'diglossia'],
     ['Moving between languages in one conversation', 'code-switching / code switching'],
     ['“A language is a dialect with an army and navy.” Who?', 'Max Weinreich / Weinreich'],
-    ['Pronouns like tu / vous, ты / вы are called…', 'T-V pronouns / TV pronouns / T and V pronouns / T-V / T and V']
+    ['Pronouns like tu / vous, ты / вы are called…', 'T-V pronouns / TV pronouns / T and V pronouns / T-V / T and V'],
+    ['Lower middle class speakers overshooting the prestige form', 'hypercorrection'],
+    ['Slovak beside Czech is a language by elaboration. Kloss’s German term?', 'Ausbau / Ausbausprache'],
+    ['The key measure of a language’s survival (Fishman)', 'intergenerational transmission / transmission to children'],
+    ['Brown and Gilman’s two forces behind T and V', 'power and solidarity / power, solidarity']
   ],
   'ling-writing-systems': [
     ['A script of consonants only, vowels optional', 'abjad / an abjad'],
@@ -491,7 +527,11 @@ window.FN_LESSON_QUIZZES = {
     ['Who deciphered Egyptian hieroglyphs?', 'Champollion / Jean-François Champollion'],
     ['Who showed Hittite was Indo-European?', 'Hrozný / Bedřich Hrozný / Hrozny'],
     ['The script behind Devanagari and the Tocharian script', 'Brāhmī / Brahmi'],
-    ['Alternating direction, like an ox ploughing', 'boustrophedon']
+    ['Alternating direction, like an ox ploughing', 'boustrophedon'],
+    ['Champollion began with the cartouches of Ptolemy and…', 'Cleopatra'],
+    ['The year of the Russian spelling reform that removed ѣ', '1918'],
+    ['Why is город spelled with д? Russian spelling is…', 'morphological / morphological principle'],
+    ['Greek turned Phoenician aleph into which letter?', 'A / alpha / Α']
   ],
   // Silver Age poetry: Nicky's lessons
   'silver-age-lesson-1': [
