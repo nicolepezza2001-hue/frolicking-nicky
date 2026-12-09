@@ -932,6 +932,7 @@ window.FN_FRENCH_LESSONS = [
     "id": "french-slang",
     "kicker": "Study notes · French",
     "title": "Slang and spoken French",
+    "dropped": { "verlan-one-table": "More verlan: the Oh là là list" },
     "blocks": [
       {
         "type": "note",
@@ -1153,62 +1154,11 @@ window.FN_FRENCH_LESSONS = [
             "cimer",
             "merci",
             "thanks"
-          ]
-        ]
-      },
-      {
-        "added": "verlan-ohlala",
-        "type": "heading",
-        "text": "More verlan: the Oh là là list"
-      },
-      {
-        "added": "verlan-ohlala",
-        "type": "note",
-        "text": "Every word from Oh là là French Course’s article « C’est quoi le verlan ? »."
-      },
-      {
-        "added": "verlan-ohlala",
-        "type": "table",
-        "head": [
-          "Verlan",
-          "From",
-          "English"
-        ],
-        "rows": [
-          [
-            "ouf",
-            "fou",
-            "crazy, amazing"
           ],
           [
             "verlan",
             "l’envers",
             "back to front, inside out"
-          ],
-          [
-            "chelou",
-            "louche",
-            "dodgy, weird"
-          ],
-          [
-            "une meuf",
-            "une femme",
-            "a woman; a girlfriend"
-          ],
-          [
-            "zarbi",
-            "bizarre",
-            "weird, strange"
-          ],
-          [
-            "une teuf",
-            "une fête",
-            "a party"
-          ],
-          [
-            "vénère",
-            "énervé",
-            "annoyed, angry"
           ],
           [
             "pécho",
@@ -1221,21 +1171,17 @@ window.FN_FRENCH_LESSONS = [
             "stupid, dim"
           ],
           [
-            "relou",
-            "lourd",
-            "annoying, a pain"
+            "la reum",
+            "mère",
+            "mum, mother"
           ],
           [
             "Laisse béton !",
             "Laisse tomber !",
             "Forget it! Drop it!"
-          ],
-          [
-            "la reum",
-            "la mère",
-            "mum, mother"
           ]
-        ]
+        ],
+        "addedRows": { "verlan-one-table": 5 }
       },
       {
         "type": "heading",
