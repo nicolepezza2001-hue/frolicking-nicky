@@ -1157,6 +1157,87 @@ window.FN_FRENCH_LESSONS = [
         ]
       },
       {
+        "added": "verlan-ohlala",
+        "type": "heading",
+        "text": "More verlan: the Oh là là list"
+      },
+      {
+        "added": "verlan-ohlala",
+        "type": "note",
+        "text": "Every word from Oh là là French Course’s article « C’est quoi le verlan ? »."
+      },
+      {
+        "added": "verlan-ohlala",
+        "type": "table",
+        "head": [
+          "Verlan",
+          "From",
+          "English"
+        ],
+        "rows": [
+          [
+            "ouf",
+            "fou",
+            "crazy, amazing"
+          ],
+          [
+            "verlan",
+            "l’envers",
+            "back to front, inside out"
+          ],
+          [
+            "chelou",
+            "louche",
+            "dodgy, weird"
+          ],
+          [
+            "une meuf",
+            "une femme",
+            "a woman; a girlfriend"
+          ],
+          [
+            "zarbi",
+            "bizarre",
+            "weird, strange"
+          ],
+          [
+            "une teuf",
+            "une fête",
+            "a party"
+          ],
+          [
+            "vénère",
+            "énervé",
+            "annoyed, angry"
+          ],
+          [
+            "pécho",
+            "choper",
+            "to pull, to get off with someone; to nab"
+          ],
+          [
+            "teubé",
+            "bête",
+            "stupid, dim"
+          ],
+          [
+            "relou",
+            "lourd",
+            "annoying, a pain"
+          ],
+          [
+            "Laisse béton !",
+            "Laisse tomber !",
+            "Forget it! Drop it!"
+          ],
+          [
+            "la reum",
+            "la mère",
+            "mum, mother"
+          ]
+        ]
+      },
+      {
         "type": "heading",
         "text": "How people really speak"
       },
