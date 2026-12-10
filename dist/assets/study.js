@@ -50,6 +50,7 @@
         ['Alexander Blok', 'Lesson 3 · Lyubov and the Beautiful Lady, the city, Russia as a woman, The Twelve.', 'Lesson 3 · Lyubov and the Beautiful Lady, the city, Russia as a woman, The Twelve.'],
         ['Andrey Bely', 'Lesson 4 · The mathematician’s son, Sophia, The Silver Dove and Petersburg.', 'Lesson 4 · The mathematician’s son, Sophia, The Silver Dove and Petersburg.'],
         ['Ivan Bunin', 'Lesson 5 · The lost estate, Antonov Apples, The Village, love, exile and the Nobel Prize.', 'Lesson 5 · The lost estate, Antonov Apples, The Village, love, exile and the Nobel Prize.'],
+        ['Gippius & Merezhkovsky', 'Lesson 6 · Life as a work of art, the salon, Christ and Antichrist, the Religious-Philosophical Meetings, exile.', 'Lesson 6 · Life as a work of art, the salon, Christ and Antichrist, the Religious-Philosophical Meetings, exile.'],
         ['Andrei Bely & Vyacheslav Ivanov', 'Symbolism at its most mystical, and Ivanov’s Tower salon.', 'Il simbolismo più mistico e il salotto della Torre di Ivanov.'],
         ['Nikolai Gumilev', 'The Poets’ Guild and the Acmeist manifesto: clarity, the thing itself.', 'La Corporazione dei poeti e il manifesto acmeista: chiarezza, la cosa in sé.'],
         ['Anna Akhmatova', 'The early lyrics (Evening, Rosary), then Requiem.', 'Le prime liriche (La sera, Il rosario), poi Requiem.'],
@@ -287,6 +288,11 @@
   if (!state.moved.saBunin) {
     for (let i = 12; i >= 4; i--) if (state.done['silver-age:' + i]) { state.done['silver-age:' + (i + 1)] = true; delete state.done['silver-age:' + i]; }
     state.moved.saBunin = 1; save();
+  }
+  // And for "Gippius & Merezhkovsky", Silver Age step 6 (lesson 6): the steps after Bunin move down one (once)
+  if (!state.moved.saGippius) {
+    for (let i = 13; i >= 5; i--) if (state.done['silver-age:' + i]) { state.done['silver-age:' + (i + 1)] = true; delete state.done['silver-age:' + i]; }
+    state.moved.saGippius = 1; save();
   }
 
   const LESSONS = [
