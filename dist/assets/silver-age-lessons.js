@@ -1519,6 +1519,584 @@ window.FN_SILVER_AGE_LESSONS = [
     ]
   },
   {
+    "id": "silver-age-gippius-merezhkovsky",
+    "number": 6,
+    "title": "Zinaida Gippius and Dmitry Merezhkovsky",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "Two writers, one project"
+      },
+      {
+        "type": "note",
+        "text": "Zinaida Nikolaevna Gippius (Зинаида Николаевна Гиппиус, 1869–1945) and Dmitry Sergeyevich Merezhkovsky (Дмитрий Сергеевич Мережковский, 1865–1941) met in 1888 at Borjomi, a spa town in Georgia, and married the following year, in 1889. She was nineteen, he was twenty-three."
+      },
+      {
+        "type": "note",
+        "text": "They stayed together until his death in 1941, fifty-two years, and by Gippius’s own account they never spent a single day apart. There was always a rumour that the marriage was never physically consummated."
+      },
+      {
+        "type": "note",
+        "text": "There were rumours too that Gippius was intersex. Whatever the truth, the two of them were far more interested in an intellectual and literary partnership than in a conventional marriage: a lifelong partnership built on a shared interest in religion, philosophy and the transformation of culture."
+      },
+      {
+        "type": "note",
+        "text": "At the start they made an agreement: she would write poetry and he would write prose. She broke it, and ventured into prose too: short stories, novels, plays, criticism."
+      },
+      {
+        "type": "note",
+        "text": "Their approaches differed. Merezhkovsky worked on the large scale: history, philosophy, religion. Gippius worked on the inner scale: individual consciousness, identity, desire."
+      },
+      {
+        "type": "heading",
+        "text": "Beyond realism: the soul, not the body"
+      },
+      {
+        "type": "note",
+        "text": "Conventional realism, the realism of Turgenev and Tolstoy, was fading. Like the other Symbolists, they rejected positivism and the 19th-century faith in recording observable facts. People wanted a deeper exploration of psychology."
+      },
+      {
+        "type": "note",
+        "text": "For them the desires of the body were not as important as those of the soul: where is the soul going, what is the end of your spiritual search? Literature becomes a means of metaphysical inquiry."
+      },
+      {
+        "type": "note",
+        "text": "They lived through one of the most disturbed periods of Russian history (famine, 1905, war, two revolutions in 1917, civil war), but they were not interested in recording it, because chronicling events is not literature. What mattered was how the individual processes them."
+      },
+      {
+        "type": "heading",
+        "text": "Жизнетворчество: life as a work of art"
+      },
+      {
+        "type": "note",
+        "text": "Жизнетворчество (zhiznetvorchestvo) means the creation of life as an artistic project: the writer’s personality becomes part of the literary work."
+      },
+      {
+        "type": "note",
+        "text": "Most writers before them wrote for money and did not think of their lives as a creative project. The Romantics did it, but not on purpose: Lord Byron lived his legend without designing it. Gippius and Merezhkovsky did it consciously: their production is not separate from their identity. Their public identity was deliberately constructed."
+      },
+      {
+        "type": "note",
+        "text": "Compare Chekhov: a very private person, besieged by admirers. He felt he had to answer all their letters, and he hated it. For Zinaida and Dmitry, on the contrary, public relations and the promotion of their duo were an essential part of their life. Today we take it for granted that writers should be on Instagram and YouTube, that writing is not enough; at the time it was highly unusual."
+      },
+      {
+        "type": "note",
+        "text": "They projected the image of the most glamorous couple in Russia. It was not enough to be published: you needed to be known. Dostoevsky and Dickens had already given public readings and answered questions from the audience, which was a kind of marketing, but the couple made it professional."
+      },
+      {
+        "type": "note",
+        "text": "They did it by being as unconventional as possible. Zinaida cross-dressed all the time; every gathering was a performance. Everything promoted their personalities, and therefore their works. And they could carry it off because they were genuinely brilliant."
+      },
+      {
+        "type": "note",
+        "text": "Gippius was tall, red-haired, thin, with a lorgnette she raised to inspect people; contemporaries called her the “Decadent Madonna” and the “White Devil”. Léon Bakst painted her in 1906 in a boy’s costume, breeches and all, stretched out with a languid, mocking look."
+      },
+      {
+        "type": "heading",
+        "text": "The Merezhkovsky salon"
+      },
+      {
+        "type": "note",
+        "text": "Saint Petersburg, the capital, was the city you went to if you wanted to become famous. In their apartment in the Muruzi House on Liteyny Prospekt the couple ran a literary salon: weekly gatherings of a hundred, a hundred and fifty people, where all the major figures of the Silver Age came: Alexander Blok, Andrei Bely, Valery Bryusov, Fyodor Sologub, Vasily Rozanov, Vyacheslav Ivanov. Not being invited meant social and literary death."
+      },
+      {
+        "type": "note",
+        "text": "It was a centre of literary and philosophical debate: religion, aesthetics, sexuality, modernity. Gippius wrote sharp critiques of her contemporaries, witty and not at all nice, and that was part of her fascination. She was one of the first to recognise Blok, and their magazine printed his early poems."
+      },
+      {
+        "type": "note",
+        "text": "The foundations of what came next were laid at these gatherings. The main thing they challenged was Russian Orthodoxy."
+      },
+      {
+        "type": "heading",
+        "text": "The crisis of the Church"
+      },
+      {
+        "type": "note",
+        "text": "The Russian Orthodox Church was in a crisis of lost spirituality: for most educated people it was a place to go for a wedding and a funeral, and not much else. Russian literature had contributed to this: most novels were against the Church, and the Church was not able to support the spiritual quest of the intelligentsia."
+      },
+      {
+        "type": "note",
+        "text": "It happens to every religious movement: the momentum is lost. The Church avoided discussing the things that really mattered (sexuality, aesthetics, the body, art), and Zinaida and Dmitry tried to bring them back in. Their dream was a “new religious consciousness”: a Third Testament, a Church of the Holy Spirit that would reconcile spirit and flesh."
+      },
+      {
+        "type": "heading",
+        "text": "Merezhkovsky’s manifesto of Symbolism (1893)"
+      },
+      {
+        "type": "note",
+        "text": "Merezhkovsky was behind the philosophy of the Symbolist movement. In 1893 he wrote about the causes of the decline of Russian literature: «О причинах упадка и о новых течениях современной русской литературы» (On the Causes of the Decline and on the New Currents in Contemporary Russian Literature). It was the manifesto of Russian Symbolism, and Tolstoy was still alive and writing."
+      },
+      {
+        "type": "note",
+        "text": "He formulated three principles of the new art: мистическое содержание, mystical content; символы, symbols; расширение художественной впечатлительности, the expansion of artistic sensitivity (impressionability)."
+      },
+      {
+        "type": "note",
+        "text": "How do you expand your sensitivity? By experimenting: with substances, with sex, with every form of protest against 19th-century propriety and conventionality."
+      },
+      {
+        "type": "heading",
+        "text": "Against useful art"
+      },
+      {
+        "type": "note",
+        "text": "Literature had been seen as a tool for social commentary: you wrote about social issues to solve a problem, or at least to describe it. This became especially popular after the emancipation of the serfs in 1861, when the left wanted novels relevant to the people. The radical critics (Chernyshevsky, Dobrolyubov, Pisarev) judged every book by its usefulness; the nihilists were mocked for saying a pair of boots was worth more than Shakespeare."
+      },
+      {
+        "type": "note",
+        "text": "Anna Karenina was read as social commentary: for these readers Levin’s part was the central one. Tolstoy had wrapped a book on agrarian economics in the wrapper of a marital affair, a thirst trap. Flaubert’s Madame Bovary also describes reality, but without giving recipes for changing it, and the critics wanted to see a remedy in novels. That is partly why Tolstoy went on to proselytise."
+      },
+      {
+        "type": "note",
+        "text": "The rule was: art must be useful for social change; if your art is not socially useful, you are not an artist. The Symbolists were against this. For them literature is a means of approaching invisible realities."
+      },
+      {
+        "type": "note",
+        "text": "They were influenced by Western Symbolism (Baudelaire, Verlaine, Mallarmé, Maeterlinck, Ibsen) and by religious philosophy, above all Vladimir Solovyov. For them Symbolism was a cultural movement, not merely an aesthetic school."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Дети ночи (1894)",
+          "Children of the Night"
+        ],
+        "rows": [
+          [
+            "Устремляя наши очи",
+            "Turning our eyes"
+          ],
+          [
+            "На бледнеющий восток,",
+            "Towards the paling east,"
+          ],
+          [
+            "Дети скорби, дети ночи,",
+            "Children of sorrow, children of night,"
+          ],
+          [
+            "Ждём, придёт ли наш пророк.",
+            "We wait: will our prophet come?"
+          ],
+          [
+            "Мы неведомое чуем,",
+            "We sense the unknown,"
+          ],
+          [
+            "И, с надеждою в сердцах,",
+            "And with hope in our hearts,"
+          ],
+          [
+            "Умирая, мы тоскуем",
+            "As we die, we long"
+          ],
+          [
+            "О несозданных мирах.",
+            "For worlds not yet created."
+          ],
+          [
+            "Дерзновенны наши речи,",
+            "Our words are daring,"
+          ],
+          [
+            "Но на смерть осуждены",
+            "But condemned to death are"
+          ],
+          [
+            "Слишком ранние предтечи",
+            "The too-early forerunners"
+          ],
+          [
+            "Слишком медленной весны.",
+            "Of a too-slow spring."
+          ],
+          [
+            "Погребённых воскресенье",
+            "The resurrection of the buried"
+          ],
+          [
+            "И, среди глубокой тьмы,",
+            "And, in the deep darkness,"
+          ],
+          [
+            "Петуха ночное пенье,",
+            "The cock’s crow in the night,"
+          ],
+          [
+            "Холод утра — это мы.",
+            "The cold of morning: that is us."
+          ],
+          [
+            "Мы — над бездною ступени,",
+            "We are steps above the abyss,"
+          ],
+          [
+            "Дети мрака, солнца ждём,",
+            "Children of darkness, we wait for the sun,"
+          ],
+          [
+            "Свет увидим и, как тени,",
+            "We shall see the light and, like shadows,"
+          ],
+          [
+            "Мы в лучах его умрём.",
+            "Die in its rays."
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "Merezhkovsky’s poem is a portrait of his generation: the forerunners of a new spiritual age who know they will not live to see it. The cock’s crow before dawn is also the cock that crowed when Peter denied Christ."
+      },
+      {
+        "type": "heading",
+        "text": "Christ and Antichrist"
+      },
+      {
+        "type": "note",
+        "text": "Merezhkovsky was nominated for the Nobel Prize in Literature many times; he was famous across Europe for Christ and Antichrist (Христос и Антихрист), a trilogy of historical novels: The Death of the Gods. Julian the Apostate (1895), set in the late Roman Empire; The Resurrection of the Gods. Leonardo da Vinci (1901), set in Renaissance Italy; and Antichrist. Peter and Alexis (1905), about Peter the Great."
+      },
+      {
+        "type": "note",
+        "text": "His idea: history is a conflict between religious and cultural principles, Christianity against paganism, spirit against flesh. Every great historical change is a spiritual crisis, and what he looks for is a synthesis of the opposing principles."
+      },
+      {
+        "type": "note",
+        "text": "Greek and Roman antiquity was known pretty well, and it was the measure of beauty and aestheticism. So the question is: if antiquity was so beautiful, how did the ugly, anti-aesthetic early Christianity win? Julian the Apostate, the emperor who tried to bring back the old gods, is the hero of that question."
+      },
+      {
+        "type": "note",
+        "text": "The Renaissance is a beautiful memory of antiquity: a turning away from the mortification of the flesh and a rediscovery of beauty. Leonardo is the man who holds both worlds in himself."
+      },
+      {
+        "type": "note",
+        "text": "In the third book, the Bible says that a stubborn, rebellious son should be put to death (Deuteronomy 21). Peter loved reform; his son Aleksey hated it, and was condemned to death and died in 1718, as the Bible says."
+      },
+      {
+        "type": "note",
+        "text": "Compare Ivan the Terrible, who killed his son in 1581 in a domestic squabble, in a fit of rage. Peter’s filicide was different: an ideological disagreement. And after Aleksey no son survived him, only two daughters (Anna and the future Empress Elizabeth)."
+      },
+      {
+        "type": "note",
+        "text": "Peter is a very controversial figure, too obsessed with the West, the Antichrist for the Old Believers. Merezhkovsky doesn’t take a stance: he lets the reader make up their own mind."
+      },
+      {
+        "type": "note",
+        "text": "He also wrote about the Decembrist revolt of 1825 (Alexander I, 1911, and December the Fourteenth, 1918), and there too he does not tell the reader what to think."
+      },
+      {
+        "type": "heading",
+        "text": "Zinaida Gippius: the literary personality"
+      },
+      {
+        "type": "note",
+        "text": "Gippius was talented in whatever she did, and very hard-working: poet, prose writer, dramatist, critic, essayist, diarist. She was one of the central figures of early Russian Symbolism."
+      },
+      {
+        "type": "note",
+        "text": "She had a private and a public persona. She sometimes wrote under a male pseudonym, most famously as the critic Антон Крайний (Anton Krainy, “Anton the Extreme”), but everybody knew it was her. Her poems are often written in the masculine form: the “I” of the poem is a man."
+      },
+      {
+        "type": "note",
+        "text": "She was not feminine in the conventional sense, and she rejected conventional femininity outright. She had affairs with men and with women. She experimented with gender and with literary identity, and she constructed a deliberately unconventional public persona."
+      },
+      {
+        "type": "note",
+        "text": "The divided self is the central subject of her poetry: the soul that wants heaven and is chained to the earth, the I that loves itself and cannot bear itself, closeness and loneliness at once."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Песня (1893)",
+          "Song"
+        ],
+        "rows": [
+          [
+            "Окно моё высоко над землёю,",
+            "My window is high above the earth,"
+          ],
+          [
+            "Высоко над землёю.",
+            "High above the earth."
+          ],
+          [
+            "Я вижу только небо с вечернею зарёю,",
+            "I see only the sky with the evening glow,"
+          ],
+          [
+            "С вечернею зарёю.",
+            "With the evening glow."
+          ],
+          [
+            "И небо кажется пустым и бледным,",
+            "And the sky seems empty and pale,"
+          ],
+          [
+            "Таким пустым и бледным...",
+            "So empty and pale..."
+          ],
+          [
+            "Оно не сжалится над сердцем бедным,",
+            "It will take no pity on a poor heart,"
+          ],
+          [
+            "Над моим сердцем бедным.",
+            "On my poor heart."
+          ],
+          [
+            "Увы, в печали безумной я умираю,",
+            "Alas, in mad sorrow I am dying,"
+          ],
+          [
+            "Я умираю,",
+            "I am dying,"
+          ],
+          [
+            "Стремлюсь к тому, чего я не знаю,",
+            "I strive towards what I do not know,"
+          ],
+          [
+            "Не знаю...",
+            "Do not know..."
+          ],
+          [
+            "И это желание не знаю откуда,",
+            "And this desire, I know not from where,"
+          ],
+          [
+            "Пришло откуда,",
+            "From where it came,"
+          ],
+          [
+            "Но сердце хочет и просит чуда,",
+            "But the heart wants and asks for a miracle,"
+          ],
+          [
+            "Чуда!",
+            "A miracle!"
+          ],
+          [
+            "О, пусть будет то, чего не бывает,",
+            "Oh, let there be what never happens,"
+          ],
+          [
+            "Никогда не бывает:",
+            "What never ever happens:"
+          ],
+          [
+            "Мне бледное небо чудес обещает,",
+            "The pale sky promises me miracles,"
+          ],
+          [
+            "Оно обещает,",
+            "It promises,"
+          ],
+          [
+            "Но плачу без слёз о неверном обете,",
+            "But I weep without tears over a faithless vow,"
+          ],
+          [
+            "О неверном обете...",
+            "Over a faithless vow..."
+          ],
+          [
+            "Мне нужно то, чего нет на свете,",
+            "I need what is not in this world,"
+          ],
+          [
+            "Чего нет на свете.",
+            "What is not in this world."
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "Her most famous lines: «Мне нужно то, чего нет на свете». The repeated half-lines are like an echo in an empty room; the longing has no object in this world, which is exactly the Symbolist longing for the invisible."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Посвящение (1894)",
+          "Dedication"
+        ],
+        "rows": [
+          [
+            "Небеса унылы и низки,",
+            "The heavens are dreary and low,"
+          ],
+          [
+            "Но я знаю — дух мой высок.",
+            "But I know: my spirit is high."
+          ],
+          [
+            "Мы с тобой так странно близки,",
+            "You and I are so strangely close,"
+          ],
+          [
+            "И каждый из нас одинок.",
+            "And each of us is alone."
+          ],
+          [
+            "Беспощадна моя дорога,",
+            "My road is merciless,"
+          ],
+          [
+            "Она меня к смерти ведёт.",
+            "It leads me to death."
+          ],
+          [
+            "Но люблю я себя, как Бога, —",
+            "But I love myself as God,"
+          ],
+          [
+            "Любовь мою душу спасёт.",
+            "Love will save my soul."
+          ],
+          [
+            "Если я на пути устану,",
+            "If I grow tired on the way,"
+          ],
+          [
+            "Начну малодушно роптать,",
+            "Begin to grumble faint-heartedly,"
+          ],
+          [
+            "Если я на себя восстану",
+            "If I rise up against myself"
+          ],
+          [
+            "И счастья осмелюсь желать, —",
+            "And dare to wish for happiness,"
+          ],
+          [
+            "Не покинь меня без возврата",
+            "Do not leave me, never to return,"
+          ],
+          [
+            "В туманные, трудные дни.",
+            "In the misty, difficult days."
+          ],
+          [
+            "Умоляю, слабого брата",
+            "I beg you: your weak brother,"
+          ],
+          [
+            "Утешь, пожалей, обмани.",
+            "Comfort him, pity him, deceive him."
+          ],
+          [
+            "Мы с тобою единственно близки,",
+            "You and I alone are close,"
+          ],
+          [
+            "Мы оба идём на восток.",
+            "We are both going to the east."
+          ],
+          [
+            "Небеса злорадны и низки,",
+            "The heavens are gloating and low,"
+          ],
+          [
+            "Но я верю — дух наш высок.",
+            "But I believe: our spirit is high."
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "“I love myself as God” scandalised readers in 1894. Note the masculine “weak brother”: the speaker is a man. The east is where the sun rises, as in Merezhkovsky’s poem of the same year: the two of them, walking towards the dawn."
+      },
+      {
+        "type": "heading",
+        "text": "The throuple"
+      },
+      {
+        "type": "note",
+        "text": "They were unconventional in love too. From 1901 they lived in a triple union with Dmitry Filosofov (Дмитрий Философов), younger than both of them; Zinaida was in love with him, and he moved in with them. We don’t know the balance of the triangle, who did what with whom, but they advertised it publicly. They called it their “triple union”, a little church of three, with its own private rituals."
+      },
+      {
+        "type": "note",
+        "text": "Filosofov stayed with them for some fifteen years, and left Russia with them in 1919."
+      },
+      {
+        "type": "heading",
+        "text": "The Religious-Philosophical Meetings (1901–1903)"
+      },
+      {
+        "type": "note",
+        "text": "No one had done it before: the couple and their circle invited the clergy (the more progressive part of it) to a dialogue with philosophers and writers. It was a breakthrough for Russian culture: the Church and the intelligentsia, which had not spoken to each other for decades, sat at the same table."
+      },
+      {
+        "type": "note",
+        "text": "The idea was born in their home, and the Meetings were held in the hall of the Geographical Society in Saint Petersburg, chaired by Bishop Sergius (the future Patriarch). There were twenty-two meetings, from November 1901 to April 1903."
+      },
+      {
+        "type": "note",
+        "text": "They discussed the position of the Church in society, freedom of conscience, religion and the state, marriage and divorce, sexuality, spirit and body."
+      },
+      {
+        "type": "note",
+        "text": "The results of the discussions were published in their magazine Новый путь (Novyi Put’, The New Path, 1903–1904). But nothing came of it: the Over-Procurator of the Holy Synod, Pobedonostsev, shut the Meetings down in 1903, and then revolution came."
+      },
+      {
+        "type": "heading",
+        "text": "At the centre of Russian modernism"
+      },
+      {
+        "type": "note",
+        "text": "The couple supported the revolution of 1905. They were the centre of Russian modernism, and their influence reached not only their acquaintances but the country in general, because a lot of people read Novyi Put’, even in the provinces. It was a platform for religious and literary debate, and it published the younger Symbolists, Blok and Bely among them."
+      },
+      {
+        "type": "note",
+        "text": "They shaped the second generation of Symbolists: Blok, Bely, Vyacheslav Ivanov all passed through their rooms. For them literature was an instrument of philosophical and spiritual exploration."
+      },
+      {
+        "type": "note",
+        "text": "Everything in their apartment was contemporary: nothing from the 19th century. Pictures, books, furniture, music: all done on purpose."
+      },
+      {
+        "type": "heading",
+        "text": "Revolution and exile"
+      },
+      {
+        "type": "note",
+        "text": "In 1917 came the Bolsheviks, and the couple did not agree with them: they were open enemies of the new regime. Gippius’s diaries of those years are a merciless record of Petrograd under the Bolsheviks."
+      },
+      {
+        "type": "note",
+        "text": "They were very lucky: they had just bought an apartment in Paris, so they already had a place to go. In December 1919 they crossed the front illegally and left Soviet Russia; they stayed first in Poland (Minsk, then Warsaw), where they hoped for a war against the Bolsheviks, and in 1920 they settled in Paris."
+      },
+      {
+        "type": "note",
+        "text": "In Paris they recreated the same salon on a lesser scale: their Sunday gatherings and the society “The Green Lamp” (Зелёная лампа, 1927–1939), where young émigré writers came to argue."
+      },
+      {
+        "type": "note",
+        "text": "They kept writing: Gippius poetry, diaries, criticism and memoirs (Живые лица, Living Faces, 1925, portraits of Blok, Bryusov, Rozanov and others); Merezhkovsky historical novels and religious philosophy. But writers had earned a lot during the Silver Age (Gorky more than everybody else), and in exile money was tight."
+      },
+      {
+        "type": "note",
+        "text": "When Bunin got the Nobel Prize in 1933, Zinaida was furious: she wanted Dmitry to win it, and it would have helped them economically."
+      },
+      {
+        "type": "note",
+        "text": "Merezhkovsky’s hatred of Bolshevism led him to look for anyone who might destroy it: he admired Mussolini, and in 1941 he was accused of speaking in favour of Hitler’s war on the Soviet Union, which left him isolated among the émigrés. He died in Paris in December 1941; Gippius died in 1945. They are buried together at Sainte-Geneviève-des-Bois, the cemetery of the Russian émigrés."
+      },
+      {
+        "type": "heading",
+        "text": "Origins"
+      },
+      {
+        "type": "note",
+        "text": "Dmitry came from the nobility: his father was a court official in Saint Petersburg, where he was born in 1865."
+      },
+      {
+        "type": "note",
+        "text": "Zinaida was born in 1869 in Belyov, in the Tula province. Her family (Hippius, Russified as Гиппиус) was of foreign origin: in class it was traced to the time of Peter the Great, when many Swedes captured in the Northern War stayed in Russia and married into the Russian nobility. The family itself traced its line further back, to a German, von Hippius, who settled in Moscow in the 16th century."
+      }
+    ]
+  },
+  {
     "id": "silver-age-bely-ivanov",
     "kicker": "Study notes · Silver Age poetry",
     "title": "Andrei Bely & Vyacheslav Ivanov",
