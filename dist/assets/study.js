@@ -440,7 +440,7 @@
     const box = el('div', 'fn-vocab'), words = (state.vocab[id] ||= []);
     const head = el('div', 'fn-vocab-head'), label = el('p', 'fn-study-label', 'Test yourself');
     const modes = el('div', 'fn-vocab-modes'); modes.setAttribute('role', 'group'); modes.setAttribute('aria-label', 'Test yourself');
-    let mode = 'both', order = null;
+    let mode = 'both', order = null, onlyStarred = false;
     const btns = [['both', 'Show both'], ['word', 'Hide ' + lang], ['en', 'Hide English']].map(([m, txt]) => {
       const b = el('button', 'fn-vocab-mode', txt); b.type = 'button'; b.dataset.mode = m;
       b.addEventListener('click', () => { mode = m; draw(); }); modes.append(b); return b;
@@ -448,6 +448,11 @@
     const shuffle = el('button', 'fn-vocab-mode', 'Shuffle'); shuffle.type = 'button';
     shuffle.addEventListener('click', () => { order = words.map(w => w.id).sort(() => Math.random() - .5); draw(); });
     modes.append(shuffle);
+    // Stars mark the words Nicky wants to learn first; "Starred" narrows the list to them
+    const starred = () => words.filter(w => w.star);
+    const starBtn = el('button', 'fn-vocab-mode', 'Starred'); starBtn.type = 'button';
+    starBtn.addEventListener('click', () => { onlyStarred = !onlyStarred; draw(); });
+    modes.append(starBtn);
     head.append(label, modes);
     // Search: narrows the list as she types, on either side, ignoring case, accents and ё/е;
     // Russian words can also be found by typing them in Latin letters
@@ -459,7 +464,7 @@
     // Latin letters are only read as Russian when nothing matches as typed (so "to" doesn't find густой)
     const sounds = (w, term) => /[а-я]/.test(loose(w.word)) && /^[a-z ]+$/.test(term) && latin(loose(w.word)).includes(fold(term));
     find.addEventListener('input', () => draw());
-    const cols = el('div', 'fn-vocab-row fn-vocab-cols'); cols.append(el('span', null, lang), el('span'), el('span', null, 'English'));
+    const cols = el('div', 'fn-vocab-row fn-vocab-cols'); cols.append(el('span', null, lang), el('span'), el('span', null, 'English'), el('span'), el('span'));
     const list = el('ul', 'fn-vocab-list'), tally = el('p', 'fn-study-saved');
     const cell = (w, side, hide) => {
       const text = side === 'word' ? w.word : w.en;
@@ -481,7 +486,9 @@
     const draw = () => {
       btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
       list.replaceChildren();
-      const all = order ? order.map(i => words.find(w => w.id === i)).filter(Boolean).concat(words.filter(w => !order.includes(w.id))) : words;
+      starBtn.setAttribute('aria-pressed', String(onlyStarred));
+      const every = order ? order.map(i => words.find(w => w.id === i)).filter(Boolean).concat(words.filter(w => !order.includes(w.id))) : words;
+      const all = onlyStarred ? every.filter(w => w.star) : every;
       const term = loose(find.value), direct = term ? all.filter(w => hit(w, term)) : all;
       const shown = term && !direct.length ? all.filter(w => sounds(w, term)) : direct;
       shown.forEach(w => {
@@ -490,13 +497,26 @@
         x.addEventListener('click', () => { words.splice(words.indexOf(w), 1); save(); li.remove(); cols.hidden = !words.length; tell(); });
         // No listening while the word itself is hidden: it would give the answer away
         const ear = mode === 'word' ? el('span') : listen(() => w.word, code) || el('span');
-        li.append(cell(w, 'word', mode === 'word'), ear, cell(w, 'en', mode === 'en'), x); list.append(li);
+        const star = el('button', 'fn-vocab-star', w.star ? '★' : '☆'); star.type = 'button';
+        const mark = () => { star.textContent = w.star ? '★' : '☆'; star.classList.toggle('is-on', !!w.star); star.setAttribute('aria-pressed', String(!!w.star)); };
+        star.setAttribute('aria-label', `Star: ${w.word}`); mark();
+        star.addEventListener('click', () => {
+          if (w.star) delete w.star; else w.star = true; save(); mark();
+          if (onlyStarred && !w.star) { li.remove(); cols.hidden = !list.children.length; }
+          tell();
+        });
+        li.append(cell(w, 'word', mode === 'word'), ear, cell(w, 'en', mode === 'en'), star, x); list.append(li);
       });
-      cols.hidden = !shown.length; tell(term ? shown.length : null);
+      cols.hidden = !shown.length; tell(term || onlyStarred ? shown.length : null);
     };
-    const tell = (n = loose(find.value) ? list.children.length : null) => {
-      if (n !== null) { tally.textContent = n ? `${n} of ${words.length} ${words.length === 1 ? 'word' : 'words'}` : 'No word matches. Add it below?'; return; }
-      tally.textContent = words.length ? `${words.length} ${words.length === 1 ? 'word' : 'words'}` : 'No words yet. Add the first one below.'; };
+    const tell = (n = loose(find.value) || onlyStarred ? list.children.length : null) => {
+      const stars = starred().length, of = stars ? ` · ${stars} starred` : '';
+      if (n !== null) {
+        tally.textContent = n ? `${n} of ${words.length} ${words.length === 1 ? 'word' : 'words'}` + (onlyStarred ? '' : of)
+          : onlyStarred && !loose(find.value) ? 'No starred words yet. Tap ☆ beside a word to star it.' : 'No word matches. Add it below?';
+        return;
+      }
+      tally.textContent = words.length ? `${words.length} ${words.length === 1 ? 'word' : 'words'}${of}` : 'No words yet. Add the first one below.'; };
     const form = el('form', 'fn-study-add fn-vocab-add');
     const a = el('input'); a.type = 'text'; a.placeholder = lang + '…'; a.lang = code; a.setAttribute('aria-label', lang + ' word');
     const b = el('input'); b.type = 'text'; b.placeholder = 'English…'; b.setAttribute('aria-label', 'English meaning');
@@ -513,7 +533,7 @@
     const misses = ((state.quiz ||= {})[id] ||= {});
     const quiz = el('div', 'fn-quiz'); quiz.hidden = true;
     const quizBtn = el('button', 'fn-vocab-mode', 'Quiz me'); quizBtn.type = 'button'; modes.append(quizBtn);
-    const listView = [find, cols, list, tally, form, shuffle, ...btns];
+    const listView = [find, cols, list, tally, form, shuffle, starBtn, ...btns];
     const close = () => { quiz.hidden = true; listView.forEach(e => { e.hidden = false; }); quizBtn.setAttribute('aria-pressed', 'false'); draw(); };
     const button = (cls, text, on) => { const b = el('button', cls, text); b.type = 'button'; b.addEventListener('click', on); return b; };
     const row = (...items) => { const r = el('div', 'fn-vocab-modes'); r.append(...items); return r; };
@@ -521,15 +541,22 @@
       if (!quiz.hidden) return close();
       if (words.length < 4) { tally.textContent = 'Add at least four words to take a quiz.'; return; }
       listView.forEach(e => { e.hidden = true; }); quiz.hidden = false; quizBtn.setAttribute('aria-pressed', 'true');
-      quiz.replaceChildren(el('p', 'fn-quiz-progress', 'Which way?'), row(
-        button('fn-vocab-mode', lang + ' → English', () => run('word')),
-        button('fn-vocab-mode', 'English → ' + lang, () => run('en')),
-        button('fn-vocab-mode', 'Both, mixed', () => run('mix'))));
+      const way = pool => quiz.replaceChildren(el('p', 'fn-quiz-progress', 'Which way?'), row(
+        button('fn-vocab-mode', lang + ' → English', () => run('word', pool)),
+        button('fn-vocab-mode', 'English → ' + lang, () => run('en', pool)),
+        button('fn-vocab-mode', 'Both, mixed', () => run('mix', pool))));
+      // First: the starred words or the whole list
+      const stars = starred().length;
+      quiz.replaceChildren(el('p', 'fn-quiz-progress', 'Starred words or all words?'), row(
+        ...(stars ? [button('fn-vocab-mode', `Starred words (${stars})`, () => way('starred'))] : []),
+        button('fn-vocab-mode', `All words (${words.length})`, () => way('all'))));
+      if (!stars) quiz.append(el('p', 'fn-quiz-progress', 'No starred words yet: tap ☆ beside a word in the list to star it.'));
     };
     quizBtn.addEventListener('click', start);
-    const run = dir => {
+    const run = (dir, pool = 'all') => {
       // Weighted draw without repeats: each miss makes a word three times as likely to come back
-      const round = words.map(w => [Math.random() ** (1 / (1 + 2 * (misses[w.id] || 0))), w]).sort((x, y) => y[0] - x[0]).slice(0, 10).map(x => x[1]);
+      const bag = pool === 'starred' && starred().length ? starred() : words;
+      const round = bag.map(w => [Math.random() ** (1 / (1 + 2 * (misses[w.id] || 0))), w]).sort((x, y) => y[0] - x[0]).slice(0, 10).map(x => x[1]);
       let i = 0, score = 0; const missed = [];
       const ask = () => {
         if (i === round.length) return finish();
@@ -574,7 +601,7 @@
           missed.forEach(w => { const li = el('li'), a = el('span', null, w.word); a.lang = code; li.append(a, el('span', null, w.en)); ul.append(li); });
           quiz.append(ul);
         }
-        quiz.append(row(button('fn-vocab-mode', 'Another round', () => run(dir)), button('fn-vocab-mode', 'Back to the list', close)));
+        quiz.append(row(button('fn-vocab-mode', 'Another round', () => run(dir, pool)), button('fn-vocab-mode', 'Back to the list', close)));
       };
       ask();
     };
