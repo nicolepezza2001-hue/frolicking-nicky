@@ -229,7 +229,9 @@ a separate Europe close-up, the map legend or the trip buttons under the map on 
   word on the left, English on the right. "Hide Russian/French" or "Hide English" blurs that column to test both ways
   (a tap reveals one word), Shuffle mixes the order, and shown words can be corrected in place. Words are saved in
   `fn-study-v1` under `vocab`. "Quiz me" runs up to ten words (either direction or mixed): she types the translation, Check shows the answer (lenient match, plus an "I was right" button); misses
-  are counted in `fn-study-v1` under `quiz` and make a word come back more often. `FN_FRENCH_VOCAB` (her Notion "IMPORTANT" table) seeds the French list once
+  are counted in `fn-study-v1` under `quiz` and make a word come back more often. **Stars** (Nicky asked, Dec 2026): ☆ beside each word marks
+  the ones she wants to learn first (`star: true` on the word, so it syncs with `fn-study-v1`); "Starred" narrows the list to them,
+  and "Quiz me" first asks "Starred words or all words?" (starred only offered once a word is starred). `FN_FRENCH_VOCAB` (her Notion "IMPORTANT" table) seeds the French list once
   (`seeded` in `fn-study-v1`), so words she removes or edits stay that way.
   **Examples go on the left** (Nicky, Nov 2026): example sentences, alternatives, synonyms and any French/Russian
   belong in `word`; `en` holds only the English meaning (short labels like "slang" are fine), so hiding one side never
