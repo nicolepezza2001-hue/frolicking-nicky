@@ -863,10 +863,11 @@
 
   // Lesson text, shared with the lesson editor so Nicky can edit any lesson: "# heading", "- note", "| a | b" table rows
   // (the first row is the head), "[text](https://…)" links, "![alt](src)" built-in pictures, "[image:id]" pasted
-  // pictures, anything else a paragraph. An edited copy lives on her device (overrides in fn-study-lessons-v1).
+  // pictures, anything else a paragraph. Line breaks inside a table cell (poem stanzas) are written as <br>, so each row
+  // stays on one line (Dec 2026: editing the Akhmatova poem broke its table). An edited copy lives on her device (overrides in fn-study-lessons-v1).
   const lessonText = {
     toText: lesson => lesson.blocks.map(b => b.type === 'heading' ? '# ' + b.text
-      : b.type === 'table' ? [b.head, ...b.rows].map(r => '| ' + r.map(c => c.replace(/\|/g, '\\|')).join(' | ')).join('\n')
+      : b.type === 'table' ? [b.head, ...b.rows].map(r => '| ' + r.map(c => c.replace(/\|/g, '\\|').replace(/\n/g, ' <br> ')).join(' | ')).join('\n')
       : b.type === 'link' ? `[${b.text}](${b.href})`
       : b.type === 'image' ? (b.image ? `[image:${b.image}]` : `![${b.alt || ''}](${b.src})`)
       : b.type === 'paragraph' ? b.text : '- ' + b.text).join('\n\n'),
@@ -877,7 +878,7 @@
         if ((m = v.match(/^!\[([^\]]*)\]\((\S+)\)$/))) return { type: 'image', src: m[2], alt: m[1], text: '' };
         if ((m = v.match(/^\[([^\]]+)\]\((https?:\/\/\S+)\)$/))) return { type: 'link', text: m[1], href: m[2] };
         if (v.split('\n').every(l => l.trim().startsWith('|'))) {
-          const rows = v.split('\n').map(l => l.trim().replace(/^\|\s?/, '').replace(/\s*(?<!\\)\|$/, '').split(/\s*(?<!\\)\|\s*/).map(c => c.replace(/\\\|/g, '|')));
+          const rows = v.split('\n').map(l => l.trim().replace(/^\|\s?/, '').replace(/\s*(?<!\\)\|$/, '').split(/\s*(?<!\\)\|\s*/).map(c => c.replace(/\\\|/g, '|').replace(/\s*<br\s*\/?>\s*/gi, '\n')));
           return { type: 'table', head: rows[0], rows: rows.slice(1) };
         }
         if (/^#+\s/.test(v)) return { type: 'heading', text: v.replace(/^#+\s/, '') };
@@ -900,7 +901,7 @@
     const rowAdds = original.blocks.filter(b => b.type === 'table' && b.addedRows)
       .flatMap(b => Object.entries(b.addedRows).filter(([k]) => !merged.includes(k)).map(([k, n]) => [k, b, n]));
     if (!keys.length && !drops.length && !rowAdds.length) return;
-    const rowLine = r => '| ' + r.map(c => c.replace(/\|/g, '\\|')).join(' | ');
+    const rowLine = r => '| ' + r.map(c => c.replace(/\|/g, '\\|').replace(/\n/g, ' <br> ')).join(' | ');
     drops.forEach(([key, heading]) => {
       const lines = o.text.split('\n'), isHead = l => /^#+\s/.test(l), at = lines.findIndex(l => isHead(l) && l.replace(/^#+\s/, '').trim() === heading);
       if (at >= 0) { let to = lines.findIndex((l, i) => i > at && isHead(l)); if (to < 0) to = lines.length; lines.splice(at, to - at); o.text = lines.join('\n'); }
