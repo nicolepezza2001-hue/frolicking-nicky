@@ -8498,7 +8498,7 @@ window.FN_QUOTE_BOOKS = [
    },
    {
     "type": "note",
-    "text": "Anna Akhmatova, «Последний тост» (The Last Toast), 1934. English by Claude, line by line and unrhymed."
+    "text": "Anna Akhmatova, «Последний тост» (The Last Toast), 1934. English by Katie Farris and Ilya Kaminsky."
    },
    {
     "type": "table",
@@ -8509,9 +8509,13 @@ window.FN_QUOTE_BOOKS = [
     "rows": [
      [
       "Я пью за разорённый дом,\nЗа злую жизнь мою,\nЗа одиночество вдвоём,\nИ за тебя я пью, —\nЗа ложь меня предавших губ,\nЗа мёртвый холод глаз,\nЗа то, что мир жесток и груб,\nЗа то, что Бог не спас.",
-      "I drink to the ruined house,\nTo my bitter life,\nTo loneliness for two,\nAnd to you I drink, —\nTo the lie of lips that betrayed me,\nTo the dead cold of eyes,\nTo this: the world is cruel and coarse,\nTo this: God did not save."
+      "I drink to our ruined house,\nto the dolor of my life,\nto our loneliness together;\nand to you I raise my glass,\nto lying lips that have betrayed us,\nto dead-cold, pitiless eyes,\nand to the hard realities:\nthat the world is brutal and coarse,\nthat God in fact has not saved us."
      ]
     ]
+   },
+   {
+    "type": "note",
+    "text": "Translated by Katie Farris and Ilya Kaminsky, with their permission."
    },
    {
     "type": "link",
@@ -14561,7 +14565,7 @@ window.FN_POEMS = [
     "lang": "en",
     "label": "English",
     "stanzas": [
-     "I drink to the ruined house,\nTo my bitter life,\nTo loneliness for two,\nAnd to you I drink, —\nTo the lie of lips that betrayed me,\nTo the dead cold of eyes,\nTo this: the world is cruel and coarse,\nTo this: God did not save."
+     "I drink to our ruined house,\nto the dolor of my life,\nto our loneliness together;\nand to you I raise my glass,\nto lying lips that have betrayed us,\nto dead-cold, pitiless eyes,\nand to the hard realities:\nthat the world is brutal and coarse,\nthat God in fact has not saved us."
     ]
    }
   ]
