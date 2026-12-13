@@ -891,8 +891,18 @@
   // A section Claude adds later to a built-in lesson carries "added": "<key>" on its blocks. If Nicky has an edited copy of
   // that lesson, the new section is written into her copy once (before the heading that follows it in the original, else at
   // the end) and the key remembered in "merged", so her edits stay and deleting the section later sticks.
+  // An edited copy that came out broken is thrown away once, as if she pressed Restore original (Nicky asked, Dec 2026:
+  // her edit of the Akhmatova poem flattened its table before line breaks in cells were written as <br>).
+  const RESET_EDITS = { 'quote-akhmatova': 'akhmatova-table-dec13' };
   const mergeAdded = original => {
     let saved; try { saved = JSON.parse(localStorage.getItem('fn-study-lessons-v1')); } catch (_) { return; }
+    const reset = RESET_EDITS[original.id];
+    if (reset && saved && !(saved.resets || []).includes(reset)) {
+      saved.resets = [...(saved.resets || []), reset];
+      if (saved.overrides) delete saved.overrides[original.id];
+      try { localStorage.setItem('fn-study-lessons-v1', JSON.stringify(saved)); window.fnStudyChanged?.(); } catch (_) {}
+      return;
+    }
     const o = saved?.overrides?.[original.id]; if (!o || typeof o.text !== 'string') return;
     const merged = o.merged || [], keys = [...new Set(original.blocks.map(b => b.added).filter(Boolean))].filter(k => !merged.includes(k));
     // A section later taken out ("dropped": {key: heading}) is removed from her copy once, up to the next heading
