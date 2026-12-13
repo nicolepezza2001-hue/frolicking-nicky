@@ -223,7 +223,9 @@ for (const [, poem] of poems) {
     ...(poem.links || []).map(l => ({ type: 'link', text: l.text, href: l.href })));
 }
 
-const sortTitle = t => t.replace(/^(?:(?:the|an?|il|lo|la|le|les|gli|i)\s+|l[’'])/i, ''); // "The Prophet" under P, "L’ombra" under O
+// Nicky's call (Dec 2026): strictly A to Z by the title she sees, articles included ("The Bible" under T, "L’ombra" under L);
+// only leading quote marks are skipped. Accents and capitals don't count; Cyrillic titles come after the Latin ones
+const sortTitle = t => t.replace(/^[«"“‘'(\[]+/u, '');
 // Nicky's call: some people stay off the page, and every book with a single quote shares one Miscellaneous page,
 // each quote signed with its book (A to Z), then her sayings and the lines without a name
 const MISC = 'Miscellaneous', misc = { key: 'miscellaneous', title: MISC, author: '', genre: MISC, labels: [], blocks: [] };

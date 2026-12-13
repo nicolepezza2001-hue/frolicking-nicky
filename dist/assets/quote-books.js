@@ -48,137 +48,1637 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
-  "id": "quote-affinita-elettive",
-  "title": "Le affinità elettive",
-  "author": "Johann Wolfgang von Goethe",
+  "id": "quote-bellezza-e-tristezza",
+  "title": "Bellezza e tristezza",
+  "author": "Yasunari Kawabata",
   "genre": "Novels & stories",
-  "kicker": "Johann Wolfgang von Goethe · Novels & stories",
+  "kicker": "Yasunari Kawabata · Novels & stories",
   "blocks": [
    {
     "type": "paragraph",
-    "text": "Noi giochiamo con le profezie, con le visioni e con i sogni per rendere importante la vita d'ogni giorno.",
-    "group": 25
+    "text": "Se tristezza aleggia in questi rapporti erosivi, bellezza troneggia invece nel classicismo giapponese di cui Kawabata Yasunari si fa portavoce ed ambasciatore , mesto, in penombra, eppure cosi’ incisivo, poetico, elegante, ammaliante.\nGia’ le prime pagine risuonano attraverso le campane dei templi piu’ famosi, che le radio trasmettono per salutare il vecchio anno. I tempi brevi ma dilatati nei colori del tramonto, scie di viola ad annebbiare il rosso. Cerimonie dove il te’ e’ sorseggiato in tazze su cui poggiarono i raggi della luna .\nElementi del paesaggio circostante che nella loro staticita’ non rallentano ma saturano, mentre la vicenda si svolge tra ossessioni sezionate e sensualita’ celate.",
+    "group": 7
    },
    {
     "type": "paragraph",
-    "text": "Per quanto si viva ritirati ci si ritrova, prima d'accorgersene, debitori o creditori.",
-    "group": 25
+    "text": "Riguardo a 'Bellezza e tristezza'",
+    "group": 7
    },
    {
     "type": "paragraph",
-    "text": "La persona indulgente trova ridicolo quasi tutto, quella intelligente quasi nulla.",
-    "group": 25
+    "text": "- Otoko, la mia non è una faccia da arte sacra.\n- Tutto dipende dall'intensità dello spirito religioso di chi dipinge",
+    "group": 8
    },
    {
     "type": "paragraph",
-    "text": "Il comportamento è uno specchio in cui ognuno mostra la sua immagine.",
-    "group": 25
+    "text": "Com'è egoista questa solitudine, si disse Oki. Viene e va quando le pare.",
+    "group": 8
    },
    {
     "type": "paragraph",
-    "text": "La buona pedagogia è dunque l'inverso della buona educazione. In società non ci so deve soffermare su nulla, mentre nell'insegnamento la regola principale è quella di operare contro la distrazione.",
-    "group": 25
+    "text": "- Non voglio che tocchi il seno destro. Non va bene.\n- Che hai detto? - Taichiro non aveva capito subito il significato delle parole di Keiko, e scostò appena la mano che premeva il seno destro.\n- Questo di destra, - disse Keiko con gli occhi tuttora socchiusi -mi rende triste.\n- Triste?\n- Sì.\n- Come mai?\n- Chi lo sa. Probabilmente perchè il cuore si trova a sinistra.",
+    "group": 8
+   }
+  ]
+ },
+ {
+  "id": "quote-carmilla",
+  "title": "Carmilla",
+  "author": "Sheridan Le Fanu",
+  "genre": "Novels & stories",
+  "kicker": "Sheridan Le Fanu · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Think me not cruel because I obey the irresistible law of my strength and weakness; your dear heart is wounded, my wild heart bleeds with yours. In the rapture of my enormous humiliation I live in your warm life, and you shall die - die, sweetly die - into mine.",
+    "group": 10
    },
    {
     "type": "paragraph",
-    "text": "Non mi considero altro che un viaggiatore che rinuncia a molto per godere molto.",
-    "group": 25
+    "text": "But to die as lovers may - to die together, so that they may live together. Girls are caterpillars while they live in the world, to be finally butterflies when the summer comes.",
+    "group": 10
    },
    {
     "type": "paragraph",
-    "text": "Il mondo mi disgusta e mi impaurisce solo se gli debbo servire, in ozio, da spettacolo.",
-    "group": 25
+    "text": "You will think me very cruel, very selfish, but love is always selfish; the more ardent the more selfish. How jealous ai am you cannot know. You must come with me, loving me, to death; or else hate me and still come with me, and hating me through death and after. There is no such word as indefference in my apathetic nature.",
+    "group": 10
    },
    {
     "type": "paragraph",
-    "text": "È insito nella natura umana pretendere da sè e dagli altri più di quanto si abbia già avuto.",
-    "group": 25
+    "text": "But dreams come through stone walls, light up dark rooms, or darken light ones, and tgeir persons make their exits and their entrances as they please, and laugh at locksmiths.",
+    "group": 10
    },
    {
     "type": "paragraph",
-    "text": "Possibile che io non debba riudire la tua voce? Non vuoi tornare in vita con una parola per me? E va bene, va bene! Ti seguirò nell'aldilà, dove parleremo altre lingue!",
-    "group": 25
+    "text": "\"Dearest, your little heart is wounded; think me not cruel because I obey the irresistible law of my strength and weakness; if your dear heart is wounded, my wild heart bleeds with yours. In the rapture of my enormous humiliation I live in your warm life, and you shall die--die, sweetly die--into mine. I cannot help it; as I draw near to you, you, in your turn, will draw near to others, and learn the rapture of that cruelty, which yet is love; so, for a while, seek to know no more of me and mine, but trust me with all your loving spirit.\""
    },
    {
     "type": "paragraph",
-    "text": "È un compito terribile quello d'imitare l'inimitabile. Mi accorgo, mio caro, che occorre del genio per tutto, anche per il martirio.",
-    "group": 25
+    "text": "\"Darling, darling,\" she murmured, \"I live in you; and you would die for me, I love you so.\""
    },
    {
     "type": "paragraph",
-    "text": "non sono superstiziosa,” rispose Charlotte, “e non farei caso a certe sensazioni oscure finché rimanessero soltanto tali; senonché, nella maggior parte dei casi, esse sono rimembranze inconsapevoli di eventi felici o infelici vissuti in conseguenza di attività proprie o altrui."
+    "text": "You will think me cruel, very selfish, but love is always selfish; the more ardent the more selfish. How jealous I am you cannot know. You must come with me, loving me, to death; or else hate me and still come with me. and hating me through death and after. There is no such word as indifference in my apathetic nature.\""
+   }
+  ]
+ },
+ {
+  "id": "quote-cime-tempestose",
+  "title": "Cime tempestose",
+  "author": "Emily Brontë",
+  "genre": "Novels & stories",
+  "kicker": "Emily Brontë · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "“Catherine Earnshaw, may you not rest as long as I am living. You said I killed you – haunt me then. The murdered do haunt their murderers. I believe – I know that ghosts have wandered the earth. Be with me always – take any form – drive me mad. Only do not leave me in this abyss, where I cannot find you! Oh, God! It is unutterable! I cannot live without my life! I cannot live without my soul!”",
+    "group": 12
    },
    {
     "type": "paragraph",
-    "text": "“Sono contento di sentirtelo dire,” dichiarò Eduard. “E constato ancora una volta che nel matrimonio i contrasti sono necessari, perché è attraverso loro che si apprende qualcosa di più l’uno dell’altra.”"
+    "text": "“If all else perished, and he remained, I should still continue to be; and if all else remained, and he were annihilated, the universe would turn to a mighty stranger.”",
+    "group": 12
    },
    {
     "type": "paragraph",
-    "text": "Ho visto fallire il più sensato dei propositi, e riuscire il più insulso. Non rompetevici le teste, e se in un modo o nell’altro dovesse finir male, continuate a non rompervele."
+    "text": "“He shall never know I love him: and that, not because he’s handsome, but because he’s more myself than I am. Whatever our souls are made out of, his and mine are the same.”",
+    "group": 12
+   }
+  ]
+ },
+ {
+  "id": "quote-drive-your-plow",
+  "title": "Drive Your Plow Over the Bones of the Dead",
+  "author": "Olga Tokarczuk",
+  "genre": "Novels & stories",
+  "kicker": "Olga Tokarczuk · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "I am already at an age and additionally in a state where I must always wash my feet thoroughly before bed, in the event of having to be removed by an ambulance in the Night."
    },
    {
     "type": "paragraph",
-    "text": "“Piace assumere un nuovo ruolo, e chi conosce il mondo vede bene che anche nella condizione matrimoniale è solo l’artificiosità dell’eterna durata in mezzo alle tante cose mutevoli di questa Terra a comportare certi stridori."
+    "text": "To my mind, Death should be followed by the annihilation of matter. That would be the best solution for the body. Like this, annihilated bodies would go straight back into the black holes whence they came. The Souls would travel at the speed of light into the light. If such a thing as the Soul exists."
    },
    {
     "type": "paragraph",
-    "text": "Uno dei miei amici, il cui buonumore si traduceva per lo più nel proporre nuove leggi, sosteneva che ogni matrimonio dovrebbe essere pattuito per la durata di cinque anni soltanto."
+    "text": "I have always regarded the feet as the most intimate and personal part of our bodies, and not the genitals, not the heart, or even the brain, organs of no great significance that are too highly valued. It is in the feet that all knowledge of Mankind lies hidden; the body sends them a weighty sense of who we really are and how we relate to the earth. It’s in the touch of the earth, at its point of contact with the body that the whole mystery is located – the fact that we’re built of elements of matter, while also being alien to it, separated from it."
    },
    {
     "type": "paragraph",
-    "text": "la magra consolazione secondo la quale quel genere di sofferenze si leniscono col tempo. Maledisse il tempo occorrente per lenirle e maledisse il tempo desolato che sarebbe subentrato dopo che fossero state lenite."
+    "text": "Without"
    },
    {
     "type": "paragraph",
-    "text": "amare e di essere amato lo eleva all’infinito."
+    "text": "a doubt Anger is the source of all wisdom, for Anger has the power to exceed any limits."
    },
    {
     "type": "paragraph",
-    "text": "L’odio è partigiano, ma l’amore lo è di più."
+    "text": "Thus we are polyonymous."
    },
    {
     "type": "paragraph",
-    "text": "No, io non ho ancora mai amato; ora soltanto capisco che cosa significa. Finora, nella mia vita, tutto era stato solo prologo, solo attesa, solo passatempo, solo tempo sciupato, fino a quando ho conosciuto lei, fino a quando l’ho amata, veramente e profondamente amata."
+    "text": "With age, many men come down with testosterone autism, the symptoms of which are a gradual decline in social intelligence and capacity for interpersonal communication, as well as a reduced ability to formulate thoughts."
    },
    {
     "type": "paragraph",
-    "text": "Maledico quei felici cui l’infelice serve solo da spettacolo."
+    "text": "For the best conversations are with yourself. At least there’s no risk of a misunderstanding."
    },
    {
     "type": "paragraph",
-    "text": "intrattenerci con lei, lo studioso"
+    "text": "Anger puts things in order and shows you the world in a nutshell; Anger restores the gift of Clarity of Vision, which it’s hard to attain in any other state."
    },
    {
     "type": "paragraph",
-    "text": "eccellenti"
+    "text": "We sang about the real Light that exists somewhere far away, imperceptible for now, but that we shall behold as soon as we die. Now we can only see it through a pane of glass, or in a crooked mirror, but one day we shall stand face to face with it. And it will enfold us, for it is our mother, this Light, and we came from it. We even carry a particle of it within us, each of us, even Big Foot. So in fact death should please us."
    },
    {
     "type": "paragraph",
-    "text": "“Ma perché irrigidirsi tanto? È forse fatto per l’eternità tutto ciò che facciamo? O non ci vestiamo forse la mattina per rispogliarci la sera? Non partiamo forse per ritornare? E perché non dovremmo desiderare di riposare accanto ai nostri cari, e sia pure per un secolo soltanto?”"
+    "text": "what I was thinking as I sang, though in actual fact I have never believed in any personalized distribution of eternal Light. No Lord God is going to see to it, no celestial accountant. It would be hard for one individual to bear so much suffering, especially an omniscient one; in my view they would collapse under the burden of all that pain, unless equipped in advance with some form of defence mechanism, as Mankind is. Only a piece of machinery could possibly carry all the world’s pain. Only a machine, simple, effective and just."
    },
    {
     "type": "paragraph",
-    "text": "Per fortuna, l’essere umano riesce a concepire solo un determinato grado di sventura; quel che va oltre lo distrugge o lo lascia indifferente."
+    "text": "So is it true that we live on the surface of a sphere, exposed to the gaze of the planets, left in a great void, where after the Fall the light was smashed to smithereens and blown apart? It is true. We should remember that every day, for we do tend to forget. We believe we are free, and that God will forgive us. Personally I think otherwise. Finally, transformed into tiny quivering photons, each of our deeds will set off into Outer Space, where the planets will keep watching it like a film until the end of the world."
    },
    {
     "type": "paragraph",
-    "text": "“Uno non ha che da dichiararsi libero per sentirsi immediatamente condizionato. Se ha il coraggio di dichiararsi condizionato, allora si sente libero.”"
+    "text": "At night I observe Venus, closely following the transitions of this beautiful Damsel. I prefer her as the Evening Star, when she appears as if out of nowhere, as if by magic, and goes down behind the Sun. A spark of eternal light. It is at Dusk that the most interesting things occur, for that is when simple differences fade away. I could live in everlasting Dusk."
    },
    {
     "type": "paragraph",
-    "text": "“Gli uomini più grandi sono sempre connessi con il loro secolo da una debolezza.”"
+    "text": "At once a suspicion of fakery springs to mind – that such a Person is not him or herself, but an eye that’s constantly watching, and whatever it sees it changes into sentences;"
    },
    {
     "type": "paragraph",
-    "text": "“I folli e gli intelligenti sono ugualmente innocui. I più pericolosi di tutti sono solo i mezzi matti e i mezzi saggi.”"
+    "text": "in the process it strips reality of its most essential quality – its inexpressibility."
    },
    {
     "type": "paragraph",
-    "text": "“Noi investiamo sicuramente troppo nel prepararci a vivere domani anziché vivere oggi."
+    "text": "They really were the people from the well – they’d fallen into it long ago and had now arranged their lives at the bottom of it, thinking the well was the entire world."
    },
    {
     "type": "paragraph",
-    "text": "“perché non mi considero altro che un viaggiatore che rinuncia a molto per godere molto."
+    "text": "But the truth is that anyone who feels Anger, and does not take action, merely spreads the infection. So says our Blake."
+   },
+   {
+    "type": "paragraph",
+    "text": "Reality has grown old and gone senile; after all, it is definitely subject to the same laws as every living organism – it ages. Just like the cells of the body, its tiniest components – the senses, succumb to apoptosis. Apoptosis is natural death, brought about by the tiredness and exhaustion of matter. In Greek this word means ‘the dropping of petals’. The world has dropped its petals."
+   },
+   {
+    "type": "paragraph",
+    "text": "But as the Fall is the beginning, can we possibly fall even lower?"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sometimes I think that only the sick are truly healthy."
+   },
+   {
+    "type": "paragraph",
+    "text": "If one takes a close look at each fragment of a moment, one might choke with terror. Within our bodies disintegration inexorably advances; soon we shall fall sick and die."
+   },
+   {
+    "type": "paragraph",
+    "text": "Just a few clothes in the wardrobe and someone in a photograph, no longer recognized. The most precious memories will dissipate. Everything will sink into darkness and vanish."
+   },
+   {
+    "type": "paragraph",
+    "text": "I noticed a pregnant girl sitting on a bench, reading a newspaper, and suddenly it occurred to me what a blessing it is to be ignorant. How could one..."
+   },
+   {
+    "type": "paragraph",
+    "text": "These people make one feel as if a stronger memory of our former innocence remains in them, as if they were a freak of nature, not entirely battered by the Fall. Perhaps they are messengers, like the servants who find a lost prince who’s unaware of his origins, show him the robe that he wore in his native country, and remind him how to return home."
+   },
+   {
+    "type": "paragraph",
+    "text": "there is such a thing as a perfectly harmonious shape to which our bodies instinctively aspire. We choose in others the features that seem to match this ideal. The aim of evolution is purely aesthetic – it’s not to do with adaptation at all. Evolution is about beauty, about achieving the most perfect form for each shape."
+   },
+   {
+    "type": "paragraph",
+    "text": "When I heard Good News’ account of her life, I mentally began to formulate questions that start with the words ‘Why don’t you…’, followed by a description of what – in our view – one should do in this sort of situation. My lips were on the point of producing one of these impertinent ‘why don’t yous’ when I bit my tongue."
+   },
+   {
+    "type": "paragraph",
+    "text": "be like them: they tell us what we’ve failed to do, where we’ve messed up, what we’ve neglected; ultimately they set us on ourselves, filling us with self-contempt. So I didn’t say a word. Other people’s life stories are not a topic for debate. One should hear them out, and reciprocate in the same coin."
+   },
+   {
+    "type": "paragraph",
+    "text": "I was finding it hard to rid myself of the feeling that under it all lurked a strong, mindless will, as repulsive as the force that made the Frogs climb on top of each other and endlessly copulate in Oddball’s pond."
+   },
+   {
+    "type": "paragraph",
+    "text": "It’s clear that the largest things are contained in the smallest."
+   },
+   {
+    "type": "paragraph",
+    "text": "This is a land of neurotic egotists, each of whom, as soon as he finds himself among others, starts to instruct, criticize, offend, and show off his undoubted superiority."
+   },
+   {
+    "type": "paragraph",
+    "text": "would be a mistake to forget that he who has no rights is not bound by any duties."
+   },
+   {
+    "type": "paragraph",
+    "text": "it is for us that time works, giving us a major opportunity to transform the suffering, aching world into a happy and peaceful one. It’s the stars that are imprisoned in their own power, and they cannot really help us."
+   },
+   {
+    "type": "paragraph",
+    "text": "They merely design the nets, and on cosmic looms they weave the warp thread that we must complete with our own weft. And then a curious Hypothesis occurred to me – maybe the stars see us in the same way as we see our Dogs, for example – having greater awareness than they do, at some points in time we know better what’s good for them; we walk them on leads so they won’t get lost, we sterilize them so they won’t senselessly reproduce, we take them to the vet for medical treatment. They don’t understand where this comes from, why it happens, for what purpose. Yet they yield to us."
+   },
+   {
+    "type": "paragraph",
+    "text": "‘You know what, sometimes it seems to me we’re living in a world that we fabricate for ourselves. We decide what’s good and what isn’t, we draw maps of meanings for ourselves… And then we spend our whole lives struggling with what we have invented for ourselves. The problem is that each of us has our own version of it, so people find it hard to understand each other.’"
+   },
+   {
+    "type": "paragraph",
+    "text": "For if evil created the world, then good must destroy it."
+   }
+  ]
+ },
+ {
+  "id": "quote-dubliners",
+  "title": "Dubliners",
+  "author": "James Joyce",
+  "genre": "Novels & stories",
+  "kicker": "James Joyce · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Gazing up into the darkness I saw myself as a creature driven and derided by vanity; and my eyes burned with anguish and anger.",
+    "group": 43
+   },
+   {
+    "type": "paragraph",
+    "text": "Like illuminated pearls the lamps shone from the summits of their tall poled upon the living texture below which, changing shape and hue unceasingly, sent up into the warm grey evening air an unchanging unceasing murmur.",
+    "group": 43
+   },
+   {
+    "type": "paragraph",
+    "text": "Love between man and man is impossible because there must not be sexual intercourse and friendship between man and woman is impossible because there must be sexual intercourse.",
+    "group": 43
+   },
+   {
+    "type": "paragraph",
+    "text": "No one would think he’d make such a beautiful corpse.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "But real adventures, I reflected, do not happen to people who remain at home: they must be sought abroad."
+   },
+   {
+    "type": "paragraph",
+    "text": "The other houses of the street, conscious of decent lives within them, gazed at one another with brown imperturbable faces."
+   },
+   {
+    "type": "paragraph",
+    "text": "My eyes were often full of tears (I could not tell why) and at times a flood from my heart seemed to pour itself out into my bosom."
+   },
+   {
+    "type": "paragraph",
+    "text": "She looked round the room, reviewing all its familiar objects which she had dusted once a week for so many years, wondering where on earth all the dust came from."
+   },
+   {
+    "type": "paragraph",
+    "text": "that life of commonplace sacrifices closing in final craziness."
+   },
+   {
+    "type": "paragraph",
+    "text": "She set her white face to him, passive, like a helpless animal. Her eyes gave him no sign of love or farewell or recognition."
+   },
+   {
+    "type": "paragraph",
+    "text": "Rapid motion through space elates one; so does notoriety; so does the possession of money."
+   },
+   {
+    "type": "paragraph",
+    "text": "Like illumined pearls the lamps shone from the summits of their tall poles upon the living texture below which, changing shape and hue unceasingly, sent up into the warm grey evening air an unchanging unceasing murmur."
+   },
+   {
+    "type": "paragraph",
+    "text": "He lived at a little distance from his body, regarding his own acts with doubtful side-glances."
+   },
+   {
+    "type": "paragraph",
+    "text": "He felt that they were hard-featured realists and that they resented an exactitude which was the produce of a leisure not within their reach."
+   },
+   {
+    "type": "paragraph",
+    "text": "Those venal and furtive loves filled him with despair. He gnawed the rectitude of his life; he felt that he had been outcast from life’s feast."
+   },
+   {
+    "type": "paragraph",
+    "text": "Had she really any life of her own behind all her propagandism?"
+   },
+   {
+    "type": "paragraph",
+    "text": "the new and very serious and hypereducated generation that is growing up around us seems to me to lack.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "There was grace and mystery in her attitude as if she were a symbol of something. He asked himself what is a woman standing on the stairs in the shadow, listening to distant music, a symbol of."
+   },
+   {
+    "type": "paragraph",
+    "text": "For the years, he felt, had not quenched his soul or hers. Their children, his writing, her household cares had not quenched all their souls’ tender fire."
+   },
+   {
+    "type": "paragraph",
+    "text": "Is it because there is no word tender enough to be your name?”"
+   },
+   {
+    "type": "paragraph",
+    "text": "While he had been full of memories of their secret life together, full of tenderness and joy and desire, she had been comparing him in her mind with another."
+   },
+   {
+    "type": "paragraph",
+    "text": "acting as a pennyboy for his aunts, a nervous, well-meaning sentimentalist, orating to vulgarians and idealising his own clownish lusts, the pitiable fatuous fellow he had caught a glimpse of in the mirror."
+   },
+   {
+    "type": "paragraph",
+    "text": "One by one, they were all becoming shades. Better pass boldly into that other world, in the full glory of some passion, than fade and wither dismally with age. He thought of how she who lay beside him had locked in her heart for so many years that image of her lover’s eyes when he had told her that he did not wish to live."
+   },
+   {
+    "type": "paragraph",
+    "text": "His soul swooned slowly as he heard the snow falling faintly through the universe and faintly falling, like the descent of their last end, upon all the living and the dead."
+   }
+  ]
+ },
+ {
+  "id": "quote-germinal",
+  "title": "Germinal",
+  "author": "Émile Zola",
+  "genre": "Novels & stories",
+  "kicker": "Émile Zola · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Non sarete mai degni della felicità fintanto che avrete qualcosa tutta per voi, finchè il vostro odio nei confronti dei borghesi nascerà unicamente dal rabbioso desiderio di essere borghesi al posto loro.\n— Germinal, Zola"
+   },
+   {
+    "type": "paragraph",
+    "text": "buio accecante delle tenebre."
+   },
+   {
+    "type": "paragraph",
+    "text": "la morte del lavoro, una carestia che avrebbe ucciso molti uomini."
+   },
+   {
+    "type": "paragraph",
+    "text": "E il Voreux, in fondo alla sua tana, rannicchiato come una bestia feroce, restava acquattato, il respiro sempre più affannoso e lungo, quasi soffrisse a causa della laboriosa digestione di tanta carne umana."
+   },
+   {
+    "type": "paragraph",
+    "text": "Pensava con rabbia alla gente di cui gli aveva parlato Bonnemort, a quel dio sazio e accovacciato al quale diecimila affamati, senza conoscerlo, offrivano la propria carne."
+   },
+   {
+    "type": "paragraph",
+    "text": "In fondo alla loro fedeltà c’era un terrore superstizioso, la paura che il milione, il prodotto di un singolo denaro, scomparisse d’improvviso se fosse stato incassato e messo in un cassetto. Lo ritenevano più al sicuro nella terra, dove un popolo di minatori, generazioni di morti di fame, lo estraeva per loro, un po’ al giorno, secondo il bisogno."
+   },
+   {
+    "type": "paragraph",
+    "text": "Se scende troppo, gli operai crepano e la domanda di nuove braccia lo fa risalire. Se sale troppo, l’offerta troppo alta lo fa abbassare. È l’equilibrio delle pance vuote, la perpetua condanna all’inferno della fame”."
+   },
+   {
+    "type": "paragraph",
+    "text": "Era questo in fondo a radicalizzare i sistemi, costringendo gli uni all’esagerazione rivoluzionaria, gli altri a un’ostentazione di prudenza, trascinandoli loro malgrado al di là delle loro vere idee a identificarsi in ruoli che non avevano scelto."
+   },
+   {
+    "type": "paragraph",
+    "text": "Era la campana a morto delle piccole imprese, l’annuncio della prossima scomparsa dei piccoli proprietari, divorati uno a uno dall’orco del capitale perennemente affamato, sommersi dalla marea montante delle grandi compagnie."
+   },
+   {
+    "type": "paragraph",
+    "text": "Disprezzava quelli che parlano molto"
+   },
+   {
+    "type": "paragraph",
+    "text": "bene, gente che entra in politica come si entra nella carriera forense, facendosi pagare belle frasi con bei soldi."
+   },
+   {
+    "type": "paragraph",
+    "text": "Darwin aveva dunque ragione, il mondo era una lotta perenne in cui i forti mangiano i deboli per la bellezza e la continuità della specie?"
+   },
+   {
+    "type": "paragraph",
+    "text": "Germogliavano uomini, un esercito nero, vendicatore, che cresceva lentamente nei solchi, pronto per le raccolte del prossimo secolo, e la sua germinazione avrebbe ben presto fatto esplodere la terra."
+   }
+  ]
+ },
+ {
+  "id": "quote-guerra-e-pace",
+  "title": "Guerra e pace",
+  "author": "Lev Tolstoj",
+  "genre": "Novels & stories",
+  "kicker": "Lev Tolstoj · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Se tutti combattessero soltanto in base alle loro convinzioni, la guerra non esisterebbe, – disse. – E sarebbe magnifico,"
+   },
+   {
+    "type": "paragraph",
+    "text": "«Noi amiamo le persone non tanto per il bene che ci hanno fatto, quanto per il bene che noi abbiamo fatto a loro»."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ogni generale e ogni soldato sentiva la propria nullità, riconoscendosi granello di sabbia in quel mare di uomini, e insieme sentiva la propria potenza, riconoscendosi parte di quello sterminato insieme."
+   },
+   {
+    "type": "paragraph",
+    "text": "Guardando Napoleone negli occhi, il principe Andrej pensava alla nullità della grandezza, alla nullità della vita, di cui nessuno poteva comprendere il significato, e alla nullità ancor maggiore della morte, il cui senso nessun vivente poteva comprendere e spiegare."
+   },
+   {
+    "type": "paragraph",
+    "text": "Chi ha ragione, chi ha torto? Nessuno. Ma sei vivo, e allora vivi: domani morrai, come potevo morire un’ora fa. E vale la pena di tormentarti, quando ti resta da vivere un solo secondo, in confronto all’eternità?»"
+   },
+   {
+    "type": "paragraph",
+    "text": "Come se nella sua testa si fosse spanata quella vite principale che teneva insieme tutta la sua esistenza. La vite non entrava oltre e non usciva, ma girava a vuoto senza fare presa, sempre nello stesso filetto, e non si poteva smettere di farla girare."
+   },
+   {
+    "type": "paragraph",
+    "text": "Che cosa è male? Che cosa è bene? Che cosa bisogna amare, che cosa odiare? Per che cosa vivere, e che cosa sono io? Che cos’è la vita, che cosa la morte? Quale forza governa tutto?» si domandava. E non c’era risposta a nessuna di quelle domande, tranne un’unica, illogica risposta, che non aveva neppure rapporto con quelle domande. La risposta era: «Morirai, finirà tutto. Morirai e saprai tutto – o smetterai di farti domande». Ma anche morire faceva paura."
+   },
+   {
+    "type": "paragraph",
+    "text": "Non si possono sradicare le passioni; bisogna solo cercare di indirizzarle verso un fine nobile, e perciò occorre che ognuno possa soddisfare le sue passioni nei limiti della virtú e che il nostro ordine gliene fornisca i mezzi."
+   },
+   {
+    "type": "paragraph",
+    "text": "Tutto il mondo per me si divide in due metà: una è lei e lí è tutto felicità, speranza, luce; l’altra metà è tutto ciò dove lei non c’è, e lí è tutto desolazione e oscurità… – Oscurità e tenebra, – ripeté Pierre, – sí, sí, questo lo capisco. – Io non posso non amare la luce, di questo non ho colpa. E sono molto felice."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ebbene, di tale condizione di ozio forzato e irreprensibile gode un intero ceto: il ceto militare. Proprio in quest’ozio forzato e irreprensibile consisteva e consisterà sempre la principale attrattiva del servizio militare."
+   },
+   {
+    "type": "paragraph",
+    "text": "Noi tutti professiamo la legge cristiana del perdono delle offese e dell’amore per il prossimo – legge in conseguenza della quale abbiamo eretto a Mosca mille chiese, ma ieri abbiamo fustigato a morte un disertore, e un sacerdote, ministro di quella stessa legge dell’amore e del perdono, gli ha dato da baciare la croce prima dell’esecuzione»."
+   },
+   {
+    "type": "paragraph",
+    "text": "A volte ricordava di aver sentito raccontare che in guerra i soldati, trovandosi in trincea sotto il fuoco nemico, quando non hanno niente da fare si cercano con impegno un’occupazione, per sopportare piú facilmente il pericolo. E a Pierre tutti gli uomini apparivano come dei soldati che cercavano scampo dalla vita: chi nell’ambizione, chi nelle carte, chi scrivendo leggi, chi nelle donne, chi in qualche giocattolo, chi nei cavalli, chi nella politica, chi nella caccia, chi nel vino, chi negli affari di Stato."
+   },
+   {
+    "type": "paragraph",
+    "text": "Lo disse perché di passaggio da Pietroburgo aveva avuto l’onore di presentarsi al duca. Il principe Nikolaj Andreič lo guardò come se volesse ribattere, ma ci ripensò, ritenendolo troppo giovane. – Ho letto la nostra protesta sul caso dell’Oldenburgo e mi sono meravigliato di come quella nota sia redatta male, – disse il conte Rastopčin nel tono noncurante di chi giudica di una questione a lui ben nota. Pierre guardò Rastopčin con ingenuo stupore: non capiva perché si preoccupasse del brutto stile della nota."
+   },
+   {
+    "type": "paragraph",
+    "text": "Senza una sola di queste cause nulla avrebbe potuto essere. Dunque, tutte queste cause – miliardi di cause – hanno concorso a produrre ciò che è accaduto. E, di conseguenza, nessuna è stata la causa esclusiva dell’evento, ma l’evento doveva compiersi solo perché doveva compiersi."
+   },
+   {
+    "type": "paragraph",
+    "text": "Milioni di uomini, rinnegando i loro sentimenti umani e la loro ragione, dovevano andare da ovest verso est e uccidere i loro simili, esattamente come alcuni secoli prima altre orde di uomini, uccidendo i loro simili, erano andate da est verso ovest."
+   },
+   {
+    "type": "paragraph",
+    "text": "La vita di ogni uomo ha due aspetti: c’è la vita personale, tanto piú libera quanto piú astratti sono i suoi interessi, e c’è la vita elementare, di sciame, dove l’uomo inevitabilmente segue le leggi che gli sono prescritte."
+   },
+   {
+    "type": "paragraph",
+    "text": "L’uomo vive consapevolmente per sé, ma serve da strumento inconsapevole per il raggiungimento di fini storici che sono comuni a tutta l’umanità."
+   },
+   {
+    "type": "paragraph",
+    "text": "Quando la mela è matura e cade, perché cade? Perché viene attratta dalla terra, perché il picciolo avvizzisce, perché è asciugata dal sole, perché si è appesantita, perché il vento la scuote, perché il bambino che sta sotto vuole mangiarla?"
+   },
+   {
+    "type": "paragraph",
+    "text": "Negli eventi storici i cosiddetti grandi uomini sono etichette che danno il nome all’evento: e proprio come le etichette, meno di qualsiasi altra cosa hanno rapporto con l’evento stesso. Ogni loro azione, che essi credono frutto del loro libero arbitrio, da un punto di vista storico è invece obbligata, legata a tutto il corso della storia e predeterminata ab aeterno."
+   },
+   {
+    "type": "paragraph",
+    "text": "Phull era uno di quei teorici che amano talmente la propria teoria da dimenticarne lo scopo, che è l’applicazione pratica; nel suo amore per la teoria odiava qualsiasi prassi, e volutamente la ignorava. Anzi, era addirittura contento dell’insuccesso, perché un insuccesso derivante dalla deroga alla teoria nella pratica non faceva che dimostrargli l’esattezza della sua teoria."
+   },
+   {
+    "type": "paragraph",
+    "text": "Per studiare le leggi della storia dobbiamo cambiare totalmente l’oggetto di osservazione, lasciare in pace re, ministri e generali, e studiare invece gli elementi omogenei, infinitamente piccoli, che dirigono le masse."
+   },
+   {
+    "type": "paragraph",
+    "text": "di colpo aveva sentito che la ricchezza, il potere, la vita, tutto ciò che gli uomini perseguono e custodiscono con tanto impegno – che tutto ciò, se ha un qualche valore, è solo per il piacere con cui lo si può buttar via."
+   },
+   {
+    "type": "paragraph",
+    "text": "Una persona cara la si può amare d’amore umano; ma il nemico si può amare solo d’amore divino."
+   },
+   {
+    "type": "paragraph",
+    "text": "È soprattutto negli avvenimenti storici che si palesa il divieto di gustare il frutto dell’albero della conoscenza."
+   },
+   {
+    "type": "paragraph",
+    "text": "ma non poteva immaginarsi una vita futura con la principessina Mar'ja, perché non la capiva, ma l’amava soltanto."
+   },
+   {
+    "type": "paragraph",
+    "text": "Non potevano crederci, perché solo loro sapevano che cos’era per loro la loro vita, e perciò non capivano e non credevano che si potesse togliergliela."
+   },
+   {
+    "type": "paragraph",
+    "text": "«Coricami, Signore, come un sassolino, rialzami come una ciambellina»;"
+   },
+   {
+    "type": "paragraph",
+    "text": "Non cantava come cantano i cantori, che sanno di essere ascoltati, ma cantava come cantano gli uccelli, evidentemente perché aveva bisogno di emettere quei suoni cosí come a volte si ha bisogno di stiracchiarsi o di sgranchirsi le gambe;"
+   },
+   {
+    "type": "paragraph",
+    "text": "Spesso diceva l’esatto contrario di quel che aveva detto prima, ma entrambe le affermazioni erano giuste. Gli piaceva parlare e parlava bene, ornando il suo discorso con vezzeggiativi e proverbi che, cosí almeno pareva a Pierre, lui stesso inventava; ma il fascino principale dei suoi racconti consisteva nel fatto che ridetti da lui gli avvenimenti piú semplici, a volte gli stessi che Pierre vedeva senza notarli, acquistavano un carattere di solenne armonia."
+   },
+   {
+    "type": "paragraph",
+    "text": "L’amore è Dio, e morire significa per me, particella d’amore, tornare alla sorgente comune ed eterna»."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ma dire che Napoleone portò alla catastrofe la sua armata perché lo voleva, o perché era molto stupido, sarebbe altrettanto ingiusto quanto dire che Napoleone condusse le sue truppe fino a Mosca perché lo voleva, e perché era molto intelligente e geniale."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ci vuole la visione di una terra promessa per avere la forza di muoversi."
+   },
+   {
+    "type": "paragraph",
+    "text": "In prigionia, nella baracca, Pierre aveva imparato non con l’intelletto, ma con tutto il suo essere, con la sua vita, che l’uomo è fatto per la felicità, che la felicità è in lui stesso, nel soddisfacimento dei naturali bisogni umani, e che tutta l’infelicità non deriva dalla penuria, ma dal superfluo; ma adesso, in quelle ultime tre settimane di marcia, aveva imparato anche una nuova, consolante verità: aveva imparato che al mondo non c’è nulla di spaventoso."
+   },
+   {
+    "type": "paragraph",
+    "text": "La grandezza pare escludere la possibilità di una misura del bene e del male."
+   },
+   {
+    "type": "paragraph",
+    "text": "gli storici che se ne sono occupati scrivevano la storia dei bei sentimenti e delle belle parole dei vari generali, e non la storia degli avvenimenti."
+   },
+   {
+    "type": "paragraph",
+    "text": "Guardava dove lui era andato, sull’altro lato della vita. E quel lato della vita a cui prima non aveva mai pensato, che prima le sembrava cosí lontano e irreale, adesso le era piú vicino, piú caro, piú comprensibile di questo lato della vita dove tutto era vuoto e distruzione, oppure sofferenza e offesa."
+   },
+   {
+    "type": "paragraph",
+    "text": "Se avessi detto quel che pensavo, avrei detto che anche se fosse stato sempre, costantemente morente davanti ai miei occhi, sarei stata felice in confronto a come sto adesso."
+   },
+   {
+    "type": "paragraph",
+    "text": "Tale è il destino non dei grandi uomini, non dei grands hommes, che la mente russa non riconosce, ma di quegli uomini rari, sempre isolati, che comprendendo la volontà della Provvidenza le sottomettono la loro volontà personale. L’odio e il disprezzo della folla puniscono questi uomini per la loro capacità di intuire le leggi supreme."
+   },
+   {
+    "type": "paragraph",
+    "text": "E per antica abitudine si domandava: e adesso? che cosa farò? E subito si rispondeva: Niente. Vivrò. Ah, che meraviglia!"
+   },
+   {
+    "type": "paragraph",
+    "text": "Prima Lo cercava negli scopi che si prefiggeva. Questa ricerca di uno scopo era solo la ricerca di Dio; e a un tratto durante la sua prigionia aveva scoperto, non a parole, non con ragionamenti, ma per un sentimento immediato, ciò che tanto tempo prima gli diceva la njanja: che Dio, eccolo, è qui, dappertutto."
+   },
+   {
+    "type": "paragraph",
+    "text": "Provava la sensazione che prova chi ha trovato davanti ai propri piedi quello che cercava sforzando la vista per scrutare lontano da sé. Per tutta la vita aveva guardato chissà dove, sopra le teste delle persone che gli stavano intorno, mentre non c’era bisogno di sforzare gli occhi, ma bastava guardare davanti a sé."
+   },
+   {
+    "type": "paragraph",
+    "text": "Si armava di un cannocchiale intellettuale e guardava lontano, dove quelle cose piccine, banali, ammantandosi della nebbia della distanza, gli sembravano grandi e infinite solo perché non si vedevano chiaramente. Tali gli erano apparse la vita europea, la politica, la massoneria, la filosofia, la filantropia. Ma anche allora, nei momenti che considerava di debolezza, la sua mente penetrava in quella lontananza e vi scorgeva le stesse cose piccine, banali, insensate."
+   },
+   {
+    "type": "paragraph",
+    "text": "La legittima peculiarità di ogni individuo, che prima turbava e indispettiva Pierre, era adesso alla base della simpatia e dell’interesse che provava per gli altri. La differenza, a volte l’assoluta contraddizione fra le opinioni degli uomini e la loro vita e fra un’opinione e l’altra, divertiva Pierre e suscitava in lui un sorriso mite e canzonatorio."
+   },
+   {
+    "type": "paragraph",
+    "text": "Se si ammette che la vita umana possa essere governata dalla ragione, si annulla la possibilità della vita."
+   },
+   {
+    "type": "paragraph",
+    "text": "In lei c’era tutto ciò per cui si apprezzano le persone; ma c’era poco di ciò che l’avrebbe indotto ad amarla. E lui sentiva che piú l’apprezzava, meno l’amava."
+   },
+   {
+    "type": "paragraph",
+    "text": "Dopo sette anni di matrimonio Pierre aveva la gioiosa, ferma consapevolezza di non essere una persona cattiva, e l’aveva perché si vedeva rispecchiato in sua moglie."
+   },
+   {
+    "type": "paragraph",
+    "text": "la storia moderna è simile a un sordo che risponde a domande che nessuno gli fa."
+   },
+   {
+    "type": "paragraph",
+    "text": "Il potere è la somma delle volontà delle masse, trasferita per espresso o tacito accordo ai governanti che le masse scelgono."
+   },
+   {
+    "type": "paragraph",
+    "text": "Attraverso la ragione l’uomo osserva se stesso; ma è solo attraverso la coscienza che conosce se stesso."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ricchezza e povertà, fama e oscurità, potere e dipendenza, forza e debolezza, salute e malattia, cultura e ignoranza, lavoro e tempo libero, sazietà e fame, virtú e vizio non sono altro che maggiori o minori gradi di libertà."
+   }
+  ]
+ },
+ {
+  "id": "quote-heart-of-a-dog",
+  "title": "Heart of a Dog",
+  "author": "Mikhail Bulgakov",
+  "genre": "Novels & stories",
+  "kicker": "Mikhail Bulgakov · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "You can't serve two gods! You can't sweep the dirt out of the tram tracks and settle the fate of the Spanish beggars at the same time!"
+   },
+   {
+    "type": "paragraph",
+    "text": "'One can find time for everything if one is never in a hurry,'"
+   },
+   {
+    "type": "paragraph",
+    "text": "A collar's just like a briefcase, the dog smiled to himself. Wagging his tail, he climbed up to the mezzanine like a gentleman."
+   }
+  ]
+ },
+ {
+  "id": "quote-buddenbrook",
+  "title": "I Buddenbrook",
+  "author": "Thomas Mann",
+  "genre": "Novels & stories",
+  "kicker": "Thomas Mann · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Disprezzava talmente il fratello che non gli poteva permettere di amare ciò ch’egli stesso amava."
+   },
+   {
+    "type": "paragraph",
+    "text": "Che cos’è il successo? Una forza segreta e indefinibile, chiaroveggenza, prontezza, la convinzione di influire sui moti della vita col solo fatto della nostra esistenza... La fede nell’arrendevolezza della vita in nostro favore... Fortuna e successo sono in noi; bisogna tenerli saldamente, intimamente. Appena qui dentro qualcosa incomincia a cedere, a rilassarsi, a stancarsi, tutto quello che è intorno a noi si svincola, si ribella, si sottrae al nostro influsso..."
+   },
+   {
+    "type": "paragraph",
+    "text": "quando la vita non ardisce ancora toccarci, quando né il dovere né la colpa osano ancora metterci le mani addosso, quando ci è permesso vedere, udire, ridere, meravigliarci e sognare senza che il mondo esiga i nostri servigi... e l’impazienza di coloro, che noi vorremmo pur amare, non ci tormenta ancora col pretendere segni e prove della nostra attitudine a rendere quei servigi... Ahimè, non andrà molto, e con sgarbata prepotenza tutto ci piomberà addosso, per violentarci, manovrarci, accorciarci, allungarci, guastarci..."
+   },
+   {
+    "type": "paragraph",
+    "text": "una proposta ci agita e ci manda in collera solo quando non ci sentiamo ben sicuri di saperla respingere, e siamo segretamente tentati di accettarla."
+   },
+   {
+    "type": "paragraph",
+    "text": "L’individualità!... Ah, ciò che si è, che si può e che si ha sembra misero, grigio, insufficiente e tedioso; ciò che invece non siamo, non possiamo e non abbiamo, a questo aneliamo, con quell’invidia bramosa che diventa amore perché ha paura di diventare odio."
+   },
+   {
+    "type": "paragraph",
+    "text": "Io porto in me il germe, il principio, la possibilità di tutti gli sviluppi e di tutte le azioni... Dove potrei essere, se non fossi qui? Chi, che cosa, come potrei essere se io non fossi io, se questa mia persona non mi rinserrasse, e non separasse la mia coscienza da quella di tutti coloro che non sono io? L’organismo! Cieca, incauta, deplorevole eruzione della volontà che urge!"
+   },
+   {
+    "type": "paragraph",
+    "text": "Dove sarò, quando sarò morto? Ma è chiarissimo, è estremamente semplice! Sarò in tutti coloro che abbiano mai detto io, che lo dicono o lo diranno; ma specialmente in coloro che lo dicono piú pienamente, piú energicamente, piú lietamente..."
+   },
+   {
+    "type": "paragraph",
+    "text": "Le mura della sua città, dov’egli si era rinchiuso volutamente e consapevolmente, s’aprivano e rivelavano al suo sguardo il mondo, il mondo intero, di cui in gioventú aveva veduto questo e quel pezzetto; e la morte prometteva di donarglielo tutto."
+   },
+   {
+    "type": "paragraph",
+    "text": "Salute e malattia: ecco la differenza. Ci si inerpica arditi nella meravigliosa molteplicità delle vette dentate, frastagliate, dirupate per mettere alla prova un’energia vitale non ancora spesa. Ma si cerca riposo nella vasta semplicità delle cose esteriori, stanchi come si è della confusione di quelle intime."
+   },
+   {
+    "type": "paragraph",
+    "text": "Aveva sentito quanto male ci possa fare la bellezza, come possa gettarci nella vergogna e nella struggente disperazione, e annientare tuttavia in noi anche il coraggio e la capacità di vivere la vita comune."
+   }
+  ]
+ },
+ {
+  "id": "quote-zhivago",
+  "title": "Il dottor Živago",
+  "author": "Boris Pasternak",
+  "genre": "Novels & stories",
+  "kicker": "Boris Pasternak · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "E questa lontananza è la Russia, la sua incomparabile, celebre madre la cui fama risuona oltre i mari, la Russia martire, ostinata, strampalata, folle, venerata, con colpi di testa eternamente grandiosi e funesti, che mai è possibile prevedere! Oh, com'è dolce esistere! Com'è dolce vivere al mondo e amare la vita! Oh, che voglia di dire grazie alla vita stessa, alla stessa esistenza, dirglielo così, direttamente. Ecco, questo è Lara. Con quelle cose non è possibile comunicare, e lei è la loro rappresentante, la loro espressione, il dono dell'udito e della parola concesso ai princìpi muti dell'esistenza.\n— Dr. Zhivago"
+   },
+   {
+    "type": "paragraph",
+    "text": "uova, Jack, dov’era andata a pescare quella roba? “Perché a me è dato questo destino, – pensava Lara, – di vedere ogni cosa e ogni cosa prendere a cuore così?”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Questo mondo di bassezza e frode, dove una signorotta ben pasciuta si permetteva di guardare a quel modo gli stupidi lavoratori, e la vittima ubriaca di quest’ordine di cose provava piacere nello schernire i suoi simili, questo mondo adesso gli era più detestabile che mai."
+   },
+   {
+    "type": "paragraph",
+    "text": "L’adolescenza deve passare attraverso tutti i furori della purezza. Ma questi ragazzi esagerano, la testa l’hanno persa davvero."
+   },
+   {
+    "type": "paragraph",
+    "text": "Roma era un mercato delle pulci di dèi presi a prestito e di popoli conquistati, una calca a due livelli, sulla terra e in cielo,"
+   },
+   {
+    "type": "paragraph",
+    "text": "Lui dice: degno di invidia è il destino di chi è calpestato. Costoro hanno qualcosa da raccontare di sé. Essi hanno tutto dinnanzi a loro. Questo era il suo pensiero. Questa era l’opinione di Cristo."
+   },
+   {
+    "type": "paragraph",
+    "text": "Jura capiva che ruolo giocasse l’origine di Miša nelle sue passioni e nei suoi eccessi. Per tatto e per delicatezza non cercava di dissuaderlo dai suoi piani. Ma spesso avrebbe voluto che Miša adottasse un atteggiamento più empirico, più prossimo alla vita."
+   },
+   {
+    "type": "paragraph",
+    "text": "La morte mi è passata vicino... Potrebbe arrivare in qualsiasi istante... Se uno va a farsi cavare un dente, ha paura, fa male, si prepara... Ma qui non si tratta di un dente, ma di me, di tutta me, di tutta la mia vita... crac e via, come con le tenaglie... E cos’è mai? Nessuno lo sa... E ho il cuore stretto dall’angoscia, e ho paura”."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ecco, voi state lì a chiedervi se risorgerete, ma siete già risorta quando siete nata, e non ve ne siete accorta."
+   },
+   {
+    "type": "paragraph",
+    "text": "La coscienza è un veleno, un mezzo di autointossicazione per il soggetto, che ne fa uso su se stesso. La coscienza è una luce che scaturisce all’esterno, la coscienza illumina dinnanzi a noi la strada, così che non incespichiamo. La coscienza sono i fari accesi davanti a una locomotiva in movimento. Provate a rivolgere la loro luce verso l’interno, e avverrà una catastrofe."
+   },
+   {
+    "type": "paragraph",
+    "text": "Negli altri voi siete stata, negli altri resterete. E quale sarà la differenza, per voi, se questo poi sarà chiamato memoria? Sarete comunque voi, entrata a far parte del futuro."
+   },
+   {
+    "type": "paragraph",
+    "text": "Non ci sarà la morte perché il passato è già trascorso. È quasi come dire: la morte non ci sarà perché ciò è già stato visto, è una cosa vecchia ed è venuta a noia, mentre adesso ci vuole il nuovo, e il nuovo è la vita eterna.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ora come non mai gli era chiaro che l’arte si occupa sempre, senza mai smettere, di due cose. Con insistenza riflette sulla morte e con insistenza da questo crea la vita."
+   },
+   {
+    "type": "paragraph",
+    "text": "per quello che hanno provato, per le sofferenze sopportate, le imposizioni e le distruzioni, li si ripaga con i pogrom, gli scherni e le accuse di mancanza di patriottismo. E come potrebbero averne, quando per il nemico hanno tutti i diritti, e da noi sono sottoposti solo a persecuzioni? Lo stesso odio nei loro confronti, il suo fondamento, è contraddittorio. Ciò che esaspera è proprio ciò che dovrebbe invece commuovere e ben disporre. La loro povertà e il loro essere così tanti, tutti ammucchiati, la loro debolezza e l’incapacità di rispondere ai colpi. È incomprensibile."
+   },
+   {
+    "type": "paragraph",
+    "text": "regno militar-cartaceo,"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oh, come si vorrebbe, a volte, allontanarsi dal chiacchiericcio umano, mediocremente elevato e senza speranze, per trovare rifugio nell’apparente silenzio della natura, nell’assenza forzata di suono di un lavoro lungo, ostinato, nell’assenza di parole di un sonno profondo, della musica autentica e del quieto contatto dei cuori, che con la sua pienezza rende l’anima muta!"
+   },
+   {
+    "type": "paragraph",
+    "text": "Le strisce di luce delle lampade a petrolio che cadevano sul cortile erano come rivoli di madida sporcizia che colavano poi lungo i tronchi degli alberi."
+   },
+   {
+    "type": "paragraph",
+    "text": "C’era l’odore di tutti i fiori del mondo insieme, come se di giorno la terra avesse giaciuto immemore e adesso, con questi profumi, stesse riprendendo conoscenza."
+   },
+   {
+    "type": "paragraph",
+    "text": "le stelle, e da loro verso la mucca si stendevano i fili di un’invisibile compassione, come se quelle fossero le stalle di altri mondi, ove di lei si aveva pietà. Tutto, attorno, fermentava, cresceva e lievitava nella magia dell’esistenza. L’estasi della vita, come un vento silenzioso, in un’onda ampia, andava senza sapere dove, per la terra e la città, attraverso muri e palizzate, attraverso legno e corpo, abbracciando con un fremito tutto quello che incontrava sulla sua strada. Per attenuare l’effetto di questa corrente, il dottore si recò in piazza ad ascoltare i discorsi di un comizio."
+   },
+   {
+    "type": "paragraph",
+    "text": "esiste, in questo momento, la realtà in Russia? Secondo me in questo momento l’hanno così intimorita che si nasconde. E voglio credere che le campagne hanno vinto e prosperano. Se anche questo è un inganno, allora che cosa devo fare? Come devo vivere, a chi devo dare ascolto? E vivere devo, sono un uomo con famiglia.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "La primavera inebriava il cielo, e il cielo s’intorbidiva per lo stordimento e si copriva di nuvole."
+   },
+   {
+    "type": "paragraph",
+    "text": "Avrebbe voluto gridare al ragazzo, e alla gente del vagone, che la salvezza non era nella fedeltà alle forme, ma nella liberazione dalle forme stesse."
+   },
+   {
+    "type": "paragraph",
+    "text": "E per fare il bene, alla sua dirittura morale mancava la tolleranza del cuore, che non conosce casi generali, ma solo particolari, e la cui grandezza sta in ciò che è piccolo."
+   },
+   {
+    "type": "paragraph",
+    "text": "Eremita di città, che con il caffè nero forte o il tabacco sferzi i nervi stremati e l’immaginazione, tu non conosci il narcotico più potente che è racchiuso nel bisogno autentico e nella buona salute."
+   },
+   {
+    "type": "paragraph",
+    "text": "Questa leggerezza lei ce l’ha in ogni cosa. È come se da tanto tempo, dall’infanzia, avesse preso la rincorsa verso la vita, e adesso tutto le riesce sullo slancio, di per sé, con la lievità del risultato che ne consegue."
+   },
+   {
+    "type": "paragraph",
+    "text": "un bene quando un uomo delude le vostre aspettative, quando si discosta dall’immagine che vi eravate anticipatamente fatta di lui. L’appartenere a un tipo definito è la fine dell’uomo, la sua condanna. Se invece non si riesce a farlo entrare in nessuna categoria, se non è rappresentativo di altri, allora già possiede metà dei suoi requisiti."
+   },
+   {
+    "type": "paragraph",
+    "text": "Solo nei libri peggiori gli esseri viventi sono divisi in due campi ben delimitati e non si sfiorano nemmeno. Ma, nella realtà, tutto è così intrecciato! Che irrimediabile nullità bisogna essere per recitare nella vita un’unica parte. Occupare un unico posto nella società, significare sempre e soltanto la stessa cosa!"
+   },
+   {
+    "type": "paragraph",
+    "text": "In giardino l’oscurità serica della notte dell’inverno morente era scaldata dal tepore viola scuro della primavera, che filtrava dalla terra."
+   },
+   {
+    "type": "paragraph",
+    "text": "Mentre la vita non è mai un materiale, una sostanza. La vita, se lo volete sapere, è qualcosa che si rinnova incessantemente, un principio che eternamente si trasforma, essa stessa eternamente si modifica e si ricrea, essa stessa è sempre più elevata delle mie e delle vostre ottuse teorie.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Che cecità! Gli interessi della Rivoluzione e l’esistenza del sistema solare per lui sono la stessa identica cosa.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Coloro che dominano le vostre menti peccano in frasi fatte, ma si sono dimenticati la cosa principale, che non si può essere amabili con la forza, e si sono radicati nell’abitudine a liberare e a rendere felici in particolare quelli che non glielo chiedono."
+   },
+   {
+    "type": "paragraph",
+    "text": "Si tratta del folle tentativo di fermare il tempo con le parole."
+   },
+   {
+    "type": "paragraph",
+    "text": "Oh, come l’amava! Come era bella! Proprio come aveva sempre pensato, sempre sognato, proprio come ne aveva bisogno! Ma come, quale parte di lei la rendeva tale? Qualcosa che poteva essere definito o esaminato? Oh no, oh no!"
+   },
+   {
+    "type": "paragraph",
+    "text": "questa lontananza è la Russia, la sua incomparabile, celebre madre la cui fama risuona oltre i mari, la Russia martire, ostinata, strampalata, folle, venerata, con colpi di testa eternamente grandiosi e funesti, che mai è possibile prevedere! Oh, com’è dolce esistere! Com’è dolce vivere al mondo e amare la vita! Oh, che voglia di dire grazie alla vita stessa, alla stessa esistenza, dirglielo così, direttamente!"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ecco, questo è Lara. Con quelle cose non è possibile comunicare, e lei è la loro rappresentante, la loro espressione, il dono dell’udito e della parola concesso ai princìpi muti dell’esistenza."
+   },
+   {
+    "type": "paragraph",
+    "text": "Non lui stesso, ma qualcosa di più vasto di lui stesso, singhiozzava e piangeva nel suo profondo con parole tenere e luminose, che splendevano nel buio come fosforo. E lui piangeva assieme alla sua anima piangente. Aveva compassione di sé."
+   },
+   {
+    "type": "paragraph",
+    "text": "Il loro amore era grande. Ma tutti amano senza notare la straordinarietà del proprio sentimento."
+   },
+   {
+    "type": "paragraph",
+    "text": "Penso che non ti amerei con tanta forza se in te non ci fosse nulla di cui dolersi e nulla da rimpiangere."
+   },
+   {
+    "type": "paragraph",
+    "text": "Non amo i giusti, quelli che non sono mai caduti, che non hanno mai messo il piede in fallo. La loro virtù è morta e di scarso valore."
+   },
+   {
+    "type": "paragraph",
+    "text": "Volevo dire che, per quel che ti riguarda, sono geloso di ciò che è oscuro, inconscio, di quello per cui è impensabile una spiegazione, che non si può prevedere. Sono geloso degli oggetti della tua toilette, delle gocce di sudore sulla tua pelle, delle malattie infettive portate dall’aria, che possono attaccarsi a te e avvelenarti il sangue. E, come di questa infezione, sono geloso di Komarovskij, che un giorno ti porterà via, come un giorno ci separerà la mia o la tua morte."
+   },
+   {
+    "type": "paragraph",
+    "text": "Sono disturbato dalla questione del mimetismo, dell’adattamento esterno degli organismi al colore dell’ambiente circostante. Lì, in quell’intonazione del colore, è nascosto un passaggio sorprendente dell’interiore nell’esteriore."
+   },
+   {
+    "type": "paragraph",
+    "text": "l’oscuro desiderio senza luna del peccato.’"
+   },
+   {
+    "type": "paragraph",
+    "text": "Amo tutto quello che di particolare c’è in te, tutto quello che è utile e quello che utile non è, tutti i tuoi lati ordinari,"
+   },
+   {
+    "type": "paragraph",
+    "text": "Il mio stesso cuore me lo terrebbe nascosto, perché il disamore è quasi come un omicidio, e io non sarei in grado di assestare a nessuno un simile colpo."
+   },
+   {
+    "type": "paragraph",
+    "text": "Io sono venuta al mondo per semplificare la vita e cercare una soluzione giusta, lei per complicarla e far sbagliare strada."
+   },
+   {
+    "type": "paragraph",
+    "text": "Il dono dell’amore è come un qualsiasi altro dono. Può anche essere grande, ma senza consenso non si manifesta."
+   },
+   {
+    "type": "paragraph",
+    "text": "Il linguaggio, patria e ricettacolo della bellezza e del senso, comincia esso stesso a pensare e a parlare per l’individuo e diventa musica, non in relazione a una risonanza esteriore, ma in rapporto all’irruenza e alla potenza del proprio fluire interno."
+   },
+   {
+    "type": "paragraph",
+    "text": "l’arte, e tra questa anche quella tragica, è il racconto della felicità dell’esistenza."
+   },
+   {
+    "type": "paragraph",
+    "text": "L’unica cosa viva e luminosa in voi è che avete vissuto nello stesso tempo in cui sono vissuto io e mi avete conosciuto”."
+   },
+   {
+    "type": "paragraph",
+    "text": "Pensò ad alcune esistenze che si sviluppano vicine, che si muovono a velocità differenti l’una accanto all’altra, e a quando nella vita il destino di qualcuno oltrepassa il destino di un altro, e gli sopravvive."
+   },
+   {
+    "type": "paragraph",
+    "text": "Il regno delle piante può essere facilmente immaginato come il più prossimo al regno della morte."
+   },
+   {
+    "type": "paragraph",
+    "text": "Si erano amati perché così voleva tutto quello che li circondava: la terra sotto di loro, il cielo sopra le loro teste, le nuvole e gli alberi. Il loro amore piaceva forse di più a quello che li circondava che a loro stessi. Agli sconosciuti per strada, agli spazi che si disponevano loro dinnanzi nelle passeggiate, alle stanze in cui sedevano e si incontravano."
+   },
+   {
+    "type": "paragraph",
+    "text": "Si consuma anemica la neve In rametti di fiacche vene azzurre."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ma per quanto la notte mi incateni Col suo anello di angoscia,"
+   },
+   {
+    "type": "paragraph",
+    "text": "Più forte al mondo è la spinta in avanti E la passione invita alle lacerazioni."
+   },
+   {
+    "type": "paragraph",
+    "text": "Perché piange lo spazio nella nebbia, E d’amaro odora la terra? Proprio in questo è la mia vocazione, Perché non si struggano gli spazi, Perché oltre il limite ultimo della città Non soffra in solitudine la terra."
+   }
+  ]
+ },
+ {
+  "id": "quote-fantasma-opera",
+  "title": "Il fantasma dell’opera",
+  "author": "Gaston Leroux",
+  "genre": "Novels & stories",
+  "kicker": "Gaston Leroux · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Ma il cuore non è il muso di un cane."
+   },
+   {
+    "type": "paragraph",
+    "text": "Il conte riteneva che all'età di Raoul non fosse del tutto saggio avere troppa saggezza."
+   },
+   {
+    "type": "paragraph",
+    "text": "Prese il cuore a due mani per farlo tacere. Ma un cuore non è il muso di un cane, e anche quando si serra a due mani il muso di un cane — un cane che abbaia insopportabilmente — lo si sente comunque mugolare."
+   },
+   {
+    "type": "paragraph",
+    "text": "aveva trovato un definitivo asilo al riparo di quella moderna torre di Babele, in cui si ordivano tresche, in cui si cantava in tutte le lingue, in cui si amava in tutti i dialetti."
+   },
+   {
+    "type": "paragraph",
+    "text": "\"È davvero difficile\", gli dissi, \"riuscire a farsi amare in una tomba.\" \"Ciascuno\", rispose con un tono singolare, \"ottiene gli appuntamenti che può.\""
+   },
+   {
+    "type": "paragraph",
+    "text": "\"Bisogna abituarsi a tutto nella vita, anche all'eternità.\""
+   },
+   {
+    "type": "paragraph",
+    "text": "che è un cadavere quello che ti ama, ti adora e non ti lascerà mai più, mai più!... Farò ingrandire la bara, Christine, per quando, più avanti, saremo all'apice del nostro amore!... To', non rido più, vedi? piango... piango su di te, Christine, che mi hai strappato la maschera, e che per questo non potrai lasciarmi mai più!... Fintantoché mi avessi creduto bello, Christine, saresti ancora potuta tornare!... so che saresti tornata... ma ora che conosci la mia mostruosità, fuggirai per sempre... Ti avevo messo in guardia!!!"
+   },
+   {
+    "type": "paragraph",
+    "text": "Non ci si torna a rinchiudere in una tomba in compagnia di un cadavere che ci ama!"
+   },
+   {
+    "type": "paragraph",
+    "text": "rifuggendo laggiù, per non spaventarli, gli sguardi degli uomini."
+   },
+   {
+    "type": "paragraph",
+    "text": "Avevo soltanto bisogno di essere amato per diventare buono!"
+   },
+   {
+    "type": "paragraph",
+    "text": "Mi ascolti?... Non respingermi più!... dì,/mi ami?... No, tu non mi ami!... Ma non importa! Mi amerai! Un tempo, non riuscivi neppure a guardare la mia maschera perché sapevi che cosa c'era dietro..."
+   },
+   {
+    "type": "paragraph",
+    "text": "Se tu sapessi com'era bella quando mi ha permesso di baciarla da viva, giurando sulla sua anima..."
+   },
+   {
+    "type": "paragraph",
+    "text": "Sì, viva, l'ho baciata da viva ed era bella come una morta!...»"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tu non puoi capirlo!... Ma io! io!... Mia madre, Daroga, la mia povera miserabile madre non ha mai voluto che la baciassi..."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ah! le sue lacrime su di me!"
+   },
+   {
+    "type": "paragraph",
+    "text": "Povero sventurato Erik! Bisogna compiangerlo? Bisogna maledirlo? Chiedeva soltanto di essere qualcuno, come tutti gli altri! Ma era troppo mostruoso!"
+   },
+   {
+    "type": "paragraph",
+    "text": "Aveva un cuore capace di contenere il mondo intero, ma alla fine dovette accontentarsi di una caverna. Decisamente bisogna compiangere il fantasma dell'Opera!"
+   }
+  ]
+ },
+ {
+  "id": "quote-mago-del-cremlino",
+  "title": "Il mago del Cremlino",
+  "author": "Giuliano da Empoli",
+  "genre": "Novels & stories",
+  "kicker": "Giuliano da Empoli · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "“In un paese civile scoppierebbe una guerra civile” affermava a un certo punto il protagonista della pièce, “ma da noi non ci sono cittadini; si tratterà quindi di una guerra tra lacchè, che non è peggiore di una guerra civile, quanto piuttosto più ripugnante, più miserabile.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "«La sua è una domanda troppo esplicita. Il potere è come il sole e la morte: non lo si può guardare in faccia direttamente. Specie in Russia. Se ha un po’ di tempo, però, dato che è venuto fin qui, mi piacerebbe raccontarle una storia.»"
+   },
+   {
+    "type": "paragraph",
+    "text": "“Lo sai che i funzionari di partito si dividono in due sole categorie, vero?”. “Sì, papà, me lo hai già detto.” “Quelli buoni a nulla e quelli pronti a tutto. Chissà a quale categoria appartieni tu, Kolja.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "L’unica cosa che puoi controllare è la tua reazione, il modo in cui interpreti gli eventi. Se parti dal presupposto che non sono gli eventi a farci soffrire, ma solo il giudizio che diamo su di essi, allora puoi aspirare a prendere il controllo della tua vita. Altrimenti sei condannato a sparare alle mosche con un cannone.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Che non sappiamo cosa è bene, né cosa è male per noi. Ma che ci resta la libertà di decidere il senso che vogliamo dare alle cose che accadono. E che questa in fondo è la nostra unica grande forza.»"
+   },
+   {
+    "type": "paragraph",
+    "text": "Paese di muti, paese della bella addormentata, meraviglioso ma privo di vita, perché manca il soffio della libertà. Allora come oggi.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Qui tutti si ricordano la vita di prima, i sacrifici. L’élite russa è unita dalla base comune della miseria che ciascuno dei suoi componenti ha attraversato prima di arrivare alle ville in Costa Azzurra e alle bottiglie di Petrus. C’è chi la rivendica, chi se ne vergogna, ma quando si guardano in faccia, sotto i completi da trentamila dollari, sanno di condividere la stessa rabbia, e lo stesso stupore un po’ infantile per come sono andate le cose. Perfino lo Zar."
+   },
+   {
+    "type": "paragraph",
+    "text": "Da voi, il denaro è l’essenziale, il fondamento di tutto. Qui, le assicuro, funziona in un altro modo. In Russia conta il privilegio."
+   },
+   {
+    "type": "paragraph",
+    "text": "Il sistema sovietico era basato sullo status. I soldi non contavano. Ne giravano pochi ed erano in ogni caso inutili: nessuno avrebbe pensato di valutare qualcuno sulla base dei soldi che aveva. Se, invece di farti dare la dacia dal partito, la compravi – si poteva, sa, perfino allora – voleva dire che non eri abbastanza importante perché te la dessero gratis."
+   },
+   {
+    "type": "paragraph",
+    "text": "È curioso come i cortigiani aspirino più di ogni cosa allo strumento della loro sottomissione. L’ho capito una sera, per caso."
+   },
+   {
+    "type": "paragraph",
+    "text": "Vede, in fondo l’élite sovietica era molto simile alla vecchia nobiltà zarista. Un po’ meno elegante, un po’ più istruita, ma lo stesso disprezzo aristocratico per il denaro, la stessa distanza siderale dal popolo, la stessa propensione all’arroganza, all’abuso, alla violenza. Non si sfugge al proprio destino, e quello dei russi è di essere governati dai discendenti di Ivan il Terribile."
+   },
+   {
+    "type": "paragraph",
+    "text": "Guardi, per capire che Gorbačëv avrebbe distrutto l’Unione Sovietica non c’era neppure bisogno di starlo a sentire; bastava guardarlo. Saliva sul palco e gli mettevano accanto un bicchiere di latte. La gente non ci poteva credere. Poi quello va e raddoppia il prezzo della vodka."
+   },
+   {
+    "type": "paragraph",
+    "text": "La serietà è una prerogativa del mondo dei sani, chi sta morendo non ha più nulla da fare, può infine godersi le sue giornate. Per mio padre, almeno, è stato così. Le sue ambizioni si erano finalmente addormentate, come i bambini quando sono stanchi di giocare."
+   },
+   {
+    "type": "paragraph",
+    "text": "Lei non ha idea di quanta gente viva così. Per garantirsi un bel funerale. Qualcuno ci riesce e qualcuno no. Ma che differenza fa? Di sicuro non è quel che voglio io."
+   },
+   {
+    "type": "paragraph",
+    "text": "Venivamo da un mondo fatto di parole taciute o sussurrate, nel quale i pochissimi che avevano il coraggio di pronunciarle apertamente erano pazzi o eroi."
+   },
+   {
+    "type": "paragraph",
+    "text": "Figuriamoci noi, che vivevamo nel mito dell’arte che redime la vita. In quella fase anch’io facevo ancora finta di crederci. Lo sa come sono i ragazzi, prendono tutto così tremendamente sul serio. È la maledizione di quell’età."
+   },
+   {
+    "type": "paragraph",
+    "text": "Tutto le riusciva, perché aveva certe doti, ma non ne faceva mai uso molto a lungo."
+   },
+   {
+    "type": "paragraph",
+    "text": "Come i grandi dittatori della Storia, Ksenia sapeva d’istinto che nulla incute maggior paura nei sudditi della punizione imprevista e casuale."
+   },
+   {
+    "type": "paragraph",
+    "text": "Attraversavo la vita prendendo appunti per un esame che non aveva mai luogo."
+   },
+   {
+    "type": "paragraph",
+    "text": "Al centro c’era la televisione. Il cuore nevralgico del nuovo mondo che col suo magico peso faceva curvare il tempo che aveva attorno e proiettava dappertutto il riflesso fosforescente del desiderio."
+   },
+   {
+    "type": "paragraph",
+    "text": "La nostalgia che provano non è per il comunismo in sé, è per l’ordine, il senso di comunità, l’orgoglio di appartenere a qualcosa di veramente grande."
+   },
+   {
+    "type": "paragraph",
+    "text": "Erano cresciuti in una patria e si ritrovavano in un supermercato."
+   },
+   {
+    "type": "paragraph",
+    "text": "L’immaginario della società russa, di qualunque società, si articola lungo due dimensioni. L’asse orizzontale corrisponde alla prossimità del quotidiano, quello verticale all’ordine, all’autorità. Nel corso degli ultimi anni, la nostra politica si è giocata tutta sul primo asse, quello orizzontale, perché questa dimensione era quasi completamente sconosciuta ai tempi dell’URSS."
+   },
+   {
+    "type": "paragraph",
+    "text": "Tutti i dati in nostro possesso ci dicono che i russi nutrono oggi un nuovo desiderio di verticalità, cioè di autorità."
+   },
+   {
+    "type": "paragraph",
+    "text": "Come dice Faust, chi ha da comandare deve trovare la sua felicità nel comando."
+   },
+   {
+    "type": "paragraph",
+    "text": "Vi siete fatto convincere dagli occidentali che una campagna elettorale consista in due squadre di economisti che litigano intorno a una slide in PowerPoint. Non è così: in Russia il potere è un’altra cosa.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Chi abita il Cremlino è padrone del tempo."
+   },
+   {
+    "type": "paragraph",
+    "text": "“Sai qual è il problema?” mi aveva detto un giorno. “Che l’occhio umano è fatto per sopravvivere nella foresta. Per questa ragione è sensibile al movimento. Qualsiasi cosa si muova, anche alla periferia più estrema del nostro sguardo, l’occhio la cattura e trasmette l’informazione al cervello. Sai cosa non vediamo, invece?” Avevo scosso la testa. “Ciò che resta immobile, Vadja. In mezzo a tutti i cambiamenti, non siamo allenati a distinguere le cose che rimangono uguali. E questo è un bel problema perché, a pensarci bene, le cose che non cambiano sono quasi sempre le più importanti.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "La politica ha un solo scopo: dare una risposta ai terrori dell’uomo. Per questo nel momento in cui uno Stato non è più in grado di proteggere i cittadini dalla paura, viene rimesso in discussione il fondamento stesso della sua esistenza."
+   },
+   {
+    "type": "paragraph",
+    "text": "Una decivilizzazione che ha reso impossibile qualunque vera grandezza per garantire un Happy Meal a tutti.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "voleva trasformare la Russia in una succursale low-cost dell’ospizio americano, che ho deciso di fondare il Partito nazional-bolscevico."
+   },
+   {
+    "type": "paragraph",
+    "text": "Era l’ora della notte in cui la morte entra nel mondo e, mentre percorrevo i lunghi corridoi bianchi"
+   },
+   {
+    "type": "paragraph",
+    "text": "del Cremlino, avevo la sensazione di trovarmi nell’unico luogo di tutta la Russia che non fosse immerso nelle tenebre."
+   },
+   {
+    "type": "paragraph",
+    "text": "Il sabotaggio è una spiegazione molto più convincente dell’inefficienza, Vadja. Quando viene scoperto può essere punito. Giustizia è fatta, qualcuno ha pagato e l’ordine può essere ristabilito. È questo il punto fondamentale.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nulla è più difficile di una decisione, ma quando la si è presa, occorre dimenticare tutto, tranne quello che occorre per realizzarla."
+   },
+   {
+    "type": "paragraph",
+    "text": "Un governante, un politico arrestato, perché no, ma un miliardario sarebbe inimmaginabile: la vostra società è fondata sul principio che non esista nulla al di sopra del denaro. Il bello è che continuate a chiamare i nostri “oligarchi”, mentre i veri oligarchi esistono solo in Occidente."
+   },
+   {
+    "type": "paragraph",
+    "text": "La condanna a morte di un grande consola la moltitudine della sua mediocrità."
+   },
+   {
+    "type": "paragraph",
+    "text": "Diciamocela tutta: non esiste dittatore più sanguinario del popolo; solo la mano severa ma giusta del Capo può mitigarne almeno in parte la furia. Il supplizio non ristabilisce la giustizia, ma riattiva il potere, rinsalda il legame tra il sovrano e il suo popolo."
+   },
+   {
+    "type": "paragraph",
+    "text": "Il vincolo non è costituito dal rispetto della verità, bensì dal rispetto della finzione."
+   },
+   {
+    "type": "paragraph",
+    "text": "Il motore primario di cui bisogna tenere conto resta la rabbia. Voi occidentali – benpensanti – siete convinti che possa essere riassorbita. Che la crescita economica, il progresso della tecnologia, che so io, le consegne a domicilio e il turismo di massa faranno scomparire la rabbia del popolo, la sorda e sacrosanta rabbia del popolo che affonda le sue radici nell’origine stessa dell’umanità. Invece non è così: i delusi, i frustrati, i perdenti ci saranno sempre, in ogni epoca e sotto qualsiasi regime. Il problema è cosa farne."
+   },
+   {
+    "type": "paragraph",
+    "text": "Reprimere il dissenso è rozzo. Prevenire il suo accumulo, gestendo il flusso della rabbia, è più complicato, ma anche molto più efficace."
+   },
+   {
+    "type": "paragraph",
+    "text": "Quando giocano vuol dire che le gerarchie sono chiare e il capo è in pieno controllo. Altrimenti se ne stanno ciascuno nel proprio angolo, preoccupati, intimoriti. Ristabilendo la verticale del potere, Putin ha dato il via al gioco dei cortigiani."
+   },
+   {
+    "type": "paragraph",
+    "text": "Chi gioca la partita sul serio sa che il Cremlino non rende felici, ma rende impossibile esserlo altrove."
+   },
+   {
+    "type": "paragraph",
+    "text": "L’unica arma che ha un povero per conservare la sua dignità è incutere paura.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“Mettiti in testa una cosa, Vadja: i mercanti non hanno mai diretto la Russia. E sai perché? Perché non sono in grado di assicurare le due cose che i russi chiedono allo Stato: ordine all’interno e potenza all’esterno."
+   },
+   {
+    "type": "paragraph",
+    "text": "Mi è capitato spesso di constatare che i ribelli più feroci sono tra i soggetti più sensibili alla pompa del potere."
+   },
+   {
+    "type": "paragraph",
+    "text": "ringhiano quando sono fuori dalla porta, quanto più uggiolano felici una volta messo piede sulla soglia del palazzo. Al contrario dei notabili, che nascondono talvolta pulsioni anarchiche sotto l’abitudine agli ori, i ribelli ne rimangono immancabilmente abbagliati come animali selvatici dai fari sull’autostrada."
+   },
+   {
+    "type": "paragraph",
+    "text": "Che bisogno c’è di fare la rivoluzione se il sistema la incorpora?”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Dopo quel che era successo in Ucraina non potevamo più permetterci di lasciare incustodite le forze della rabbia."
+   },
+   {
+    "type": "paragraph",
+    "text": "“Non sono un politologo, ma da scacchista direi che è più o meno il contrario di una partita. Negli scacchi, le regole restano uguali, ma il vincitore cambia sempre. Nella vostra democrazia sovrana, le regole cambiano, ma il vincitore è sempre lo stesso.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“Per i dilettanti non è un gioco. Mi creda, per i professionisti invece lo è: l’unico gioco che meriti davvero di essere giocato.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "tutto ciò che fa credere alla forza l’accresce per davvero."
+   },
+   {
+    "type": "paragraph",
+    "text": "La prima regola del potere è insistere negli errori, non mostrare mai la minima crepa nel muro dell’autorità."
+   },
+   {
+    "type": "paragraph",
+    "text": "kitsch è l’unica forma di linguaggio possibile, se vuoi comunicare con le masse, perché semplifica tutto e non si presta alle sfumature."
+   },
+   {
+    "type": "paragraph",
+    "text": "Qui il nostro obiettivo non è la conquista, è il caos."
+   },
+   {
+    "type": "paragraph",
+    "text": "speravano che la Rivoluzione arancione li portasse in Europa e invece li ha riportati al Medioevo, all’anarchia, alla violenza senza fine. E pensa agli occidentali che, grazie a voi, hanno ripreso a rispettare, perfino a temere la Russia."
+   },
+   {
+    "type": "paragraph",
+    "text": "L’impero dello Zar nasceva dalla guerra ed era logico che alla fine tornasse alla guerra."
+   },
+   {
+    "type": "paragraph",
+    "text": "Avrei ripensato alla Russia, di tanto in tanto. Come a una madre senza memoria che divora i propri figli. Aveva divorato mio nonno. Mio padre. Ma non me. Io le sarei sfuggito. Mi sarei salvato. O forse no."
+   },
+   {
+    "type": "paragraph",
+    "text": "“Di tanto in tanto un uomo si erge nel mondo, sfoggia la sua fortuna e proclama: sono io!"
+   },
+   {
+    "type": "paragraph",
+    "text": "A tutti gli esseri viventi. “Caligola s’augura che le teste di tutti gli uomini stiano su un solo e unico collo, allo scopo di poter ridurre a nulla il mondo intero con un solo e unico fendente.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "La Russia è la fabbrica degli incubi dell’Occidente. Alla fine dell’Ottocento, i vostri intellettuali hanno sognato la rivoluzione. Noi l’abbiamo fatta. Del comunismo voi avete soltanto parlato."
+   },
+   {
+    "type": "paragraph",
+    "text": "Il nonno sosteneva che prima o poi qualcuno avrebbe dovuto raccogliere le statue equestri sparse in tutte le città del mondo e deportarle nel mezzo del deserto, in un lager dedicato a tutti i massacratori della Storia."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ora, però, provi a immaginare che il potere non abbia più bisogno della collaborazione umana. Che la sua sicurezza – e la sua forza – siano garantite da strumenti che non hanno la possibilità di rivoltarsi contro di lui. Un esercito di sensori, di droni, di robot capaci di colpire in qualsiasi momento, senza un attimo di esitazione. Sarebbe, finalmente, il potere nella sua forma assoluta."
+   },
+   {
+    "type": "paragraph",
+    "text": "Il singolo individuo, il libero arbitrio, la democrazia sono divenuti obsoleti: grazie ai dati l’umanità è diventata un unico sistema nervoso, un meccanismo fatto di configurazioni standard, come uno stormo di uccelli o un banco di pesci."
+   },
+   {
+    "type": "paragraph",
+    "text": "Abbiamo trasferito sulla macchina la maggior parte degli attributi che gli antichi assegnavano al Signore. Un tempo Dio vedeva tutto e registrava tutto in vista del giudizio universale, era l’archivista supremo. Ora la macchina ha preso il suo posto."
+   },
+   {
+    "type": "paragraph",
+    "text": "Da quando l’ho vista per la prima volta, ho capito che il mio destino era tra le sue mani, non viceversa»"
+   }
+  ]
+ },
+ {
+  "id": "quote-il-paese-delle-nevi",
+  "title": "Il paese delle nevi",
+  "author": "Yasunari Kawabata",
+  "genre": "Novels & stories",
+  "kicker": "Yasunari Kawabata · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Era come amare una donna che non avesse mai visto."
+   },
+   {
+    "type": "paragraph",
+    "text": "Soli nella quiete essi avevano poco da dirsi."
+   },
+   {
+    "type": "paragraph",
+    "text": "Era come se parlasse di una lontanissima letteratura straniera. C’era qualcosa di smarrito, di triste, in ciò, qualcosa che suggeriva l’idea di un mendicante che abbia perso ogni desiderio."
+   },
+   {
+    "type": "paragraph",
+    "text": "crepitio della neve che gelava sulla terra pareva rimbombare nelle sue profondità."
+   },
+   {
+    "type": "paragraph",
+    "text": "Non c’era luna. Le stelle, troppe per sembrare vere, si affacciavano in cielo con uno scintillio cosí vivo che parevano precipitare nel vuoto. E piú le stelle si avvicinavano, piú il cielo pareva sprofondare nel colore della notte. Le vette della catena montuosa confondendosi l’una con l’altra, si levavano massicce sull’orlo del cielo stellato in un’oscurità cosí greve e fosca che pareva partecipare del loro peso. L’insieme della scena notturna si fondava in una pura, serena armonia."
+   },
+   {
+    "type": "paragraph",
+    "text": "Chissà se tutti i ciechi sembrano piú giovani di quanto siano in realtà? si chiese Shimamura."
+   },
+   {
+    "type": "paragraph",
+    "text": "Le prime note aprirono nelle sue viscere un vuoto immenso, trasparente, e in quel vuoto echeggiò il suono del samisen."
+   },
+   {
+    "type": "paragraph",
+    "text": "Basta che nevichi due giorni e ne avremo quasi due metri. Poi nevica di nuovo e fra non molto le luci su quei pali non si vedranno piú. Io camminerò pensando a voi e mi ritroverò strangolata da un filo. – È cosí alta la neve?"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ma io non voglio. Non voglio vedere un uomo morire."
+   },
+   {
+    "type": "paragraph",
+    "text": "Dal finestrino del treno dava l’idea di uno strano frutto dimenticato dentro uno sporco vaso di vetro in una povera drogheria di paese."
+   },
+   {
+    "type": "paragraph",
+    "text": "Fuori della finestra il rosso luminoso dei kaki maturi era bagnato dal sole morente."
+   },
+   {
+    "type": "paragraph",
+    "text": "Insetti piú piccoli delle tarme si raccolsero sulla spessa cipria bianca che le copriva il collo. Alcuni di essi vi morirono mentre Shimamura li guardava."
+   },
+   {
+    "type": "paragraph",
+    "text": "La gente è delicata, vero? – aveva detto Komako quella mattina. – Ridotta in poltiglia, si dice, cranio, ossa e tutto. Un orso potrebbe cadere dalla roccia piú alta e non ferirsi minimamente –. C’era stato un altro incidente su fra le rocce, e ella aveva indicato la montagna sulla quale era accaduto. Se l’uomo avesse una pelle ruvida e pelosa come l’orso, senz’altro la sua vita sarebbe diversa, pensò Shimamura. Era attraverso una pelle sottile e liscia che l’uomo amava."
+   },
+   {
+    "type": "paragraph",
+    "text": "Quando era lontano pensava incessantemente a Komako; ma ora che le era vicino questo desiderio della pelle umana assumeva l’indeterminatezza di un sogno, simile al fascino delle montagne."
+   },
+   {
+    "type": "paragraph",
+    "text": "Io non riesco mai ad essere completamente leale con i vivi, e desidero almeno essere onesta con lui ora che è morto. Uscirono dal bosco di cedri dove la pace pareva cadere in gelide gocce."
+   },
+   {
+    "type": "paragraph",
+    "text": "una voce cosí bella e quasi triste che pareva invocare qualcuno che non potesse udire, su una nave lontana."
+   },
+   {
+    "type": "paragraph",
+    "text": "Una donna sola può sempre tirare avanti"
+   },
+   {
+    "type": "paragraph",
+    "text": "C’erano lacrime agli angoli degli occhi di Yoko. Tirò su col naso mentre colpiva una piccola tarma sul tappeto. – Komako dice che diventerò pazza –. Dopo di che scivolò via dalla stanza."
+   },
+   {
+    "type": "paragraph",
+    "text": "– Siete sola come la femmina della volpe di notte, non è vero? – Proprio cosí."
+   },
+   {
+    "type": "paragraph",
+    "text": "Però non c’è gusto a bere al buio."
+   },
+   {
+    "type": "paragraph",
+    "text": "Le operaie ignote, cosí diligenti nella loro vita, erano morte, ormai, e restava solamente il Chijimi, fresco e morbido sulla pelle in estate, delizia di uomini come Shimamura. Questo insignificante pensiero lo colpí come fosse carico di significato. Il lavoro in cui un cuore ha riversato tutto il suo affetto – dove sarà destinato a suscitare emozione e pensiero, e quando?"
+   },
+   {
+    "type": "paragraph",
+    "text": "La Via Lattea s’inarcava su di essi nella direzione in cui correvano e sembrava bagnare con la sua luce i capelli di Komako."
+   },
+   {
+    "type": "paragraph",
+    "text": "Eppure una sorta di pace incombeva su quella scena terrificante, come se tutti fossero senza voce davanti alle fiamme, come se a tutti fosse stato strappato il cuore."
+   },
+   {
+    "type": "paragraph",
+    "text": "Con la passività di una bambola, e la libertà di un oggetto senza vita, pareva tenere a bada contemporaneamente la vita e la morte."
+   }
+  ]
+ },
+ {
+  "id": "quote-trionfo-della-morte",
+  "title": "Il trionfo della morte",
+  "author": "Gabriele D’Annunzio",
+  "genre": "Novels & stories",
+  "kicker": "Gabriele D’Annunzio · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Nell'aria grigia e sorda morivano i romori rari.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "Io ho il gusto delle cose amare.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "Egli non doveva dolersi dell'amata ma dell'amore.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "Anche nella più alta ebbrezza, noi siamo due, sempre due, separati, estranei, interiormetre solitarii. Io bacio la tua fronte; e sotto la fronte si muove forse un pensiero che non è mio.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "L'anatomia presuppone il cadavere.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "-Vedi- ella disse [..] - tu mi guasti.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "Un bagliore fievole attinse una collina, la sparse d'una doratura leggera, si spense. Altri bagliori si accesero, languirono.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "Ed egli, dal basso, vedeva la bocca di lei aprirsi con infinita lentezza e dal fondo sorgere il calice niveo dei denti. Ella la richiudeva: e ancora, lentamente, lentamente, le labbra si schiudevano, come un fiore di due petali; e sorgeva dal fondo il candore perlato.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "Una serenità quasi adamantina s'incurvava su la campagna sazia di acque. Ancora nell'aria diafana erravano atomi di luce crepuscolare.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "Le tazze fumigarono come turiboli.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "Se penso che tu non ci sei, ecco,il giorno si oscura, la luce mi diventa nemica, la terra mi appare come una tomba senza fondo: -io entro nella morte.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "Mandami un fiore lungamente baciato.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "Qui tutto è violenza, spasimo, eccesso. Ma dove sono le mie delicatezze? Dove sono le mie malinconie squallide e complicate, certe afflizioni profonde e tortuose con cui l'anima si perdeva come in labirinti inestricabili?",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "Con le dita strappavo piano piano i brani della pelle, e pensavo che forse in quei brani morti era ancora il segno della tua guancia e della tua bocca. Ho perduta la prima spoglia, come un serpente.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "Come farò? Mi pare di non poter più dormire se non sul tuo cuore.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "La vita gli parve un cieco fermento di materie impure.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "'Ha voluto morire per non aver potuto rendere la sua vita conforme al suo sogno'",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "Aveva compreso che qualunque allettamento esteriore era trascurabile al paragone del fascino emanato dagli abissi ch'egli in sé medesimo scrutava.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "L'agonia del pudore",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "- Tu arderai e ti consumerai come un cero.\n- T'illuminerò.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "L'orrore sacro dei meriggi canicolari su la plaga abitata da un dio immite e occulto.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "Come nella notte lunare al cospetto della vigna oltremirabile, ora la sostanza della sua vita e della vita di tutte le cose dissolvevasi in vapore di sogno.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "E la bocca appassita ove il sale delle lacrime scendeva a rendere più durevole il sapore dei baci.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "Fate ch'io ritrovi in fondo a qualunque inferno la mia volontà incandescente.",
+    "group": 18
+   },
+   {
+    "type": "paragraph",
+    "text": "-Confessami che tu vai là per questo- ella gli mormorò con una voce morbida come per i durlo a confessare.\n-Per che cosa? - domandò egli, provando sotto quelle mani la sensazione che si prova nell'impallidire.\n-Per la paura dei miei baci.",
+    "group": 18
+   }
+  ]
+ },
+ {
+  "id": "quote-infinite-jest",
+  "title": "Infinite Jest",
+  "author": "David Foster Wallace",
+  "genre": "Novels & stories",
+  "kicker": "David Foster Wallace · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Si sarebbe curato con l’eccesso."
+   },
+   {
+    "type": "paragraph",
+    "text": "Io sono decisamente antimorte. Dio sembra essere sotto ogni profilo promorte. Non vedo come potremmo andare d’accordo sulla questione, lui e io, Boo»."
+   },
+   {
+    "type": "paragraph",
+    "text": "sarcasmo e le battute erano spesso le bottiglie all’interno delle quali i depressi clinici inviavano i loro messaggi piú disperati nella speranza che qualcuno se ne accorgesse e li aiutasse."
+   },
+   {
+    "type": "paragraph",
+    "text": "E quanti due punti esistono senza che ci sia qualcosa in mezzo?»"
+   },
+   {
+    "type": "paragraph",
+    "text": "Si cerca di sconfiggere e trascendere quell’io limitato i cui limiti stessi rendono il gioco possibile. È tragico e triste e caotico e delizioso. E tutta la vita è cosí, come cittadini dello Stato umano: i limiti che ci animano sono dentro di noi, devono essere uccisi e compianti, all’infinito."
+   },
+   {
+    "type": "paragraph",
+    "text": "gemma: la guerra infinita della vita contro l’io senza il quale non si può vivere."
+   },
+   {
+    "type": "paragraph",
+    "text": "E allora quale sarebbe la differenza fra il tennis e il suicidio, la vita e la morte, il gioco e la sua fine?"
+   },
+   {
+    "type": "paragraph",
+    "text": "«Non è diverso»,"
+   },
+   {
+    "type": "paragraph",
+    "text": "«tranne che si ha l’opportunità di giocare»."
+   },
+   {
+    "type": "paragraph",
+    "text": "in certe persone i panorami troppo vasti per essere abbracciati dallo sguardo inducono una specie di torpida contemplazione."
+   },
+   {
+    "type": "paragraph",
+    "text": "impara a fare niente, con tutta la tua testa e il tuo corpo, e ogni cosa sarà fatta da ciò che ti circonda."
+   },
+   {
+    "type": "paragraph",
+    "text": "Il talento coincide con l’aspettativa che suscita, Jim, o sei alla sua altezza o quello ti sventola un fazzoletto e ti abbandona per sempre."
+   },
+   {
+    "type": "paragraph",
+    "text": "Portatele ai Campi Est finché l’alba è ancora lattiginosa e non c’è nessuno in giro tranne le colombe dolenti che infestano i pini al sorgere del sole, e l’aria è cosí umida che vi vedete il respiro anche se è estate."
+   },
+   {
+    "type": "paragraph",
+    "text": "Stai dicendo che accetteresti il novantanove per cento di errore."
+   },
+   {
+    "type": "paragraph",
+    "text": "Che fra gli Aa di Boston il simpatico termine per l’assuefazione da pensiero è Analisi-Paralisi."
+   },
+   {
+    "type": "paragraph",
+    "text": "Che è semplicemente piú piacevole essere felici che incazzati."
+   },
+   {
+    "type": "paragraph",
+    "text": "E"
+   },
+   {
+    "type": "paragraph",
+    "text": "In breve, che il novantanove per cento dell’attività del pensiero consiste nel cercare di terrorizzarsi a morte."
+   },
+   {
+    "type": "paragraph",
+    "text": "Che le persone di cui avere piú paura sono quelle che hanno piú paura."
+   },
+   {
+    "type": "paragraph",
+    "text": "Che nessun singolo momento individuale è in sé per sé insopportabile."
+   },
+   {
+    "type": "paragraph",
+    "text": "Che «accettazione» è in genere una questione di fatica, piú che altro."
+   },
+   {
+    "type": "paragraph",
+    "text": "Che Dio potrebbe inserire la questione se crediate nell’esistenza di un dio o meno piuttosto in basso nella lista delle cose sul vostro conto che a lui/lei/esso interessano."
+   },
+   {
+    "type": "paragraph",
+    "text": "sia i baci del destino sia i suoi manrovesci illustrano la fondamentale impotenza personale di ogni individuo sugli eventi veramente significativi della sua vita114:"
+   },
+   {
+    "type": "paragraph",
+    "text": "«La verità ti renderà libero. Ma solo quando avrà finito con te»."
+   },
+   {
+    "type": "paragraph",
+    "text": "«Tu hai fame di un cibo che non esiste»."
+   },
+   {
+    "type": "paragraph",
+    "text": "«In genere ci sono degli scopi e degli obiettivi strategici delineabili. Un qualche scopo per il quale si possa capire la malvagità. Da lí in poi sono solo d’affari»."
+   },
+   {
+    "type": "paragraph",
+    "text": "Possiede la rara capacità di apprezzare a pelle la bellezza nelle cose normali, una dote che la natura sembra concedere a quelli che non hanno parole per esprimerla."
    }
   ]
  },
@@ -483,707 +1983,6 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
-  "id": "quote-bellezza-e-tristezza",
-  "title": "Bellezza e tristezza",
-  "author": "Yasunari Kawabata",
-  "genre": "Novels & stories",
-  "kicker": "Yasunari Kawabata · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Se tristezza aleggia in questi rapporti erosivi, bellezza troneggia invece nel classicismo giapponese di cui Kawabata Yasunari si fa portavoce ed ambasciatore , mesto, in penombra, eppure cosi’ incisivo, poetico, elegante, ammaliante.\nGia’ le prime pagine risuonano attraverso le campane dei templi piu’ famosi, che le radio trasmettono per salutare il vecchio anno. I tempi brevi ma dilatati nei colori del tramonto, scie di viola ad annebbiare il rosso. Cerimonie dove il te’ e’ sorseggiato in tazze su cui poggiarono i raggi della luna .\nElementi del paesaggio circostante che nella loro staticita’ non rallentano ma saturano, mentre la vicenda si svolge tra ossessioni sezionate e sensualita’ celate.",
-    "group": 7
-   },
-   {
-    "type": "paragraph",
-    "text": "Riguardo a 'Bellezza e tristezza'",
-    "group": 7
-   },
-   {
-    "type": "paragraph",
-    "text": "- Otoko, la mia non è una faccia da arte sacra.\n- Tutto dipende dall'intensità dello spirito religioso di chi dipinge",
-    "group": 8
-   },
-   {
-    "type": "paragraph",
-    "text": "Com'è egoista questa solitudine, si disse Oki. Viene e va quando le pare.",
-    "group": 8
-   },
-   {
-    "type": "paragraph",
-    "text": "- Non voglio che tocchi il seno destro. Non va bene.\n- Che hai detto? - Taichiro non aveva capito subito il significato delle parole di Keiko, e scostò appena la mano che premeva il seno destro.\n- Questo di destra, - disse Keiko con gli occhi tuttora socchiusi -mi rende triste.\n- Triste?\n- Sì.\n- Come mai?\n- Chi lo sa. Probabilmente perchè il cuore si trova a sinistra.",
-    "group": 8
-   }
-  ]
- },
- {
-  "id": "quote-buddenbrook",
-  "title": "I Buddenbrook",
-  "author": "Thomas Mann",
-  "genre": "Novels & stories",
-  "kicker": "Thomas Mann · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Disprezzava talmente il fratello che non gli poteva permettere di amare ciò ch’egli stesso amava."
-   },
-   {
-    "type": "paragraph",
-    "text": "Che cos’è il successo? Una forza segreta e indefinibile, chiaroveggenza, prontezza, la convinzione di influire sui moti della vita col solo fatto della nostra esistenza... La fede nell’arrendevolezza della vita in nostro favore... Fortuna e successo sono in noi; bisogna tenerli saldamente, intimamente. Appena qui dentro qualcosa incomincia a cedere, a rilassarsi, a stancarsi, tutto quello che è intorno a noi si svincola, si ribella, si sottrae al nostro influsso..."
-   },
-   {
-    "type": "paragraph",
-    "text": "quando la vita non ardisce ancora toccarci, quando né il dovere né la colpa osano ancora metterci le mani addosso, quando ci è permesso vedere, udire, ridere, meravigliarci e sognare senza che il mondo esiga i nostri servigi... e l’impazienza di coloro, che noi vorremmo pur amare, non ci tormenta ancora col pretendere segni e prove della nostra attitudine a rendere quei servigi... Ahimè, non andrà molto, e con sgarbata prepotenza tutto ci piomberà addosso, per violentarci, manovrarci, accorciarci, allungarci, guastarci..."
-   },
-   {
-    "type": "paragraph",
-    "text": "una proposta ci agita e ci manda in collera solo quando non ci sentiamo ben sicuri di saperla respingere, e siamo segretamente tentati di accettarla."
-   },
-   {
-    "type": "paragraph",
-    "text": "L’individualità!... Ah, ciò che si è, che si può e che si ha sembra misero, grigio, insufficiente e tedioso; ciò che invece non siamo, non possiamo e non abbiamo, a questo aneliamo, con quell’invidia bramosa che diventa amore perché ha paura di diventare odio."
-   },
-   {
-    "type": "paragraph",
-    "text": "Io porto in me il germe, il principio, la possibilità di tutti gli sviluppi e di tutte le azioni... Dove potrei essere, se non fossi qui? Chi, che cosa, come potrei essere se io non fossi io, se questa mia persona non mi rinserrasse, e non separasse la mia coscienza da quella di tutti coloro che non sono io? L’organismo! Cieca, incauta, deplorevole eruzione della volontà che urge!"
-   },
-   {
-    "type": "paragraph",
-    "text": "Dove sarò, quando sarò morto? Ma è chiarissimo, è estremamente semplice! Sarò in tutti coloro che abbiano mai detto io, che lo dicono o lo diranno; ma specialmente in coloro che lo dicono piú pienamente, piú energicamente, piú lietamente..."
-   },
-   {
-    "type": "paragraph",
-    "text": "Le mura della sua città, dov’egli si era rinchiuso volutamente e consapevolmente, s’aprivano e rivelavano al suo sguardo il mondo, il mondo intero, di cui in gioventú aveva veduto questo e quel pezzetto; e la morte prometteva di donarglielo tutto."
-   },
-   {
-    "type": "paragraph",
-    "text": "Salute e malattia: ecco la differenza. Ci si inerpica arditi nella meravigliosa molteplicità delle vette dentate, frastagliate, dirupate per mettere alla prova un’energia vitale non ancora spesa. Ma si cerca riposo nella vasta semplicità delle cose esteriori, stanchi come si è della confusione di quelle intime."
-   },
-   {
-    "type": "paragraph",
-    "text": "Aveva sentito quanto male ci possa fare la bellezza, come possa gettarci nella vergogna e nella struggente disperazione, e annientare tuttavia in noi anche il coraggio e la capacità di vivere la vita comune."
-   }
-  ]
- },
- {
-  "id": "quote-carmilla",
-  "title": "Carmilla",
-  "author": "Sheridan Le Fanu",
-  "genre": "Novels & stories",
-  "kicker": "Sheridan Le Fanu · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Think me not cruel because I obey the irresistible law of my strength and weakness; your dear heart is wounded, my wild heart bleeds with yours. In the rapture of my enormous humiliation I live in your warm life, and you shall die - die, sweetly die - into mine.",
-    "group": 10
-   },
-   {
-    "type": "paragraph",
-    "text": "But to die as lovers may - to die together, so that they may live together. Girls are caterpillars while they live in the world, to be finally butterflies when the summer comes.",
-    "group": 10
-   },
-   {
-    "type": "paragraph",
-    "text": "You will think me very cruel, very selfish, but love is always selfish; the more ardent the more selfish. How jealous ai am you cannot know. You must come with me, loving me, to death; or else hate me and still come with me, and hating me through death and after. There is no such word as indefference in my apathetic nature.",
-    "group": 10
-   },
-   {
-    "type": "paragraph",
-    "text": "But dreams come through stone walls, light up dark rooms, or darken light ones, and tgeir persons make their exits and their entrances as they please, and laugh at locksmiths.",
-    "group": 10
-   },
-   {
-    "type": "paragraph",
-    "text": "\"Dearest, your little heart is wounded; think me not cruel because I obey the irresistible law of my strength and weakness; if your dear heart is wounded, my wild heart bleeds with yours. In the rapture of my enormous humiliation I live in your warm life, and you shall die--die, sweetly die--into mine. I cannot help it; as I draw near to you, you, in your turn, will draw near to others, and learn the rapture of that cruelty, which yet is love; so, for a while, seek to know no more of me and mine, but trust me with all your loving spirit.\""
-   },
-   {
-    "type": "paragraph",
-    "text": "\"Darling, darling,\" she murmured, \"I live in you; and you would die for me, I love you so.\""
-   },
-   {
-    "type": "paragraph",
-    "text": "You will think me cruel, very selfish, but love is always selfish; the more ardent the more selfish. How jealous I am you cannot know. You must come with me, loving me, to death; or else hate me and still come with me. and hating me through death and after. There is no such word as indifference in my apathetic nature.\""
-   }
-  ]
- },
- {
-  "id": "quote-cime-tempestose",
-  "title": "Cime tempestose",
-  "author": "Emily Brontë",
-  "genre": "Novels & stories",
-  "kicker": "Emily Brontë · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "“Catherine Earnshaw, may you not rest as long as I am living. You said I killed you – haunt me then. The murdered do haunt their murderers. I believe – I know that ghosts have wandered the earth. Be with me always – take any form – drive me mad. Only do not leave me in this abyss, where I cannot find you! Oh, God! It is unutterable! I cannot live without my life! I cannot live without my soul!”",
-    "group": 12
-   },
-   {
-    "type": "paragraph",
-    "text": "“If all else perished, and he remained, I should still continue to be; and if all else remained, and he were annihilated, the universe would turn to a mighty stranger.”",
-    "group": 12
-   },
-   {
-    "type": "paragraph",
-    "text": "“He shall never know I love him: and that, not because he’s handsome, but because he’s more myself than I am. Whatever our souls are made out of, his and mine are the same.”",
-    "group": 12
-   }
-  ]
- },
- {
-  "id": "quote-city-walls",
-  "title": "The City and Its Uncertain Walls",
-  "author": "Haruki Murakami",
-  "genre": "Novels & stories",
-  "kicker": "Haruki Murakami · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "On a cold night a flickering reddish fire had the power to summon up a collective memory etched deep into our genetic makeup.",
-    "group": 42
-   },
-   {
-    "type": "paragraph",
-    "text": "- Is this also one of your little ceremonies?\n- Sort of. My own secret ceremony. Each day one menthol cigarette and one glass of single malt. Or sometimes wine.\n- Single people need those kind of modest rituals in their lives. To get through each day.",
-    "group": 42
-   },
-   {
-    "type": "paragraph",
-    "text": "He was birn with other special abilities. Abilities unimaginable for ordinary people. In that sense you might say he's in something close to a divine realm. It might mean he's beloved by God, or, conversely, violating what God forbids.",
-    "group": 42
-   },
-   {
-    "type": "paragraph",
-    "text": "And what is it I have been waiting for all this time? Was I simply patiently waiting for it to become clear what I was waiting for? Like a series of nested wooden boxes, a smaller box inside a larger one, an endless succession of exquisitely crafted boxes one after the other. Tbe boxes grew progressively smaller - as did what lay at the center of it all. What was the starting point, and where did the destination lie - if indeed there was one?",
-    "group": 42
-   },
-   {
-    "type": "paragraph",
-    "text": "My young heart thumped out dryly, deep inside my chest. My feelings became a sharp-edged wedge driven with a mallet unfailingly into the right gap.",
-    "group": 42
-   }
-  ]
- },
- {
-  "id": "quote-the-complete-novels-the-trial-the-castle-amerika",
-  "title": "The Complete Novels (The Trial, The Castle, Amerika)",
-  "author": "Franz Kafka",
-  "genre": "Novels & stories",
-  "kicker": "Franz Kafka · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "It’s only because of their stupidity that they’re able to be so sure of themselves."
-   },
-   {
-    "type": "paragraph",
-    "text": "“I expect you’ll say,” K. began, “that the matter really isn’t all that urgent and we don’t need to talk about it right now, but... “ “I never listen to introductions,” said Miss Bürstner."
-   },
-   {
-    "type": "paragraph",
-    "text": "in, I only fear danger where I want to fear it."
-   },
-   {
-    "type": "paragraph",
-    "text": "Big, strong girls like that often don’t know how to be anything but gentle and friendly."
-   },
-   {
-    "type": "paragraph",
-    "text": "K. felt slightly abandoned as, probably observed by the priest, he walked by himself between the empty pews, and the size of the cathedral seemed to be just at the limit of what a man could bear."
-   }
-  ]
- },
- {
-  "id": "quote-zhivago",
-  "title": "Il dottor Živago",
-  "author": "Boris Pasternak",
-  "genre": "Novels & stories",
-  "kicker": "Boris Pasternak · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "E questa lontananza è la Russia, la sua incomparabile, celebre madre la cui fama risuona oltre i mari, la Russia martire, ostinata, strampalata, folle, venerata, con colpi di testa eternamente grandiosi e funesti, che mai è possibile prevedere! Oh, com'è dolce esistere! Com'è dolce vivere al mondo e amare la vita! Oh, che voglia di dire grazie alla vita stessa, alla stessa esistenza, dirglielo così, direttamente. Ecco, questo è Lara. Con quelle cose non è possibile comunicare, e lei è la loro rappresentante, la loro espressione, il dono dell'udito e della parola concesso ai princìpi muti dell'esistenza.\n— Dr. Zhivago"
-   },
-   {
-    "type": "paragraph",
-    "text": "uova, Jack, dov’era andata a pescare quella roba? “Perché a me è dato questo destino, – pensava Lara, – di vedere ogni cosa e ogni cosa prendere a cuore così?”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Questo mondo di bassezza e frode, dove una signorotta ben pasciuta si permetteva di guardare a quel modo gli stupidi lavoratori, e la vittima ubriaca di quest’ordine di cose provava piacere nello schernire i suoi simili, questo mondo adesso gli era più detestabile che mai."
-   },
-   {
-    "type": "paragraph",
-    "text": "L’adolescenza deve passare attraverso tutti i furori della purezza. Ma questi ragazzi esagerano, la testa l’hanno persa davvero."
-   },
-   {
-    "type": "paragraph",
-    "text": "Roma era un mercato delle pulci di dèi presi a prestito e di popoli conquistati, una calca a due livelli, sulla terra e in cielo,"
-   },
-   {
-    "type": "paragraph",
-    "text": "Lui dice: degno di invidia è il destino di chi è calpestato. Costoro hanno qualcosa da raccontare di sé. Essi hanno tutto dinnanzi a loro. Questo era il suo pensiero. Questa era l’opinione di Cristo."
-   },
-   {
-    "type": "paragraph",
-    "text": "Jura capiva che ruolo giocasse l’origine di Miša nelle sue passioni e nei suoi eccessi. Per tatto e per delicatezza non cercava di dissuaderlo dai suoi piani. Ma spesso avrebbe voluto che Miša adottasse un atteggiamento più empirico, più prossimo alla vita."
-   },
-   {
-    "type": "paragraph",
-    "text": "La morte mi è passata vicino... Potrebbe arrivare in qualsiasi istante... Se uno va a farsi cavare un dente, ha paura, fa male, si prepara... Ma qui non si tratta di un dente, ma di me, di tutta me, di tutta la mia vita... crac e via, come con le tenaglie... E cos’è mai? Nessuno lo sa... E ho il cuore stretto dall’angoscia, e ho paura”."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ecco, voi state lì a chiedervi se risorgerete, ma siete già risorta quando siete nata, e non ve ne siete accorta."
-   },
-   {
-    "type": "paragraph",
-    "text": "La coscienza è un veleno, un mezzo di autointossicazione per il soggetto, che ne fa uso su se stesso. La coscienza è una luce che scaturisce all’esterno, la coscienza illumina dinnanzi a noi la strada, così che non incespichiamo. La coscienza sono i fari accesi davanti a una locomotiva in movimento. Provate a rivolgere la loro luce verso l’interno, e avverrà una catastrofe."
-   },
-   {
-    "type": "paragraph",
-    "text": "Negli altri voi siete stata, negli altri resterete. E quale sarà la differenza, per voi, se questo poi sarà chiamato memoria? Sarete comunque voi, entrata a far parte del futuro."
-   },
-   {
-    "type": "paragraph",
-    "text": "Non ci sarà la morte perché il passato è già trascorso. È quasi come dire: la morte non ci sarà perché ciò è già stato visto, è una cosa vecchia ed è venuta a noia, mentre adesso ci vuole il nuovo, e il nuovo è la vita eterna.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Ora come non mai gli era chiaro che l’arte si occupa sempre, senza mai smettere, di due cose. Con insistenza riflette sulla morte e con insistenza da questo crea la vita."
-   },
-   {
-    "type": "paragraph",
-    "text": "per quello che hanno provato, per le sofferenze sopportate, le imposizioni e le distruzioni, li si ripaga con i pogrom, gli scherni e le accuse di mancanza di patriottismo. E come potrebbero averne, quando per il nemico hanno tutti i diritti, e da noi sono sottoposti solo a persecuzioni? Lo stesso odio nei loro confronti, il suo fondamento, è contraddittorio. Ciò che esaspera è proprio ciò che dovrebbe invece commuovere e ben disporre. La loro povertà e il loro essere così tanti, tutti ammucchiati, la loro debolezza e l’incapacità di rispondere ai colpi. È incomprensibile."
-   },
-   {
-    "type": "paragraph",
-    "text": "regno militar-cartaceo,"
-   },
-   {
-    "type": "paragraph",
-    "text": "Oh, come si vorrebbe, a volte, allontanarsi dal chiacchiericcio umano, mediocremente elevato e senza speranze, per trovare rifugio nell’apparente silenzio della natura, nell’assenza forzata di suono di un lavoro lungo, ostinato, nell’assenza di parole di un sonno profondo, della musica autentica e del quieto contatto dei cuori, che con la sua pienezza rende l’anima muta!"
-   },
-   {
-    "type": "paragraph",
-    "text": "Le strisce di luce delle lampade a petrolio che cadevano sul cortile erano come rivoli di madida sporcizia che colavano poi lungo i tronchi degli alberi."
-   },
-   {
-    "type": "paragraph",
-    "text": "C’era l’odore di tutti i fiori del mondo insieme, come se di giorno la terra avesse giaciuto immemore e adesso, con questi profumi, stesse riprendendo conoscenza."
-   },
-   {
-    "type": "paragraph",
-    "text": "le stelle, e da loro verso la mucca si stendevano i fili di un’invisibile compassione, come se quelle fossero le stalle di altri mondi, ove di lei si aveva pietà. Tutto, attorno, fermentava, cresceva e lievitava nella magia dell’esistenza. L’estasi della vita, come un vento silenzioso, in un’onda ampia, andava senza sapere dove, per la terra e la città, attraverso muri e palizzate, attraverso legno e corpo, abbracciando con un fremito tutto quello che incontrava sulla sua strada. Per attenuare l’effetto di questa corrente, il dottore si recò in piazza ad ascoltare i discorsi di un comizio."
-   },
-   {
-    "type": "paragraph",
-    "text": "esiste, in questo momento, la realtà in Russia? Secondo me in questo momento l’hanno così intimorita che si nasconde. E voglio credere che le campagne hanno vinto e prosperano. Se anche questo è un inganno, allora che cosa devo fare? Come devo vivere, a chi devo dare ascolto? E vivere devo, sono un uomo con famiglia.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "La primavera inebriava il cielo, e il cielo s’intorbidiva per lo stordimento e si copriva di nuvole."
-   },
-   {
-    "type": "paragraph",
-    "text": "Avrebbe voluto gridare al ragazzo, e alla gente del vagone, che la salvezza non era nella fedeltà alle forme, ma nella liberazione dalle forme stesse."
-   },
-   {
-    "type": "paragraph",
-    "text": "E per fare il bene, alla sua dirittura morale mancava la tolleranza del cuore, che non conosce casi generali, ma solo particolari, e la cui grandezza sta in ciò che è piccolo."
-   },
-   {
-    "type": "paragraph",
-    "text": "Eremita di città, che con il caffè nero forte o il tabacco sferzi i nervi stremati e l’immaginazione, tu non conosci il narcotico più potente che è racchiuso nel bisogno autentico e nella buona salute."
-   },
-   {
-    "type": "paragraph",
-    "text": "Questa leggerezza lei ce l’ha in ogni cosa. È come se da tanto tempo, dall’infanzia, avesse preso la rincorsa verso la vita, e adesso tutto le riesce sullo slancio, di per sé, con la lievità del risultato che ne consegue."
-   },
-   {
-    "type": "paragraph",
-    "text": "un bene quando un uomo delude le vostre aspettative, quando si discosta dall’immagine che vi eravate anticipatamente fatta di lui. L’appartenere a un tipo definito è la fine dell’uomo, la sua condanna. Se invece non si riesce a farlo entrare in nessuna categoria, se non è rappresentativo di altri, allora già possiede metà dei suoi requisiti."
-   },
-   {
-    "type": "paragraph",
-    "text": "Solo nei libri peggiori gli esseri viventi sono divisi in due campi ben delimitati e non si sfiorano nemmeno. Ma, nella realtà, tutto è così intrecciato! Che irrimediabile nullità bisogna essere per recitare nella vita un’unica parte. Occupare un unico posto nella società, significare sempre e soltanto la stessa cosa!"
-   },
-   {
-    "type": "paragraph",
-    "text": "In giardino l’oscurità serica della notte dell’inverno morente era scaldata dal tepore viola scuro della primavera, che filtrava dalla terra."
-   },
-   {
-    "type": "paragraph",
-    "text": "Mentre la vita non è mai un materiale, una sostanza. La vita, se lo volete sapere, è qualcosa che si rinnova incessantemente, un principio che eternamente si trasforma, essa stessa eternamente si modifica e si ricrea, essa stessa è sempre più elevata delle mie e delle vostre ottuse teorie.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Che cecità! Gli interessi della Rivoluzione e l’esistenza del sistema solare per lui sono la stessa identica cosa.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Coloro che dominano le vostre menti peccano in frasi fatte, ma si sono dimenticati la cosa principale, che non si può essere amabili con la forza, e si sono radicati nell’abitudine a liberare e a rendere felici in particolare quelli che non glielo chiedono."
-   },
-   {
-    "type": "paragraph",
-    "text": "Si tratta del folle tentativo di fermare il tempo con le parole."
-   },
-   {
-    "type": "paragraph",
-    "text": "Oh, come l’amava! Come era bella! Proprio come aveva sempre pensato, sempre sognato, proprio come ne aveva bisogno! Ma come, quale parte di lei la rendeva tale? Qualcosa che poteva essere definito o esaminato? Oh no, oh no!"
-   },
-   {
-    "type": "paragraph",
-    "text": "questa lontananza è la Russia, la sua incomparabile, celebre madre la cui fama risuona oltre i mari, la Russia martire, ostinata, strampalata, folle, venerata, con colpi di testa eternamente grandiosi e funesti, che mai è possibile prevedere! Oh, com’è dolce esistere! Com’è dolce vivere al mondo e amare la vita! Oh, che voglia di dire grazie alla vita stessa, alla stessa esistenza, dirglielo così, direttamente!"
-   },
-   {
-    "type": "paragraph",
-    "text": "Ecco, questo è Lara. Con quelle cose non è possibile comunicare, e lei è la loro rappresentante, la loro espressione, il dono dell’udito e della parola concesso ai princìpi muti dell’esistenza."
-   },
-   {
-    "type": "paragraph",
-    "text": "Non lui stesso, ma qualcosa di più vasto di lui stesso, singhiozzava e piangeva nel suo profondo con parole tenere e luminose, che splendevano nel buio come fosforo. E lui piangeva assieme alla sua anima piangente. Aveva compassione di sé."
-   },
-   {
-    "type": "paragraph",
-    "text": "Il loro amore era grande. Ma tutti amano senza notare la straordinarietà del proprio sentimento."
-   },
-   {
-    "type": "paragraph",
-    "text": "Penso che non ti amerei con tanta forza se in te non ci fosse nulla di cui dolersi e nulla da rimpiangere."
-   },
-   {
-    "type": "paragraph",
-    "text": "Non amo i giusti, quelli che non sono mai caduti, che non hanno mai messo il piede in fallo. La loro virtù è morta e di scarso valore."
-   },
-   {
-    "type": "paragraph",
-    "text": "Volevo dire che, per quel che ti riguarda, sono geloso di ciò che è oscuro, inconscio, di quello per cui è impensabile una spiegazione, che non si può prevedere. Sono geloso degli oggetti della tua toilette, delle gocce di sudore sulla tua pelle, delle malattie infettive portate dall’aria, che possono attaccarsi a te e avvelenarti il sangue. E, come di questa infezione, sono geloso di Komarovskij, che un giorno ti porterà via, come un giorno ci separerà la mia o la tua morte."
-   },
-   {
-    "type": "paragraph",
-    "text": "Sono disturbato dalla questione del mimetismo, dell’adattamento esterno degli organismi al colore dell’ambiente circostante. Lì, in quell’intonazione del colore, è nascosto un passaggio sorprendente dell’interiore nell’esteriore."
-   },
-   {
-    "type": "paragraph",
-    "text": "l’oscuro desiderio senza luna del peccato.’"
-   },
-   {
-    "type": "paragraph",
-    "text": "Amo tutto quello che di particolare c’è in te, tutto quello che è utile e quello che utile non è, tutti i tuoi lati ordinari,"
-   },
-   {
-    "type": "paragraph",
-    "text": "Il mio stesso cuore me lo terrebbe nascosto, perché il disamore è quasi come un omicidio, e io non sarei in grado di assestare a nessuno un simile colpo."
-   },
-   {
-    "type": "paragraph",
-    "text": "Io sono venuta al mondo per semplificare la vita e cercare una soluzione giusta, lei per complicarla e far sbagliare strada."
-   },
-   {
-    "type": "paragraph",
-    "text": "Il dono dell’amore è come un qualsiasi altro dono. Può anche essere grande, ma senza consenso non si manifesta."
-   },
-   {
-    "type": "paragraph",
-    "text": "Il linguaggio, patria e ricettacolo della bellezza e del senso, comincia esso stesso a pensare e a parlare per l’individuo e diventa musica, non in relazione a una risonanza esteriore, ma in rapporto all’irruenza e alla potenza del proprio fluire interno."
-   },
-   {
-    "type": "paragraph",
-    "text": "l’arte, e tra questa anche quella tragica, è il racconto della felicità dell’esistenza."
-   },
-   {
-    "type": "paragraph",
-    "text": "L’unica cosa viva e luminosa in voi è che avete vissuto nello stesso tempo in cui sono vissuto io e mi avete conosciuto”."
-   },
-   {
-    "type": "paragraph",
-    "text": "Pensò ad alcune esistenze che si sviluppano vicine, che si muovono a velocità differenti l’una accanto all’altra, e a quando nella vita il destino di qualcuno oltrepassa il destino di un altro, e gli sopravvive."
-   },
-   {
-    "type": "paragraph",
-    "text": "Il regno delle piante può essere facilmente immaginato come il più prossimo al regno della morte."
-   },
-   {
-    "type": "paragraph",
-    "text": "Si erano amati perché così voleva tutto quello che li circondava: la terra sotto di loro, il cielo sopra le loro teste, le nuvole e gli alberi. Il loro amore piaceva forse di più a quello che li circondava che a loro stessi. Agli sconosciuti per strada, agli spazi che si disponevano loro dinnanzi nelle passeggiate, alle stanze in cui sedevano e si incontravano."
-   },
-   {
-    "type": "paragraph",
-    "text": "Si consuma anemica la neve In rametti di fiacche vene azzurre."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ma per quanto la notte mi incateni Col suo anello di angoscia,"
-   },
-   {
-    "type": "paragraph",
-    "text": "Più forte al mondo è la spinta in avanti E la passione invita alle lacerazioni."
-   },
-   {
-    "type": "paragraph",
-    "text": "Perché piange lo spazio nella nebbia, E d’amaro odora la terra? Proprio in questo è la mia vocazione, Perché non si struggano gli spazi, Perché oltre il limite ultimo della città Non soffra in solitudine la terra."
-   }
-  ]
- },
- {
-  "id": "quote-drive-your-plow",
-  "title": "Drive Your Plow Over the Bones of the Dead",
-  "author": "Olga Tokarczuk",
-  "genre": "Novels & stories",
-  "kicker": "Olga Tokarczuk · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "I am already at an age and additionally in a state where I must always wash my feet thoroughly before bed, in the event of having to be removed by an ambulance in the Night."
-   },
-   {
-    "type": "paragraph",
-    "text": "To my mind, Death should be followed by the annihilation of matter. That would be the best solution for the body. Like this, annihilated bodies would go straight back into the black holes whence they came. The Souls would travel at the speed of light into the light. If such a thing as the Soul exists."
-   },
-   {
-    "type": "paragraph",
-    "text": "I have always regarded the feet as the most intimate and personal part of our bodies, and not the genitals, not the heart, or even the brain, organs of no great significance that are too highly valued. It is in the feet that all knowledge of Mankind lies hidden; the body sends them a weighty sense of who we really are and how we relate to the earth. It’s in the touch of the earth, at its point of contact with the body that the whole mystery is located – the fact that we’re built of elements of matter, while also being alien to it, separated from it."
-   },
-   {
-    "type": "paragraph",
-    "text": "Without"
-   },
-   {
-    "type": "paragraph",
-    "text": "a doubt Anger is the source of all wisdom, for Anger has the power to exceed any limits."
-   },
-   {
-    "type": "paragraph",
-    "text": "Thus we are polyonymous."
-   },
-   {
-    "type": "paragraph",
-    "text": "With age, many men come down with testosterone autism, the symptoms of which are a gradual decline in social intelligence and capacity for interpersonal communication, as well as a reduced ability to formulate thoughts."
-   },
-   {
-    "type": "paragraph",
-    "text": "For the best conversations are with yourself. At least there’s no risk of a misunderstanding."
-   },
-   {
-    "type": "paragraph",
-    "text": "Anger puts things in order and shows you the world in a nutshell; Anger restores the gift of Clarity of Vision, which it’s hard to attain in any other state."
-   },
-   {
-    "type": "paragraph",
-    "text": "We sang about the real Light that exists somewhere far away, imperceptible for now, but that we shall behold as soon as we die. Now we can only see it through a pane of glass, or in a crooked mirror, but one day we shall stand face to face with it. And it will enfold us, for it is our mother, this Light, and we came from it. We even carry a particle of it within us, each of us, even Big Foot. So in fact death should please us."
-   },
-   {
-    "type": "paragraph",
-    "text": "what I was thinking as I sang, though in actual fact I have never believed in any personalized distribution of eternal Light. No Lord God is going to see to it, no celestial accountant. It would be hard for one individual to bear so much suffering, especially an omniscient one; in my view they would collapse under the burden of all that pain, unless equipped in advance with some form of defence mechanism, as Mankind is. Only a piece of machinery could possibly carry all the world’s pain. Only a machine, simple, effective and just."
-   },
-   {
-    "type": "paragraph",
-    "text": "So is it true that we live on the surface of a sphere, exposed to the gaze of the planets, left in a great void, where after the Fall the light was smashed to smithereens and blown apart? It is true. We should remember that every day, for we do tend to forget. We believe we are free, and that God will forgive us. Personally I think otherwise. Finally, transformed into tiny quivering photons, each of our deeds will set off into Outer Space, where the planets will keep watching it like a film until the end of the world."
-   },
-   {
-    "type": "paragraph",
-    "text": "At night I observe Venus, closely following the transitions of this beautiful Damsel. I prefer her as the Evening Star, when she appears as if out of nowhere, as if by magic, and goes down behind the Sun. A spark of eternal light. It is at Dusk that the most interesting things occur, for that is when simple differences fade away. I could live in everlasting Dusk."
-   },
-   {
-    "type": "paragraph",
-    "text": "At once a suspicion of fakery springs to mind – that such a Person is not him or herself, but an eye that’s constantly watching, and whatever it sees it changes into sentences;"
-   },
-   {
-    "type": "paragraph",
-    "text": "in the process it strips reality of its most essential quality – its inexpressibility."
-   },
-   {
-    "type": "paragraph",
-    "text": "They really were the people from the well – they’d fallen into it long ago and had now arranged their lives at the bottom of it, thinking the well was the entire world."
-   },
-   {
-    "type": "paragraph",
-    "text": "But the truth is that anyone who feels Anger, and does not take action, merely spreads the infection. So says our Blake."
-   },
-   {
-    "type": "paragraph",
-    "text": "Reality has grown old and gone senile; after all, it is definitely subject to the same laws as every living organism – it ages. Just like the cells of the body, its tiniest components – the senses, succumb to apoptosis. Apoptosis is natural death, brought about by the tiredness and exhaustion of matter. In Greek this word means ‘the dropping of petals’. The world has dropped its petals."
-   },
-   {
-    "type": "paragraph",
-    "text": "But as the Fall is the beginning, can we possibly fall even lower?"
-   },
-   {
-    "type": "paragraph",
-    "text": "Sometimes I think that only the sick are truly healthy."
-   },
-   {
-    "type": "paragraph",
-    "text": "If one takes a close look at each fragment of a moment, one might choke with terror. Within our bodies disintegration inexorably advances; soon we shall fall sick and die."
-   },
-   {
-    "type": "paragraph",
-    "text": "Just a few clothes in the wardrobe and someone in a photograph, no longer recognized. The most precious memories will dissipate. Everything will sink into darkness and vanish."
-   },
-   {
-    "type": "paragraph",
-    "text": "I noticed a pregnant girl sitting on a bench, reading a newspaper, and suddenly it occurred to me what a blessing it is to be ignorant. How could one..."
-   },
-   {
-    "type": "paragraph",
-    "text": "These people make one feel as if a stronger memory of our former innocence remains in them, as if they were a freak of nature, not entirely battered by the Fall. Perhaps they are messengers, like the servants who find a lost prince who’s unaware of his origins, show him the robe that he wore in his native country, and remind him how to return home."
-   },
-   {
-    "type": "paragraph",
-    "text": "there is such a thing as a perfectly harmonious shape to which our bodies instinctively aspire. We choose in others the features that seem to match this ideal. The aim of evolution is purely aesthetic – it’s not to do with adaptation at all. Evolution is about beauty, about achieving the most perfect form for each shape."
-   },
-   {
-    "type": "paragraph",
-    "text": "When I heard Good News’ account of her life, I mentally began to formulate questions that start with the words ‘Why don’t you…’, followed by a description of what – in our view – one should do in this sort of situation. My lips were on the point of producing one of these impertinent ‘why don’t yous’ when I bit my tongue."
-   },
-   {
-    "type": "paragraph",
-    "text": "be like them: they tell us what we’ve failed to do, where we’ve messed up, what we’ve neglected; ultimately they set us on ourselves, filling us with self-contempt. So I didn’t say a word. Other people’s life stories are not a topic for debate. One should hear them out, and reciprocate in the same coin."
-   },
-   {
-    "type": "paragraph",
-    "text": "I was finding it hard to rid myself of the feeling that under it all lurked a strong, mindless will, as repulsive as the force that made the Frogs climb on top of each other and endlessly copulate in Oddball’s pond."
-   },
-   {
-    "type": "paragraph",
-    "text": "It’s clear that the largest things are contained in the smallest."
-   },
-   {
-    "type": "paragraph",
-    "text": "This is a land of neurotic egotists, each of whom, as soon as he finds himself among others, starts to instruct, criticize, offend, and show off his undoubted superiority."
-   },
-   {
-    "type": "paragraph",
-    "text": "would be a mistake to forget that he who has no rights is not bound by any duties."
-   },
-   {
-    "type": "paragraph",
-    "text": "it is for us that time works, giving us a major opportunity to transform the suffering, aching world into a happy and peaceful one. It’s the stars that are imprisoned in their own power, and they cannot really help us."
-   },
-   {
-    "type": "paragraph",
-    "text": "They merely design the nets, and on cosmic looms they weave the warp thread that we must complete with our own weft. And then a curious Hypothesis occurred to me – maybe the stars see us in the same way as we see our Dogs, for example – having greater awareness than they do, at some points in time we know better what’s good for them; we walk them on leads so they won’t get lost, we sterilize them so they won’t senselessly reproduce, we take them to the vet for medical treatment. They don’t understand where this comes from, why it happens, for what purpose. Yet they yield to us."
-   },
-   {
-    "type": "paragraph",
-    "text": "‘You know what, sometimes it seems to me we’re living in a world that we fabricate for ourselves. We decide what’s good and what isn’t, we draw maps of meanings for ourselves… And then we spend our whole lives struggling with what we have invented for ourselves. The problem is that each of us has our own version of it, so people find it hard to understand each other.’"
-   },
-   {
-    "type": "paragraph",
-    "text": "For if evil created the world, then good must destroy it."
-   }
-  ]
- },
- {
-  "id": "quote-dubliners",
-  "title": "Dubliners",
-  "author": "James Joyce",
-  "genre": "Novels & stories",
-  "kicker": "James Joyce · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Gazing up into the darkness I saw myself as a creature driven and derided by vanity; and my eyes burned with anguish and anger.",
-    "group": 43
-   },
-   {
-    "type": "paragraph",
-    "text": "Like illuminated pearls the lamps shone from the summits of their tall poled upon the living texture below which, changing shape and hue unceasingly, sent up into the warm grey evening air an unchanging unceasing murmur.",
-    "group": 43
-   },
-   {
-    "type": "paragraph",
-    "text": "Love between man and man is impossible because there must not be sexual intercourse and friendship between man and woman is impossible because there must be sexual intercourse.",
-    "group": 43
-   },
-   {
-    "type": "paragraph",
-    "text": "No one would think he’d make such a beautiful corpse.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "But real adventures, I reflected, do not happen to people who remain at home: they must be sought abroad."
-   },
-   {
-    "type": "paragraph",
-    "text": "The other houses of the street, conscious of decent lives within them, gazed at one another with brown imperturbable faces."
-   },
-   {
-    "type": "paragraph",
-    "text": "My eyes were often full of tears (I could not tell why) and at times a flood from my heart seemed to pour itself out into my bosom."
-   },
-   {
-    "type": "paragraph",
-    "text": "She looked round the room, reviewing all its familiar objects which she had dusted once a week for so many years, wondering where on earth all the dust came from."
-   },
-   {
-    "type": "paragraph",
-    "text": "that life of commonplace sacrifices closing in final craziness."
-   },
-   {
-    "type": "paragraph",
-    "text": "She set her white face to him, passive, like a helpless animal. Her eyes gave him no sign of love or farewell or recognition."
-   },
-   {
-    "type": "paragraph",
-    "text": "Rapid motion through space elates one; so does notoriety; so does the possession of money."
-   },
-   {
-    "type": "paragraph",
-    "text": "Like illumined pearls the lamps shone from the summits of their tall poles upon the living texture below which, changing shape and hue unceasingly, sent up into the warm grey evening air an unchanging unceasing murmur."
-   },
-   {
-    "type": "paragraph",
-    "text": "He lived at a little distance from his body, regarding his own acts with doubtful side-glances."
-   },
-   {
-    "type": "paragraph",
-    "text": "He felt that they were hard-featured realists and that they resented an exactitude which was the produce of a leisure not within their reach."
-   },
-   {
-    "type": "paragraph",
-    "text": "Those venal and furtive loves filled him with despair. He gnawed the rectitude of his life; he felt that he had been outcast from life’s feast."
-   },
-   {
-    "type": "paragraph",
-    "text": "Had she really any life of her own behind all her propagandism?"
-   },
-   {
-    "type": "paragraph",
-    "text": "the new and very serious and hypereducated generation that is growing up around us seems to me to lack.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "There was grace and mystery in her attitude as if she were a symbol of something. He asked himself what is a woman standing on the stairs in the shadow, listening to distant music, a symbol of."
-   },
-   {
-    "type": "paragraph",
-    "text": "For the years, he felt, had not quenched his soul or hers. Their children, his writing, her household cares had not quenched all their souls’ tender fire."
-   },
-   {
-    "type": "paragraph",
-    "text": "Is it because there is no word tender enough to be your name?”"
-   },
-   {
-    "type": "paragraph",
-    "text": "While he had been full of memories of their secret life together, full of tenderness and joy and desire, she had been comparing him in her mind with another."
-   },
-   {
-    "type": "paragraph",
-    "text": "acting as a pennyboy for his aunts, a nervous, well-meaning sentimentalist, orating to vulgarians and idealising his own clownish lusts, the pitiable fatuous fellow he had caught a glimpse of in the mirror."
-   },
-   {
-    "type": "paragraph",
-    "text": "One by one, they were all becoming shades. Better pass boldly into that other world, in the full glory of some passion, than fade and wither dismally with age. He thought of how she who lay beside him had locked in her heart for so many years that image of her lover’s eyes when he had told her that he did not wish to live."
-   },
-   {
-    "type": "paragraph",
-    "text": "His soul swooned slowly as he heard the snow falling faintly through the universe and faintly falling, like the descent of their last end, upon all the living and the dead."
-   }
-  ]
- },
- {
   "id": "quote-kundera-esistenza",
   "title": "L’esistenza",
   "author": "Milan Kundera",
@@ -1229,528 +2028,6 @@ window.FN_QUOTE_BOOKS = [
     "type": "paragraph",
     "text": "<<< La libertà? Vivendo il proprio squallore, cia- scuno può essere felice o infelice. La libertà consiste appunto in questa scelta. Ciascuno è libero di dissolvere la propria individualità nel pentolone della moltitudine provando o un senso di sconfitta o un senso di euforia. Quanto a noi, mia cara signora, abbiamo scelto l'euforia».",
     "group": 20
-   }
-  ]
- },
- {
-  "id": "quote-fantasma-opera",
-  "title": "Il fantasma dell’opera",
-  "author": "Gaston Leroux",
-  "genre": "Novels & stories",
-  "kicker": "Gaston Leroux · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Ma il cuore non è il muso di un cane."
-   },
-   {
-    "type": "paragraph",
-    "text": "Il conte riteneva che all'età di Raoul non fosse del tutto saggio avere troppa saggezza."
-   },
-   {
-    "type": "paragraph",
-    "text": "Prese il cuore a due mani per farlo tacere. Ma un cuore non è il muso di un cane, e anche quando si serra a due mani il muso di un cane — un cane che abbaia insopportabilmente — lo si sente comunque mugolare."
-   },
-   {
-    "type": "paragraph",
-    "text": "aveva trovato un definitivo asilo al riparo di quella moderna torre di Babele, in cui si ordivano tresche, in cui si cantava in tutte le lingue, in cui si amava in tutti i dialetti."
-   },
-   {
-    "type": "paragraph",
-    "text": "\"È davvero difficile\", gli dissi, \"riuscire a farsi amare in una tomba.\" \"Ciascuno\", rispose con un tono singolare, \"ottiene gli appuntamenti che può.\""
-   },
-   {
-    "type": "paragraph",
-    "text": "\"Bisogna abituarsi a tutto nella vita, anche all'eternità.\""
-   },
-   {
-    "type": "paragraph",
-    "text": "che è un cadavere quello che ti ama, ti adora e non ti lascerà mai più, mai più!... Farò ingrandire la bara, Christine, per quando, più avanti, saremo all'apice del nostro amore!... To', non rido più, vedi? piango... piango su di te, Christine, che mi hai strappato la maschera, e che per questo non potrai lasciarmi mai più!... Fintantoché mi avessi creduto bello, Christine, saresti ancora potuta tornare!... so che saresti tornata... ma ora che conosci la mia mostruosità, fuggirai per sempre... Ti avevo messo in guardia!!!"
-   },
-   {
-    "type": "paragraph",
-    "text": "Non ci si torna a rinchiudere in una tomba in compagnia di un cadavere che ci ama!"
-   },
-   {
-    "type": "paragraph",
-    "text": "rifuggendo laggiù, per non spaventarli, gli sguardi degli uomini."
-   },
-   {
-    "type": "paragraph",
-    "text": "Avevo soltanto bisogno di essere amato per diventare buono!"
-   },
-   {
-    "type": "paragraph",
-    "text": "Mi ascolti?... Non respingermi più!... dì,/mi ami?... No, tu non mi ami!... Ma non importa! Mi amerai! Un tempo, non riuscivi neppure a guardare la mia maschera perché sapevi che cosa c'era dietro..."
-   },
-   {
-    "type": "paragraph",
-    "text": "Se tu sapessi com'era bella quando mi ha permesso di baciarla da viva, giurando sulla sua anima..."
-   },
-   {
-    "type": "paragraph",
-    "text": "Sì, viva, l'ho baciata da viva ed era bella come una morta!...»"
-   },
-   {
-    "type": "paragraph",
-    "text": "Tu non puoi capirlo!... Ma io! io!... Mia madre, Daroga, la mia povera miserabile madre non ha mai voluto che la baciassi..."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ah! le sue lacrime su di me!"
-   },
-   {
-    "type": "paragraph",
-    "text": "Povero sventurato Erik! Bisogna compiangerlo? Bisogna maledirlo? Chiedeva soltanto di essere qualcuno, come tutti gli altri! Ma era troppo mostruoso!"
-   },
-   {
-    "type": "paragraph",
-    "text": "Aveva un cuore capace di contenere il mondo intero, ma alla fine dovette accontentarsi di una caverna. Decisamente bisogna compiangere il fantasma dell'Opera!"
-   }
-  ]
- },
- {
-  "id": "quote-germinal",
-  "title": "Germinal",
-  "author": "Émile Zola",
-  "genre": "Novels & stories",
-  "kicker": "Émile Zola · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Non sarete mai degni della felicità fintanto che avrete qualcosa tutta per voi, finchè il vostro odio nei confronti dei borghesi nascerà unicamente dal rabbioso desiderio di essere borghesi al posto loro.\n— Germinal, Zola"
-   },
-   {
-    "type": "paragraph",
-    "text": "buio accecante delle tenebre."
-   },
-   {
-    "type": "paragraph",
-    "text": "la morte del lavoro, una carestia che avrebbe ucciso molti uomini."
-   },
-   {
-    "type": "paragraph",
-    "text": "E il Voreux, in fondo alla sua tana, rannicchiato come una bestia feroce, restava acquattato, il respiro sempre più affannoso e lungo, quasi soffrisse a causa della laboriosa digestione di tanta carne umana."
-   },
-   {
-    "type": "paragraph",
-    "text": "Pensava con rabbia alla gente di cui gli aveva parlato Bonnemort, a quel dio sazio e accovacciato al quale diecimila affamati, senza conoscerlo, offrivano la propria carne."
-   },
-   {
-    "type": "paragraph",
-    "text": "In fondo alla loro fedeltà c’era un terrore superstizioso, la paura che il milione, il prodotto di un singolo denaro, scomparisse d’improvviso se fosse stato incassato e messo in un cassetto. Lo ritenevano più al sicuro nella terra, dove un popolo di minatori, generazioni di morti di fame, lo estraeva per loro, un po’ al giorno, secondo il bisogno."
-   },
-   {
-    "type": "paragraph",
-    "text": "Se scende troppo, gli operai crepano e la domanda di nuove braccia lo fa risalire. Se sale troppo, l’offerta troppo alta lo fa abbassare. È l’equilibrio delle pance vuote, la perpetua condanna all’inferno della fame”."
-   },
-   {
-    "type": "paragraph",
-    "text": "Era questo in fondo a radicalizzare i sistemi, costringendo gli uni all’esagerazione rivoluzionaria, gli altri a un’ostentazione di prudenza, trascinandoli loro malgrado al di là delle loro vere idee a identificarsi in ruoli che non avevano scelto."
-   },
-   {
-    "type": "paragraph",
-    "text": "Era la campana a morto delle piccole imprese, l’annuncio della prossima scomparsa dei piccoli proprietari, divorati uno a uno dall’orco del capitale perennemente affamato, sommersi dalla marea montante delle grandi compagnie."
-   },
-   {
-    "type": "paragraph",
-    "text": "Disprezzava quelli che parlano molto"
-   },
-   {
-    "type": "paragraph",
-    "text": "bene, gente che entra in politica come si entra nella carriera forense, facendosi pagare belle frasi con bei soldi."
-   },
-   {
-    "type": "paragraph",
-    "text": "Darwin aveva dunque ragione, il mondo era una lotta perenne in cui i forti mangiano i deboli per la bellezza e la continuità della specie?"
-   },
-   {
-    "type": "paragraph",
-    "text": "Germogliavano uomini, un esercito nero, vendicatore, che cresceva lentamente nei solchi, pronto per le raccolte del prossimo secolo, e la sua germinazione avrebbe ben presto fatto esplodere la terra."
-   }
-  ]
- },
- {
-  "id": "quote-guerra-e-pace",
-  "title": "Guerra e pace",
-  "author": "Lev Tolstoj",
-  "genre": "Novels & stories",
-  "kicker": "Lev Tolstoj · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Se tutti combattessero soltanto in base alle loro convinzioni, la guerra non esisterebbe, – disse. – E sarebbe magnifico,"
-   },
-   {
-    "type": "paragraph",
-    "text": "«Noi amiamo le persone non tanto per il bene che ci hanno fatto, quanto per il bene che noi abbiamo fatto a loro»."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ogni generale e ogni soldato sentiva la propria nullità, riconoscendosi granello di sabbia in quel mare di uomini, e insieme sentiva la propria potenza, riconoscendosi parte di quello sterminato insieme."
-   },
-   {
-    "type": "paragraph",
-    "text": "Guardando Napoleone negli occhi, il principe Andrej pensava alla nullità della grandezza, alla nullità della vita, di cui nessuno poteva comprendere il significato, e alla nullità ancor maggiore della morte, il cui senso nessun vivente poteva comprendere e spiegare."
-   },
-   {
-    "type": "paragraph",
-    "text": "Chi ha ragione, chi ha torto? Nessuno. Ma sei vivo, e allora vivi: domani morrai, come potevo morire un’ora fa. E vale la pena di tormentarti, quando ti resta da vivere un solo secondo, in confronto all’eternità?»"
-   },
-   {
-    "type": "paragraph",
-    "text": "Come se nella sua testa si fosse spanata quella vite principale che teneva insieme tutta la sua esistenza. La vite non entrava oltre e non usciva, ma girava a vuoto senza fare presa, sempre nello stesso filetto, e non si poteva smettere di farla girare."
-   },
-   {
-    "type": "paragraph",
-    "text": "Che cosa è male? Che cosa è bene? Che cosa bisogna amare, che cosa odiare? Per che cosa vivere, e che cosa sono io? Che cos’è la vita, che cosa la morte? Quale forza governa tutto?» si domandava. E non c’era risposta a nessuna di quelle domande, tranne un’unica, illogica risposta, che non aveva neppure rapporto con quelle domande. La risposta era: «Morirai, finirà tutto. Morirai e saprai tutto – o smetterai di farti domande». Ma anche morire faceva paura."
-   },
-   {
-    "type": "paragraph",
-    "text": "Non si possono sradicare le passioni; bisogna solo cercare di indirizzarle verso un fine nobile, e perciò occorre che ognuno possa soddisfare le sue passioni nei limiti della virtú e che il nostro ordine gliene fornisca i mezzi."
-   },
-   {
-    "type": "paragraph",
-    "text": "Tutto il mondo per me si divide in due metà: una è lei e lí è tutto felicità, speranza, luce; l’altra metà è tutto ciò dove lei non c’è, e lí è tutto desolazione e oscurità… – Oscurità e tenebra, – ripeté Pierre, – sí, sí, questo lo capisco. – Io non posso non amare la luce, di questo non ho colpa. E sono molto felice."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ebbene, di tale condizione di ozio forzato e irreprensibile gode un intero ceto: il ceto militare. Proprio in quest’ozio forzato e irreprensibile consisteva e consisterà sempre la principale attrattiva del servizio militare."
-   },
-   {
-    "type": "paragraph",
-    "text": "Noi tutti professiamo la legge cristiana del perdono delle offese e dell’amore per il prossimo – legge in conseguenza della quale abbiamo eretto a Mosca mille chiese, ma ieri abbiamo fustigato a morte un disertore, e un sacerdote, ministro di quella stessa legge dell’amore e del perdono, gli ha dato da baciare la croce prima dell’esecuzione»."
-   },
-   {
-    "type": "paragraph",
-    "text": "A volte ricordava di aver sentito raccontare che in guerra i soldati, trovandosi in trincea sotto il fuoco nemico, quando non hanno niente da fare si cercano con impegno un’occupazione, per sopportare piú facilmente il pericolo. E a Pierre tutti gli uomini apparivano come dei soldati che cercavano scampo dalla vita: chi nell’ambizione, chi nelle carte, chi scrivendo leggi, chi nelle donne, chi in qualche giocattolo, chi nei cavalli, chi nella politica, chi nella caccia, chi nel vino, chi negli affari di Stato."
-   },
-   {
-    "type": "paragraph",
-    "text": "Lo disse perché di passaggio da Pietroburgo aveva avuto l’onore di presentarsi al duca. Il principe Nikolaj Andreič lo guardò come se volesse ribattere, ma ci ripensò, ritenendolo troppo giovane. – Ho letto la nostra protesta sul caso dell’Oldenburgo e mi sono meravigliato di come quella nota sia redatta male, – disse il conte Rastopčin nel tono noncurante di chi giudica di una questione a lui ben nota. Pierre guardò Rastopčin con ingenuo stupore: non capiva perché si preoccupasse del brutto stile della nota."
-   },
-   {
-    "type": "paragraph",
-    "text": "Senza una sola di queste cause nulla avrebbe potuto essere. Dunque, tutte queste cause – miliardi di cause – hanno concorso a produrre ciò che è accaduto. E, di conseguenza, nessuna è stata la causa esclusiva dell’evento, ma l’evento doveva compiersi solo perché doveva compiersi."
-   },
-   {
-    "type": "paragraph",
-    "text": "Milioni di uomini, rinnegando i loro sentimenti umani e la loro ragione, dovevano andare da ovest verso est e uccidere i loro simili, esattamente come alcuni secoli prima altre orde di uomini, uccidendo i loro simili, erano andate da est verso ovest."
-   },
-   {
-    "type": "paragraph",
-    "text": "La vita di ogni uomo ha due aspetti: c’è la vita personale, tanto piú libera quanto piú astratti sono i suoi interessi, e c’è la vita elementare, di sciame, dove l’uomo inevitabilmente segue le leggi che gli sono prescritte."
-   },
-   {
-    "type": "paragraph",
-    "text": "L’uomo vive consapevolmente per sé, ma serve da strumento inconsapevole per il raggiungimento di fini storici che sono comuni a tutta l’umanità."
-   },
-   {
-    "type": "paragraph",
-    "text": "Quando la mela è matura e cade, perché cade? Perché viene attratta dalla terra, perché il picciolo avvizzisce, perché è asciugata dal sole, perché si è appesantita, perché il vento la scuote, perché il bambino che sta sotto vuole mangiarla?"
-   },
-   {
-    "type": "paragraph",
-    "text": "Negli eventi storici i cosiddetti grandi uomini sono etichette che danno il nome all’evento: e proprio come le etichette, meno di qualsiasi altra cosa hanno rapporto con l’evento stesso. Ogni loro azione, che essi credono frutto del loro libero arbitrio, da un punto di vista storico è invece obbligata, legata a tutto il corso della storia e predeterminata ab aeterno."
-   },
-   {
-    "type": "paragraph",
-    "text": "Phull era uno di quei teorici che amano talmente la propria teoria da dimenticarne lo scopo, che è l’applicazione pratica; nel suo amore per la teoria odiava qualsiasi prassi, e volutamente la ignorava. Anzi, era addirittura contento dell’insuccesso, perché un insuccesso derivante dalla deroga alla teoria nella pratica non faceva che dimostrargli l’esattezza della sua teoria."
-   },
-   {
-    "type": "paragraph",
-    "text": "Per studiare le leggi della storia dobbiamo cambiare totalmente l’oggetto di osservazione, lasciare in pace re, ministri e generali, e studiare invece gli elementi omogenei, infinitamente piccoli, che dirigono le masse."
-   },
-   {
-    "type": "paragraph",
-    "text": "di colpo aveva sentito che la ricchezza, il potere, la vita, tutto ciò che gli uomini perseguono e custodiscono con tanto impegno – che tutto ciò, se ha un qualche valore, è solo per il piacere con cui lo si può buttar via."
-   },
-   {
-    "type": "paragraph",
-    "text": "Una persona cara la si può amare d’amore umano; ma il nemico si può amare solo d’amore divino."
-   },
-   {
-    "type": "paragraph",
-    "text": "È soprattutto negli avvenimenti storici che si palesa il divieto di gustare il frutto dell’albero della conoscenza."
-   },
-   {
-    "type": "paragraph",
-    "text": "ma non poteva immaginarsi una vita futura con la principessina Mar'ja, perché non la capiva, ma l’amava soltanto."
-   },
-   {
-    "type": "paragraph",
-    "text": "Non potevano crederci, perché solo loro sapevano che cos’era per loro la loro vita, e perciò non capivano e non credevano che si potesse togliergliela."
-   },
-   {
-    "type": "paragraph",
-    "text": "«Coricami, Signore, come un sassolino, rialzami come una ciambellina»;"
-   },
-   {
-    "type": "paragraph",
-    "text": "Non cantava come cantano i cantori, che sanno di essere ascoltati, ma cantava come cantano gli uccelli, evidentemente perché aveva bisogno di emettere quei suoni cosí come a volte si ha bisogno di stiracchiarsi o di sgranchirsi le gambe;"
-   },
-   {
-    "type": "paragraph",
-    "text": "Spesso diceva l’esatto contrario di quel che aveva detto prima, ma entrambe le affermazioni erano giuste. Gli piaceva parlare e parlava bene, ornando il suo discorso con vezzeggiativi e proverbi che, cosí almeno pareva a Pierre, lui stesso inventava; ma il fascino principale dei suoi racconti consisteva nel fatto che ridetti da lui gli avvenimenti piú semplici, a volte gli stessi che Pierre vedeva senza notarli, acquistavano un carattere di solenne armonia."
-   },
-   {
-    "type": "paragraph",
-    "text": "L’amore è Dio, e morire significa per me, particella d’amore, tornare alla sorgente comune ed eterna»."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ma dire che Napoleone portò alla catastrofe la sua armata perché lo voleva, o perché era molto stupido, sarebbe altrettanto ingiusto quanto dire che Napoleone condusse le sue truppe fino a Mosca perché lo voleva, e perché era molto intelligente e geniale."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ci vuole la visione di una terra promessa per avere la forza di muoversi."
-   },
-   {
-    "type": "paragraph",
-    "text": "In prigionia, nella baracca, Pierre aveva imparato non con l’intelletto, ma con tutto il suo essere, con la sua vita, che l’uomo è fatto per la felicità, che la felicità è in lui stesso, nel soddisfacimento dei naturali bisogni umani, e che tutta l’infelicità non deriva dalla penuria, ma dal superfluo; ma adesso, in quelle ultime tre settimane di marcia, aveva imparato anche una nuova, consolante verità: aveva imparato che al mondo non c’è nulla di spaventoso."
-   },
-   {
-    "type": "paragraph",
-    "text": "La grandezza pare escludere la possibilità di una misura del bene e del male."
-   },
-   {
-    "type": "paragraph",
-    "text": "gli storici che se ne sono occupati scrivevano la storia dei bei sentimenti e delle belle parole dei vari generali, e non la storia degli avvenimenti."
-   },
-   {
-    "type": "paragraph",
-    "text": "Guardava dove lui era andato, sull’altro lato della vita. E quel lato della vita a cui prima non aveva mai pensato, che prima le sembrava cosí lontano e irreale, adesso le era piú vicino, piú caro, piú comprensibile di questo lato della vita dove tutto era vuoto e distruzione, oppure sofferenza e offesa."
-   },
-   {
-    "type": "paragraph",
-    "text": "Se avessi detto quel che pensavo, avrei detto che anche se fosse stato sempre, costantemente morente davanti ai miei occhi, sarei stata felice in confronto a come sto adesso."
-   },
-   {
-    "type": "paragraph",
-    "text": "Tale è il destino non dei grandi uomini, non dei grands hommes, che la mente russa non riconosce, ma di quegli uomini rari, sempre isolati, che comprendendo la volontà della Provvidenza le sottomettono la loro volontà personale. L’odio e il disprezzo della folla puniscono questi uomini per la loro capacità di intuire le leggi supreme."
-   },
-   {
-    "type": "paragraph",
-    "text": "E per antica abitudine si domandava: e adesso? che cosa farò? E subito si rispondeva: Niente. Vivrò. Ah, che meraviglia!"
-   },
-   {
-    "type": "paragraph",
-    "text": "Prima Lo cercava negli scopi che si prefiggeva. Questa ricerca di uno scopo era solo la ricerca di Dio; e a un tratto durante la sua prigionia aveva scoperto, non a parole, non con ragionamenti, ma per un sentimento immediato, ciò che tanto tempo prima gli diceva la njanja: che Dio, eccolo, è qui, dappertutto."
-   },
-   {
-    "type": "paragraph",
-    "text": "Provava la sensazione che prova chi ha trovato davanti ai propri piedi quello che cercava sforzando la vista per scrutare lontano da sé. Per tutta la vita aveva guardato chissà dove, sopra le teste delle persone che gli stavano intorno, mentre non c’era bisogno di sforzare gli occhi, ma bastava guardare davanti a sé."
-   },
-   {
-    "type": "paragraph",
-    "text": "Si armava di un cannocchiale intellettuale e guardava lontano, dove quelle cose piccine, banali, ammantandosi della nebbia della distanza, gli sembravano grandi e infinite solo perché non si vedevano chiaramente. Tali gli erano apparse la vita europea, la politica, la massoneria, la filosofia, la filantropia. Ma anche allora, nei momenti che considerava di debolezza, la sua mente penetrava in quella lontananza e vi scorgeva le stesse cose piccine, banali, insensate."
-   },
-   {
-    "type": "paragraph",
-    "text": "La legittima peculiarità di ogni individuo, che prima turbava e indispettiva Pierre, era adesso alla base della simpatia e dell’interesse che provava per gli altri. La differenza, a volte l’assoluta contraddizione fra le opinioni degli uomini e la loro vita e fra un’opinione e l’altra, divertiva Pierre e suscitava in lui un sorriso mite e canzonatorio."
-   },
-   {
-    "type": "paragraph",
-    "text": "Se si ammette che la vita umana possa essere governata dalla ragione, si annulla la possibilità della vita."
-   },
-   {
-    "type": "paragraph",
-    "text": "In lei c’era tutto ciò per cui si apprezzano le persone; ma c’era poco di ciò che l’avrebbe indotto ad amarla. E lui sentiva che piú l’apprezzava, meno l’amava."
-   },
-   {
-    "type": "paragraph",
-    "text": "Dopo sette anni di matrimonio Pierre aveva la gioiosa, ferma consapevolezza di non essere una persona cattiva, e l’aveva perché si vedeva rispecchiato in sua moglie."
-   },
-   {
-    "type": "paragraph",
-    "text": "la storia moderna è simile a un sordo che risponde a domande che nessuno gli fa."
-   },
-   {
-    "type": "paragraph",
-    "text": "Il potere è la somma delle volontà delle masse, trasferita per espresso o tacito accordo ai governanti che le masse scelgono."
-   },
-   {
-    "type": "paragraph",
-    "text": "Attraverso la ragione l’uomo osserva se stesso; ma è solo attraverso la coscienza che conosce se stesso."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ricchezza e povertà, fama e oscurità, potere e dipendenza, forza e debolezza, salute e malattia, cultura e ignoranza, lavoro e tempo libero, sazietà e fame, virtú e vizio non sono altro che maggiori o minori gradi di libertà."
-   }
-  ]
- },
- {
-  "id": "quote-heart-of-a-dog",
-  "title": "Heart of a Dog",
-  "author": "Mikhail Bulgakov",
-  "genre": "Novels & stories",
-  "kicker": "Mikhail Bulgakov · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "You can't serve two gods! You can't sweep the dirt out of the tram tracks and settle the fate of the Spanish beggars at the same time!"
-   },
-   {
-    "type": "paragraph",
-    "text": "'One can find time for everything if one is never in a hurry,'"
-   },
-   {
-    "type": "paragraph",
-    "text": "A collar's just like a briefcase, the dog smiled to himself. Wagging his tail, he climbed up to the mezzanine like a gentleman."
-   }
-  ]
- },
- {
-  "id": "quote-house-of-mirth",
-  "title": "The House of Mirth",
-  "author": "Edith Wharton",
-  "genre": "Novels & stories",
-  "kicker": "Edith Wharton · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Invece che indurirla, la sfortuna l’aveva resa docile, e un materiale duttile si spezza più difficilmente di uno rigido."
-   },
-   {
-    "type": "paragraph",
-    "text": "Era sempre stata una spettatrice della vita, e la sua mente somigliava a uno di quei minuscoli specchi che i suoi antenati olandesi erano soliti appendere ai lati delle finestre per poter vedere, pur nascosti nelle impenetrabili profondità della casa, cosa succedeva per strada."
-   },
-   {
-    "type": "paragraph",
-    "text": "L’alta società era un corpo celeste che veniva giudicato a seconda del posto che occupava nel firmamento di ciascun individuo; e in quel momento rivolgeva la sua faccia illuminata verso Lily."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ecco di nuovo davanti a lui, in tutta la sua completezza, la scelta di cui lei si appagava: nella stupida ricercatezza di quelle pietanze e nell'appariscente ovvietà della conversazione, nella disinvoltura dei discorsi che non diventava mai arguzia, nella libertà dell'agire che non diventava mai avventura."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ma c'è qualcos'altro che devo fare, prima». Si interruppe di nuovo, cercando di trasmettere alla voce la forza del sorriso appena ritrovato. <<C'è una persona a cui devo dire addio. Oh, non lei, noi ci rivedremo sicuramente: devo dire addio alla Lily Bart che lei conosceva. L'ho tenuta con me per tutto questo tempo, ma adesso dobbiamo dividerci per sempre, e l'ho riportata da lei... gliela lascio. Quando andrò, lei non verrà con me. Mi piacerà pensare che è rimasta qui con lei... e non la disturberà, non prenderà troppo spazio»."
-   },
-   {
-    "type": "paragraph",
-    "text": "E guardandosi in- dietro, si rese conto che non c'era mai stato un momento in cui avesse avuto una relazione diretta con la vita. Anche i suoi genitori erano gente senza radici, trascinata qua e là dal vento delle mode, senza un'esistenza personale a proteggerli dalle sue raffiche mutevoli. Lei stessa era cresciuta senza un luogo caro al suo cuore: non c'era alcun nucleo di devozioni pri- migenie, di tradizioni dolci e solenni a cui il suo animo potesse rivolgersi traendo forza per se stesso e affetto per gli altri. Quale che sia la forma sotto cui un passato lentamente accumulato vive nel nostro sangue che sia l'immagine concreta della vecchia magione piena di ricordi, o il pensiero di una casa non materialmente costruita, ma fatta di passioni e lealtà ereditate - quel passato ha comunque il potere di ampliare e ap- profondire l'esistenza individuale, di vincolarla con misteriosi legami di affinità alla somma ingente delle fatiche umane."
-   },
-   {
-    "type": "paragraph",
-    "text": "Una simile visione di solidarietà non si era ancora mai offerta a Lily. Ne aveva avuto sentore quando i moti ciechi dell'istinto l'avevano spinta a quei moti erano stati soffocati dalle influenze a cercare un compagno, ma distruttive del'ambiente in cui viveva. Tutti gli uomini e le donne che conosceva erano come atomi vorticanti che si allontanavano l'uno dall'al- tra in una folle danza centrifuga."
-   }
-  ]
- },
- {
-  "id": "quote-infinite-jest",
-  "title": "Infinite Jest",
-  "author": "David Foster Wallace",
-  "genre": "Novels & stories",
-  "kicker": "David Foster Wallace · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Si sarebbe curato con l’eccesso."
-   },
-   {
-    "type": "paragraph",
-    "text": "Io sono decisamente antimorte. Dio sembra essere sotto ogni profilo promorte. Non vedo come potremmo andare d’accordo sulla questione, lui e io, Boo»."
-   },
-   {
-    "type": "paragraph",
-    "text": "sarcasmo e le battute erano spesso le bottiglie all’interno delle quali i depressi clinici inviavano i loro messaggi piú disperati nella speranza che qualcuno se ne accorgesse e li aiutasse."
-   },
-   {
-    "type": "paragraph",
-    "text": "E quanti due punti esistono senza che ci sia qualcosa in mezzo?»"
-   },
-   {
-    "type": "paragraph",
-    "text": "Si cerca di sconfiggere e trascendere quell’io limitato i cui limiti stessi rendono il gioco possibile. È tragico e triste e caotico e delizioso. E tutta la vita è cosí, come cittadini dello Stato umano: i limiti che ci animano sono dentro di noi, devono essere uccisi e compianti, all’infinito."
-   },
-   {
-    "type": "paragraph",
-    "text": "gemma: la guerra infinita della vita contro l’io senza il quale non si può vivere."
-   },
-   {
-    "type": "paragraph",
-    "text": "E allora quale sarebbe la differenza fra il tennis e il suicidio, la vita e la morte, il gioco e la sua fine?"
-   },
-   {
-    "type": "paragraph",
-    "text": "«Non è diverso»,"
-   },
-   {
-    "type": "paragraph",
-    "text": "«tranne che si ha l’opportunità di giocare»."
-   },
-   {
-    "type": "paragraph",
-    "text": "in certe persone i panorami troppo vasti per essere abbracciati dallo sguardo inducono una specie di torpida contemplazione."
-   },
-   {
-    "type": "paragraph",
-    "text": "impara a fare niente, con tutta la tua testa e il tuo corpo, e ogni cosa sarà fatta da ciò che ti circonda."
-   },
-   {
-    "type": "paragraph",
-    "text": "Il talento coincide con l’aspettativa che suscita, Jim, o sei alla sua altezza o quello ti sventola un fazzoletto e ti abbandona per sempre."
-   },
-   {
-    "type": "paragraph",
-    "text": "Portatele ai Campi Est finché l’alba è ancora lattiginosa e non c’è nessuno in giro tranne le colombe dolenti che infestano i pini al sorgere del sole, e l’aria è cosí umida che vi vedete il respiro anche se è estate."
-   },
-   {
-    "type": "paragraph",
-    "text": "Stai dicendo che accetteresti il novantanove per cento di errore."
-   },
-   {
-    "type": "paragraph",
-    "text": "Che fra gli Aa di Boston il simpatico termine per l’assuefazione da pensiero è Analisi-Paralisi."
-   },
-   {
-    "type": "paragraph",
-    "text": "Che è semplicemente piú piacevole essere felici che incazzati."
-   },
-   {
-    "type": "paragraph",
-    "text": "E"
-   },
-   {
-    "type": "paragraph",
-    "text": "In breve, che il novantanove per cento dell’attività del pensiero consiste nel cercare di terrorizzarsi a morte."
-   },
-   {
-    "type": "paragraph",
-    "text": "Che le persone di cui avere piú paura sono quelle che hanno piú paura."
-   },
-   {
-    "type": "paragraph",
-    "text": "Che nessun singolo momento individuale è in sé per sé insopportabile."
-   },
-   {
-    "type": "paragraph",
-    "text": "Che «accettazione» è in genere una questione di fatica, piú che altro."
-   },
-   {
-    "type": "paragraph",
-    "text": "Che Dio potrebbe inserire la questione se crediate nell’esistenza di un dio o meno piuttosto in basso nella lista delle cose sul vostro conto che a lui/lei/esso interessano."
-   },
-   {
-    "type": "paragraph",
-    "text": "sia i baci del destino sia i suoi manrovesci illustrano la fondamentale impotenza personale di ogni individuo sugli eventi veramente significativi della sua vita114:"
-   },
-   {
-    "type": "paragraph",
-    "text": "«La verità ti renderà libero. Ma solo quando avrà finito con te»."
-   },
-   {
-    "type": "paragraph",
-    "text": "«Tu hai fame di un cibo che non esiste»."
-   },
-   {
-    "type": "paragraph",
-    "text": "«In genere ci sono degli scopi e degli obiettivi strategici delineabili. Un qualche scopo per il quale si possa capire la malvagità. Da lí in poi sono solo d’affari»."
-   },
-   {
-    "type": "paragraph",
-    "text": "Possiede la rara capacità di apprezzare a pelle la bellezza nelle cose normali, una dote che la natura sembra concedere a quelli che non hanno parole per esprimerla."
    }
   ]
  },
@@ -2039,6 +2316,274 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
+  "id": "quote-ragazza-dello-sputnik",
+  "title": "La ragazza dello Sputnik",
+  "author": "Haruki Murakami",
+  "genre": "Novels & stories",
+  "kicker": "Haruki Murakami · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "svegliato, quando la luna se ne sta sconsolata nel suo angolino a oriente come un vecchio rene sciupato."
+   },
+   {
+    "type": "paragraph",
+    "text": "Dietro tutte le cose che crediamo di conoscere bene, se ne nascondono altrettante che non conosciamo per niente. La comprensione non è altro che un insieme di fraintendimenti."
+   },
+   {
+    "type": "paragraph",
+    "text": "Alcune vivide immagini – immagini e nient’altro – avevano attraversato silenziosamente i corridoi bui come meduse, come anime alla deriva."
+   },
+   {
+    "type": "paragraph",
+    "text": "Le ombre sinistre dalle forme piú varie"
+   },
+   {
+    "type": "paragraph",
+    "text": "che ne ricoprivano la superficie erano le cellule cieche di un cancro che allungava i suoi tentacoli verso il tepore della vita."
+   },
+   {
+    "type": "paragraph",
+    "text": "Perché dobbiamo tutti restare soli fino a questo punto? pensai. Che bisogno c’è? Con tutte le persone che vivono su questo pianeta, e se ognuno di noi cerca qualcosa nell’altro, perché alla fine dobbiamo essere cosí soli? A che scopo? Forse il pianeta continua a ruotare nutrendosi della solitudine delle persone?"
+   },
+   {
+    "type": "paragraph",
+    "text": "discendenti dello Sputnik, che continuavano ad attraversare il cielo, legati alla terra solo dalla forza di gravità. Solitari aggregati di metallo che nelle vuote tenebre del cosmo si incontrano per caso, quasi si sfiorano, quindi si separano per sempre. Senza scambiarsi parole, né promesse."
+   },
+   {
+    "type": "paragraph",
+    "text": "provato nel venire svegliato da quel rumore. Il dolore senza forma della notte, come se qualcosa di terribilmente affilato trafiggesse silenziosamente un corpo insensibile."
+   },
+   {
+    "type": "paragraph",
+    "text": "Cosí continuiamo a vivere la nostra vita, pensai. Segnati da perdite profonde e definitive, derubati delle cose per noi piú preziose, trasformati in persone diverse che di sé conservano solo lo strato esterno della pelle; tuttavia, silenziosamente, continuiamo a vivere."
+   },
+   {
+    "type": "paragraph",
+    "text": "Pensai che forse, in qualche luogo lontano, tutte le cose sono già segretamente perdute."
+   }
+  ]
+ },
+ {
+  "id": "quote-schiuma-dei-giorni",
+  "title": "La schiuma dei giorni",
+  "author": "Boris Vian",
+  "genre": "Novels & stories",
+  "kicker": "Boris Vian · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Non era più attanagliato dall’inquietudine degli ultimi giorni e si sentiva il cuore a forma d’arancio."
+   },
+   {
+    "type": "paragraph",
+    "text": "«Ma lei che cosa fa nella vita?» domandò il professore. «Imparo delle cose» disse Colin. «E amo Chloé»."
+   },
+   {
+    "type": "paragraph",
+    "text": "L’amore non salva la gente dal proprio destino, ma salva la loro esistenza nel momento in cui esistono."
+   }
+  ]
+ },
+ {
+  "id": "quote-camelie",
+  "title": "La signora delle camelie",
+  "author": "Alexandre Dumas",
+  "genre": "Novels & stories",
+  "kicker": "Alexandre Dumas · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Questo mondo che si mostra crudele affinchè lo si possa credere forte.",
+    "group": 23
+   },
+   {
+    "type": "paragraph",
+    "text": "È la mia morta preferita. Sapete, noi siamo quasi obbligati a voler bene ai morti, perchè ci tengono così occupati che non abbiamo il tempo di amare nient'altro.",
+    "group": 23
+   },
+   {
+    "type": "paragraph",
+    "text": "Quando feci il mio ingresso nel palco, Marguerite stava ridendo fragorosamente.\nAvrei voluto che fosse triste.",
+    "group": 23
+   },
+   {
+    "type": "paragraph",
+    "text": "Perchè sapendo che potrò vivere meno degli altri, mi sono ripromessa di vivere più in fretta.",
+    "group": 23
+   },
+   {
+    "type": "paragraph",
+    "text": "Ebbene, amico mio, avreste dovuto amarmi un po' di meno e capirmi un po' di più.",
+    "group": 23
+   },
+   {
+    "type": "paragraph",
+    "text": "E se proprio bisogna consumarsi, meglio gettarsi in un incendio che soffocare lentamente a causa del fumo.",
+    "group": 23
+   }
+  ]
+ },
+ {
+  "id": "quote-vegetariana",
+  "title": "La vegetariana",
+  "author": "Han Kang",
+  "genre": "Novels & stories",
+  "kicker": "Han Kang · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Quello che aveva davanti agli occhi era il corpo di una bella ragazza, convenzionalmente un og- getto di desiderio, eppure era un corpo dal quale era stato eliminato ogni desiderio. E non il rozzo, crasso de- siderio carnale, non nel suo caso: ciò a cui la cognata a- veva rinunciato, o così sembrava, era piuttosto la vita stes sa che il suo corpo rappresentava. I raggi del sole che penetravano dall'ampia finestra frammentandosi e dis- solvendosi in minuscoli granelli di sabbia, e la bellezza di quel corpo che, per quanto non visibile a occhio nudo, si frammentava anch'esso senza sosta... La soverchiante i- neffabilità di quella scena lo travolse con la violenza di un'onda che si infrange sulle rocce, placando anche le spaventose, indecifrabili pulsioni che gli avevano causa- to tanta sofferenza nel corso dell'ultimo anno.",
+    "group": 24
+   },
+   {
+    "type": "paragraph",
+    "text": "E più lei ride, più lui fa il pagliaccio. Finché non ha passato in rassegna tutti i reconditi misteri della risa ta che l'essere umano abbia mai compreso, mobilitando ogni mezzo a sua disposizione. Non può immaginare quali sensi di colpa susciti questo in sua madre: vedere un bambino cosi piccolo fare di tutto solo per strappar- le un pochino di apparente felicità, senza nemmeno s pere che alla fine le sue risate si esauriranno.",
+    "group": 24
+   },
+   {
+    "type": "paragraph",
+    "text": "La vita è così strana, pensa dopo aver smesso di ridere. Le persone, anche dopo che gli sono successe certe cose non importa quanto terribili, continuano comunque a mangiare e a bere, ad andare al bagno e a lavarsi - in altre parole, a vivere. E a volte ridono perfino di gusto. E pro babilmente hanno questi stessi pensieri, e quando suc- cede si ricordano tutta la tristezza che erano riuscite per breve tempo a dimenticare.",
+    "group": 24
+   }
+  ]
+ },
+ {
+  "id": "quote-affinita-elettive",
+  "title": "Le affinità elettive",
+  "author": "Johann Wolfgang von Goethe",
+  "genre": "Novels & stories",
+  "kicker": "Johann Wolfgang von Goethe · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Noi giochiamo con le profezie, con le visioni e con i sogni per rendere importante la vita d'ogni giorno.",
+    "group": 25
+   },
+   {
+    "type": "paragraph",
+    "text": "Per quanto si viva ritirati ci si ritrova, prima d'accorgersene, debitori o creditori.",
+    "group": 25
+   },
+   {
+    "type": "paragraph",
+    "text": "La persona indulgente trova ridicolo quasi tutto, quella intelligente quasi nulla.",
+    "group": 25
+   },
+   {
+    "type": "paragraph",
+    "text": "Il comportamento è uno specchio in cui ognuno mostra la sua immagine.",
+    "group": 25
+   },
+   {
+    "type": "paragraph",
+    "text": "La buona pedagogia è dunque l'inverso della buona educazione. In società non ci so deve soffermare su nulla, mentre nell'insegnamento la regola principale è quella di operare contro la distrazione.",
+    "group": 25
+   },
+   {
+    "type": "paragraph",
+    "text": "Non mi considero altro che un viaggiatore che rinuncia a molto per godere molto.",
+    "group": 25
+   },
+   {
+    "type": "paragraph",
+    "text": "Il mondo mi disgusta e mi impaurisce solo se gli debbo servire, in ozio, da spettacolo.",
+    "group": 25
+   },
+   {
+    "type": "paragraph",
+    "text": "È insito nella natura umana pretendere da sè e dagli altri più di quanto si abbia già avuto.",
+    "group": 25
+   },
+   {
+    "type": "paragraph",
+    "text": "Possibile che io non debba riudire la tua voce? Non vuoi tornare in vita con una parola per me? E va bene, va bene! Ti seguirò nell'aldilà, dove parleremo altre lingue!",
+    "group": 25
+   },
+   {
+    "type": "paragraph",
+    "text": "È un compito terribile quello d'imitare l'inimitabile. Mi accorgo, mio caro, che occorre del genio per tutto, anche per il martirio.",
+    "group": 25
+   },
+   {
+    "type": "paragraph",
+    "text": "non sono superstiziosa,” rispose Charlotte, “e non farei caso a certe sensazioni oscure finché rimanessero soltanto tali; senonché, nella maggior parte dei casi, esse sono rimembranze inconsapevoli di eventi felici o infelici vissuti in conseguenza di attività proprie o altrui."
+   },
+   {
+    "type": "paragraph",
+    "text": "“Sono contento di sentirtelo dire,” dichiarò Eduard. “E constato ancora una volta che nel matrimonio i contrasti sono necessari, perché è attraverso loro che si apprende qualcosa di più l’uno dell’altra.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ho visto fallire il più sensato dei propositi, e riuscire il più insulso. Non rompetevici le teste, e se in un modo o nell’altro dovesse finir male, continuate a non rompervele."
+   },
+   {
+    "type": "paragraph",
+    "text": "“Piace assumere un nuovo ruolo, e chi conosce il mondo vede bene che anche nella condizione matrimoniale è solo l’artificiosità dell’eterna durata in mezzo alle tante cose mutevoli di questa Terra a comportare certi stridori."
+   },
+   {
+    "type": "paragraph",
+    "text": "Uno dei miei amici, il cui buonumore si traduceva per lo più nel proporre nuove leggi, sosteneva che ogni matrimonio dovrebbe essere pattuito per la durata di cinque anni soltanto."
+   },
+   {
+    "type": "paragraph",
+    "text": "la magra consolazione secondo la quale quel genere di sofferenze si leniscono col tempo. Maledisse il tempo occorrente per lenirle e maledisse il tempo desolato che sarebbe subentrato dopo che fossero state lenite."
+   },
+   {
+    "type": "paragraph",
+    "text": "amare e di essere amato lo eleva all’infinito."
+   },
+   {
+    "type": "paragraph",
+    "text": "L’odio è partigiano, ma l’amore lo è di più."
+   },
+   {
+    "type": "paragraph",
+    "text": "No, io non ho ancora mai amato; ora soltanto capisco che cosa significa. Finora, nella mia vita, tutto era stato solo prologo, solo attesa, solo passatempo, solo tempo sciupato, fino a quando ho conosciuto lei, fino a quando l’ho amata, veramente e profondamente amata."
+   },
+   {
+    "type": "paragraph",
+    "text": "Maledico quei felici cui l’infelice serve solo da spettacolo."
+   },
+   {
+    "type": "paragraph",
+    "text": "intrattenerci con lei, lo studioso"
+   },
+   {
+    "type": "paragraph",
+    "text": "eccellenti"
+   },
+   {
+    "type": "paragraph",
+    "text": "“Ma perché irrigidirsi tanto? È forse fatto per l’eternità tutto ciò che facciamo? O non ci vestiamo forse la mattina per rispogliarci la sera? Non partiamo forse per ritornare? E perché non dovremmo desiderare di riposare accanto ai nostri cari, e sia pure per un secolo soltanto?”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Per fortuna, l’essere umano riesce a concepire solo un determinato grado di sventura; quel che va oltre lo distrugge o lo lascia indifferente."
+   },
+   {
+    "type": "paragraph",
+    "text": "“Uno non ha che da dichiararsi libero per sentirsi immediatamente condizionato. Se ha il coraggio di dichiararsi condizionato, allora si sente libero.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“Gli uomini più grandi sono sempre connessi con il loro secolo da una debolezza.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“I folli e gli intelligenti sono ugualmente innocui. I più pericolosi di tutti sono solo i mezzi matti e i mezzi saggi.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“Noi investiamo sicuramente troppo nel prepararci a vivere domani anziché vivere oggi."
+   },
+   {
+    "type": "paragraph",
+    "text": "“perché non mi considero altro che un viaggiatore che rinuncia a molto per godere molto."
+   }
+  ]
+ },
+ {
   "id": "quote-le-intermittenze-della-morte",
   "title": "Le intermittenze della morte",
   "author": "José Saramago",
@@ -2129,279 +2674,6 @@ window.FN_QUOTE_BOOKS = [
    {
     "type": "paragraph",
     "text": "Guardò anche oltre la sua vita, nei nostri giorni futuri, guardò come si sarebbe comportata la gente, nei confronti dei suoi libri e della sua memoria. Guardò oltre la morte, come quelli che amano la vita e non sanno staccarsene, e pur pensando alla morte vanno immaginando non la morte, ma la vita. Lui tuttavia non amava la vita, e quel suo guardare oltre la sua propria morte non era amore per la vita, ma un pronto calcolo di circostanze, perché nulla, nemmeno dopo morto, potesse coglierlo di sorpresa."
-   }
-  ]
- },
- {
-  "id": "quote-mago-del-cremlino",
-  "title": "Il mago del Cremlino",
-  "author": "Giuliano da Empoli",
-  "genre": "Novels & stories",
-  "kicker": "Giuliano da Empoli · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "“In un paese civile scoppierebbe una guerra civile” affermava a un certo punto il protagonista della pièce, “ma da noi non ci sono cittadini; si tratterà quindi di una guerra tra lacchè, che non è peggiore di una guerra civile, quanto piuttosto più ripugnante, più miserabile.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "«La sua è una domanda troppo esplicita. Il potere è come il sole e la morte: non lo si può guardare in faccia direttamente. Specie in Russia. Se ha un po’ di tempo, però, dato che è venuto fin qui, mi piacerebbe raccontarle una storia.»"
-   },
-   {
-    "type": "paragraph",
-    "text": "“Lo sai che i funzionari di partito si dividono in due sole categorie, vero?”. “Sì, papà, me lo hai già detto.” “Quelli buoni a nulla e quelli pronti a tutto. Chissà a quale categoria appartieni tu, Kolja.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "L’unica cosa che puoi controllare è la tua reazione, il modo in cui interpreti gli eventi. Se parti dal presupposto che non sono gli eventi a farci soffrire, ma solo il giudizio che diamo su di essi, allora puoi aspirare a prendere il controllo della tua vita. Altrimenti sei condannato a sparare alle mosche con un cannone.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Che non sappiamo cosa è bene, né cosa è male per noi. Ma che ci resta la libertà di decidere il senso che vogliamo dare alle cose che accadono. E che questa in fondo è la nostra unica grande forza.»"
-   },
-   {
-    "type": "paragraph",
-    "text": "Paese di muti, paese della bella addormentata, meraviglioso ma privo di vita, perché manca il soffio della libertà. Allora come oggi.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Qui tutti si ricordano la vita di prima, i sacrifici. L’élite russa è unita dalla base comune della miseria che ciascuno dei suoi componenti ha attraversato prima di arrivare alle ville in Costa Azzurra e alle bottiglie di Petrus. C’è chi la rivendica, chi se ne vergogna, ma quando si guardano in faccia, sotto i completi da trentamila dollari, sanno di condividere la stessa rabbia, e lo stesso stupore un po’ infantile per come sono andate le cose. Perfino lo Zar."
-   },
-   {
-    "type": "paragraph",
-    "text": "Da voi, il denaro è l’essenziale, il fondamento di tutto. Qui, le assicuro, funziona in un altro modo. In Russia conta il privilegio."
-   },
-   {
-    "type": "paragraph",
-    "text": "Il sistema sovietico era basato sullo status. I soldi non contavano. Ne giravano pochi ed erano in ogni caso inutili: nessuno avrebbe pensato di valutare qualcuno sulla base dei soldi che aveva. Se, invece di farti dare la dacia dal partito, la compravi – si poteva, sa, perfino allora – voleva dire che non eri abbastanza importante perché te la dessero gratis."
-   },
-   {
-    "type": "paragraph",
-    "text": "È curioso come i cortigiani aspirino più di ogni cosa allo strumento della loro sottomissione. L’ho capito una sera, per caso."
-   },
-   {
-    "type": "paragraph",
-    "text": "Vede, in fondo l’élite sovietica era molto simile alla vecchia nobiltà zarista. Un po’ meno elegante, un po’ più istruita, ma lo stesso disprezzo aristocratico per il denaro, la stessa distanza siderale dal popolo, la stessa propensione all’arroganza, all’abuso, alla violenza. Non si sfugge al proprio destino, e quello dei russi è di essere governati dai discendenti di Ivan il Terribile."
-   },
-   {
-    "type": "paragraph",
-    "text": "Guardi, per capire che Gorbačëv avrebbe distrutto l’Unione Sovietica non c’era neppure bisogno di starlo a sentire; bastava guardarlo. Saliva sul palco e gli mettevano accanto un bicchiere di latte. La gente non ci poteva credere. Poi quello va e raddoppia il prezzo della vodka."
-   },
-   {
-    "type": "paragraph",
-    "text": "La serietà è una prerogativa del mondo dei sani, chi sta morendo non ha più nulla da fare, può infine godersi le sue giornate. Per mio padre, almeno, è stato così. Le sue ambizioni si erano finalmente addormentate, come i bambini quando sono stanchi di giocare."
-   },
-   {
-    "type": "paragraph",
-    "text": "Lei non ha idea di quanta gente viva così. Per garantirsi un bel funerale. Qualcuno ci riesce e qualcuno no. Ma che differenza fa? Di sicuro non è quel che voglio io."
-   },
-   {
-    "type": "paragraph",
-    "text": "Venivamo da un mondo fatto di parole taciute o sussurrate, nel quale i pochissimi che avevano il coraggio di pronunciarle apertamente erano pazzi o eroi."
-   },
-   {
-    "type": "paragraph",
-    "text": "Figuriamoci noi, che vivevamo nel mito dell’arte che redime la vita. In quella fase anch’io facevo ancora finta di crederci. Lo sa come sono i ragazzi, prendono tutto così tremendamente sul serio. È la maledizione di quell’età."
-   },
-   {
-    "type": "paragraph",
-    "text": "Tutto le riusciva, perché aveva certe doti, ma non ne faceva mai uso molto a lungo."
-   },
-   {
-    "type": "paragraph",
-    "text": "Come i grandi dittatori della Storia, Ksenia sapeva d’istinto che nulla incute maggior paura nei sudditi della punizione imprevista e casuale."
-   },
-   {
-    "type": "paragraph",
-    "text": "Attraversavo la vita prendendo appunti per un esame che non aveva mai luogo."
-   },
-   {
-    "type": "paragraph",
-    "text": "Al centro c’era la televisione. Il cuore nevralgico del nuovo mondo che col suo magico peso faceva curvare il tempo che aveva attorno e proiettava dappertutto il riflesso fosforescente del desiderio."
-   },
-   {
-    "type": "paragraph",
-    "text": "La nostalgia che provano non è per il comunismo in sé, è per l’ordine, il senso di comunità, l’orgoglio di appartenere a qualcosa di veramente grande."
-   },
-   {
-    "type": "paragraph",
-    "text": "Erano cresciuti in una patria e si ritrovavano in un supermercato."
-   },
-   {
-    "type": "paragraph",
-    "text": "L’immaginario della società russa, di qualunque società, si articola lungo due dimensioni. L’asse orizzontale corrisponde alla prossimità del quotidiano, quello verticale all’ordine, all’autorità. Nel corso degli ultimi anni, la nostra politica si è giocata tutta sul primo asse, quello orizzontale, perché questa dimensione era quasi completamente sconosciuta ai tempi dell’URSS."
-   },
-   {
-    "type": "paragraph",
-    "text": "Tutti i dati in nostro possesso ci dicono che i russi nutrono oggi un nuovo desiderio di verticalità, cioè di autorità."
-   },
-   {
-    "type": "paragraph",
-    "text": "Come dice Faust, chi ha da comandare deve trovare la sua felicità nel comando."
-   },
-   {
-    "type": "paragraph",
-    "text": "Vi siete fatto convincere dagli occidentali che una campagna elettorale consista in due squadre di economisti che litigano intorno a una slide in PowerPoint. Non è così: in Russia il potere è un’altra cosa.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Chi abita il Cremlino è padrone del tempo."
-   },
-   {
-    "type": "paragraph",
-    "text": "“Sai qual è il problema?” mi aveva detto un giorno. “Che l’occhio umano è fatto per sopravvivere nella foresta. Per questa ragione è sensibile al movimento. Qualsiasi cosa si muova, anche alla periferia più estrema del nostro sguardo, l’occhio la cattura e trasmette l’informazione al cervello. Sai cosa non vediamo, invece?” Avevo scosso la testa. “Ciò che resta immobile, Vadja. In mezzo a tutti i cambiamenti, non siamo allenati a distinguere le cose che rimangono uguali. E questo è un bel problema perché, a pensarci bene, le cose che non cambiano sono quasi sempre le più importanti.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "La politica ha un solo scopo: dare una risposta ai terrori dell’uomo. Per questo nel momento in cui uno Stato non è più in grado di proteggere i cittadini dalla paura, viene rimesso in discussione il fondamento stesso della sua esistenza."
-   },
-   {
-    "type": "paragraph",
-    "text": "Una decivilizzazione che ha reso impossibile qualunque vera grandezza per garantire un Happy Meal a tutti.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "voleva trasformare la Russia in una succursale low-cost dell’ospizio americano, che ho deciso di fondare il Partito nazional-bolscevico."
-   },
-   {
-    "type": "paragraph",
-    "text": "Era l’ora della notte in cui la morte entra nel mondo e, mentre percorrevo i lunghi corridoi bianchi"
-   },
-   {
-    "type": "paragraph",
-    "text": "del Cremlino, avevo la sensazione di trovarmi nell’unico luogo di tutta la Russia che non fosse immerso nelle tenebre."
-   },
-   {
-    "type": "paragraph",
-    "text": "Il sabotaggio è una spiegazione molto più convincente dell’inefficienza, Vadja. Quando viene scoperto può essere punito. Giustizia è fatta, qualcuno ha pagato e l’ordine può essere ristabilito. È questo il punto fondamentale.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Nulla è più difficile di una decisione, ma quando la si è presa, occorre dimenticare tutto, tranne quello che occorre per realizzarla."
-   },
-   {
-    "type": "paragraph",
-    "text": "Un governante, un politico arrestato, perché no, ma un miliardario sarebbe inimmaginabile: la vostra società è fondata sul principio che non esista nulla al di sopra del denaro. Il bello è che continuate a chiamare i nostri “oligarchi”, mentre i veri oligarchi esistono solo in Occidente."
-   },
-   {
-    "type": "paragraph",
-    "text": "La condanna a morte di un grande consola la moltitudine della sua mediocrità."
-   },
-   {
-    "type": "paragraph",
-    "text": "Diciamocela tutta: non esiste dittatore più sanguinario del popolo; solo la mano severa ma giusta del Capo può mitigarne almeno in parte la furia. Il supplizio non ristabilisce la giustizia, ma riattiva il potere, rinsalda il legame tra il sovrano e il suo popolo."
-   },
-   {
-    "type": "paragraph",
-    "text": "Il vincolo non è costituito dal rispetto della verità, bensì dal rispetto della finzione."
-   },
-   {
-    "type": "paragraph",
-    "text": "Il motore primario di cui bisogna tenere conto resta la rabbia. Voi occidentali – benpensanti – siete convinti che possa essere riassorbita. Che la crescita economica, il progresso della tecnologia, che so io, le consegne a domicilio e il turismo di massa faranno scomparire la rabbia del popolo, la sorda e sacrosanta rabbia del popolo che affonda le sue radici nell’origine stessa dell’umanità. Invece non è così: i delusi, i frustrati, i perdenti ci saranno sempre, in ogni epoca e sotto qualsiasi regime. Il problema è cosa farne."
-   },
-   {
-    "type": "paragraph",
-    "text": "Reprimere il dissenso è rozzo. Prevenire il suo accumulo, gestendo il flusso della rabbia, è più complicato, ma anche molto più efficace."
-   },
-   {
-    "type": "paragraph",
-    "text": "Quando giocano vuol dire che le gerarchie sono chiare e il capo è in pieno controllo. Altrimenti se ne stanno ciascuno nel proprio angolo, preoccupati, intimoriti. Ristabilendo la verticale del potere, Putin ha dato il via al gioco dei cortigiani."
-   },
-   {
-    "type": "paragraph",
-    "text": "Chi gioca la partita sul serio sa che il Cremlino non rende felici, ma rende impossibile esserlo altrove."
-   },
-   {
-    "type": "paragraph",
-    "text": "L’unica arma che ha un povero per conservare la sua dignità è incutere paura.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“Mettiti in testa una cosa, Vadja: i mercanti non hanno mai diretto la Russia. E sai perché? Perché non sono in grado di assicurare le due cose che i russi chiedono allo Stato: ordine all’interno e potenza all’esterno."
-   },
-   {
-    "type": "paragraph",
-    "text": "Mi è capitato spesso di constatare che i ribelli più feroci sono tra i soggetti più sensibili alla pompa del potere."
-   },
-   {
-    "type": "paragraph",
-    "text": "ringhiano quando sono fuori dalla porta, quanto più uggiolano felici una volta messo piede sulla soglia del palazzo. Al contrario dei notabili, che nascondono talvolta pulsioni anarchiche sotto l’abitudine agli ori, i ribelli ne rimangono immancabilmente abbagliati come animali selvatici dai fari sull’autostrada."
-   },
-   {
-    "type": "paragraph",
-    "text": "Che bisogno c’è di fare la rivoluzione se il sistema la incorpora?”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Dopo quel che era successo in Ucraina non potevamo più permetterci di lasciare incustodite le forze della rabbia."
-   },
-   {
-    "type": "paragraph",
-    "text": "“Non sono un politologo, ma da scacchista direi che è più o meno il contrario di una partita. Negli scacchi, le regole restano uguali, ma il vincitore cambia sempre. Nella vostra democrazia sovrana, le regole cambiano, ma il vincitore è sempre lo stesso.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“Per i dilettanti non è un gioco. Mi creda, per i professionisti invece lo è: l’unico gioco che meriti davvero di essere giocato.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "tutto ciò che fa credere alla forza l’accresce per davvero."
-   },
-   {
-    "type": "paragraph",
-    "text": "La prima regola del potere è insistere negli errori, non mostrare mai la minima crepa nel muro dell’autorità."
-   },
-   {
-    "type": "paragraph",
-    "text": "kitsch è l’unica forma di linguaggio possibile, se vuoi comunicare con le masse, perché semplifica tutto e non si presta alle sfumature."
-   },
-   {
-    "type": "paragraph",
-    "text": "Qui il nostro obiettivo non è la conquista, è il caos."
-   },
-   {
-    "type": "paragraph",
-    "text": "speravano che la Rivoluzione arancione li portasse in Europa e invece li ha riportati al Medioevo, all’anarchia, alla violenza senza fine. E pensa agli occidentali che, grazie a voi, hanno ripreso a rispettare, perfino a temere la Russia."
-   },
-   {
-    "type": "paragraph",
-    "text": "L’impero dello Zar nasceva dalla guerra ed era logico che alla fine tornasse alla guerra."
-   },
-   {
-    "type": "paragraph",
-    "text": "Avrei ripensato alla Russia, di tanto in tanto. Come a una madre senza memoria che divora i propri figli. Aveva divorato mio nonno. Mio padre. Ma non me. Io le sarei sfuggito. Mi sarei salvato. O forse no."
-   },
-   {
-    "type": "paragraph",
-    "text": "“Di tanto in tanto un uomo si erge nel mondo, sfoggia la sua fortuna e proclama: sono io!"
-   },
-   {
-    "type": "paragraph",
-    "text": "A tutti gli esseri viventi. “Caligola s’augura che le teste di tutti gli uomini stiano su un solo e unico collo, allo scopo di poter ridurre a nulla il mondo intero con un solo e unico fendente.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "La Russia è la fabbrica degli incubi dell’Occidente. Alla fine dell’Ottocento, i vostri intellettuali hanno sognato la rivoluzione. Noi l’abbiamo fatta. Del comunismo voi avete soltanto parlato."
-   },
-   {
-    "type": "paragraph",
-    "text": "Il nonno sosteneva che prima o poi qualcuno avrebbe dovuto raccogliere le statue equestri sparse in tutte le città del mondo e deportarle nel mezzo del deserto, in un lager dedicato a tutti i massacratori della Storia."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ora, però, provi a immaginare che il potere non abbia più bisogno della collaborazione umana. Che la sua sicurezza – e la sua forza – siano garantite da strumenti che non hanno la possibilità di rivoltarsi contro di lui. Un esercito di sensori, di droni, di robot capaci di colpire in qualsiasi momento, senza un attimo di esitazione. Sarebbe, finalmente, il potere nella sua forma assoluta."
-   },
-   {
-    "type": "paragraph",
-    "text": "Il singolo individuo, il libero arbitrio, la democrazia sono divenuti obsoleti: grazie ai dati l’umanità è diventata un unico sistema nervoso, un meccanismo fatto di configurazioni standard, come uno stormo di uccelli o un banco di pesci."
-   },
-   {
-    "type": "paragraph",
-    "text": "Abbiamo trasferito sulla macchina la maggior parte degli attributi che gli antichi assegnavano al Signore. Un tempo Dio vedeva tutto e registrava tutto in vista del giudizio universale, era l’archivista supremo. Ora la macchina ha preso il suo posto."
-   },
-   {
-    "type": "paragraph",
-    "text": "Da quando l’ho vista per la prima volta, ho capito che il mio destino era tra le sue mani, non viceversa»"
    }
   ]
  },
@@ -2512,220 +2784,6 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
-  "id": "quote-il-paese-delle-nevi",
-  "title": "Il paese delle nevi",
-  "author": "Yasunari Kawabata",
-  "genre": "Novels & stories",
-  "kicker": "Yasunari Kawabata · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Era come amare una donna che non avesse mai visto."
-   },
-   {
-    "type": "paragraph",
-    "text": "Soli nella quiete essi avevano poco da dirsi."
-   },
-   {
-    "type": "paragraph",
-    "text": "Era come se parlasse di una lontanissima letteratura straniera. C’era qualcosa di smarrito, di triste, in ciò, qualcosa che suggeriva l’idea di un mendicante che abbia perso ogni desiderio."
-   },
-   {
-    "type": "paragraph",
-    "text": "crepitio della neve che gelava sulla terra pareva rimbombare nelle sue profondità."
-   },
-   {
-    "type": "paragraph",
-    "text": "Non c’era luna. Le stelle, troppe per sembrare vere, si affacciavano in cielo con uno scintillio cosí vivo che parevano precipitare nel vuoto. E piú le stelle si avvicinavano, piú il cielo pareva sprofondare nel colore della notte. Le vette della catena montuosa confondendosi l’una con l’altra, si levavano massicce sull’orlo del cielo stellato in un’oscurità cosí greve e fosca che pareva partecipare del loro peso. L’insieme della scena notturna si fondava in una pura, serena armonia."
-   },
-   {
-    "type": "paragraph",
-    "text": "Chissà se tutti i ciechi sembrano piú giovani di quanto siano in realtà? si chiese Shimamura."
-   },
-   {
-    "type": "paragraph",
-    "text": "Le prime note aprirono nelle sue viscere un vuoto immenso, trasparente, e in quel vuoto echeggiò il suono del samisen."
-   },
-   {
-    "type": "paragraph",
-    "text": "Basta che nevichi due giorni e ne avremo quasi due metri. Poi nevica di nuovo e fra non molto le luci su quei pali non si vedranno piú. Io camminerò pensando a voi e mi ritroverò strangolata da un filo. – È cosí alta la neve?"
-   },
-   {
-    "type": "paragraph",
-    "text": "Ma io non voglio. Non voglio vedere un uomo morire."
-   },
-   {
-    "type": "paragraph",
-    "text": "Dal finestrino del treno dava l’idea di uno strano frutto dimenticato dentro uno sporco vaso di vetro in una povera drogheria di paese."
-   },
-   {
-    "type": "paragraph",
-    "text": "Fuori della finestra il rosso luminoso dei kaki maturi era bagnato dal sole morente."
-   },
-   {
-    "type": "paragraph",
-    "text": "Insetti piú piccoli delle tarme si raccolsero sulla spessa cipria bianca che le copriva il collo. Alcuni di essi vi morirono mentre Shimamura li guardava."
-   },
-   {
-    "type": "paragraph",
-    "text": "La gente è delicata, vero? – aveva detto Komako quella mattina. – Ridotta in poltiglia, si dice, cranio, ossa e tutto. Un orso potrebbe cadere dalla roccia piú alta e non ferirsi minimamente –. C’era stato un altro incidente su fra le rocce, e ella aveva indicato la montagna sulla quale era accaduto. Se l’uomo avesse una pelle ruvida e pelosa come l’orso, senz’altro la sua vita sarebbe diversa, pensò Shimamura. Era attraverso una pelle sottile e liscia che l’uomo amava."
-   },
-   {
-    "type": "paragraph",
-    "text": "Quando era lontano pensava incessantemente a Komako; ma ora che le era vicino questo desiderio della pelle umana assumeva l’indeterminatezza di un sogno, simile al fascino delle montagne."
-   },
-   {
-    "type": "paragraph",
-    "text": "Io non riesco mai ad essere completamente leale con i vivi, e desidero almeno essere onesta con lui ora che è morto. Uscirono dal bosco di cedri dove la pace pareva cadere in gelide gocce."
-   },
-   {
-    "type": "paragraph",
-    "text": "una voce cosí bella e quasi triste che pareva invocare qualcuno che non potesse udire, su una nave lontana."
-   },
-   {
-    "type": "paragraph",
-    "text": "Una donna sola può sempre tirare avanti"
-   },
-   {
-    "type": "paragraph",
-    "text": "C’erano lacrime agli angoli degli occhi di Yoko. Tirò su col naso mentre colpiva una piccola tarma sul tappeto. – Komako dice che diventerò pazza –. Dopo di che scivolò via dalla stanza."
-   },
-   {
-    "type": "paragraph",
-    "text": "– Siete sola come la femmina della volpe di notte, non è vero? – Proprio cosí."
-   },
-   {
-    "type": "paragraph",
-    "text": "Però non c’è gusto a bere al buio."
-   },
-   {
-    "type": "paragraph",
-    "text": "Le operaie ignote, cosí diligenti nella loro vita, erano morte, ormai, e restava solamente il Chijimi, fresco e morbido sulla pelle in estate, delizia di uomini come Shimamura. Questo insignificante pensiero lo colpí come fosse carico di significato. Il lavoro in cui un cuore ha riversato tutto il suo affetto – dove sarà destinato a suscitare emozione e pensiero, e quando?"
-   },
-   {
-    "type": "paragraph",
-    "text": "La Via Lattea s’inarcava su di essi nella direzione in cui correvano e sembrava bagnare con la sua luce i capelli di Komako."
-   },
-   {
-    "type": "paragraph",
-    "text": "Eppure una sorta di pace incombeva su quella scena terrificante, come se tutti fossero senza voce davanti alle fiamme, come se a tutti fosse stato strappato il cuore."
-   },
-   {
-    "type": "paragraph",
-    "text": "Con la passività di una bambola, e la libertà di un oggetto senza vita, pareva tenere a bada contemporaneamente la vita e la morte."
-   }
-  ]
- },
- {
-  "id": "quote-ragazza-dello-sputnik",
-  "title": "La ragazza dello Sputnik",
-  "author": "Haruki Murakami",
-  "genre": "Novels & stories",
-  "kicker": "Haruki Murakami · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "svegliato, quando la luna se ne sta sconsolata nel suo angolino a oriente come un vecchio rene sciupato."
-   },
-   {
-    "type": "paragraph",
-    "text": "Dietro tutte le cose che crediamo di conoscere bene, se ne nascondono altrettante che non conosciamo per niente. La comprensione non è altro che un insieme di fraintendimenti."
-   },
-   {
-    "type": "paragraph",
-    "text": "Alcune vivide immagini – immagini e nient’altro – avevano attraversato silenziosamente i corridoi bui come meduse, come anime alla deriva."
-   },
-   {
-    "type": "paragraph",
-    "text": "Le ombre sinistre dalle forme piú varie"
-   },
-   {
-    "type": "paragraph",
-    "text": "che ne ricoprivano la superficie erano le cellule cieche di un cancro che allungava i suoi tentacoli verso il tepore della vita."
-   },
-   {
-    "type": "paragraph",
-    "text": "Perché dobbiamo tutti restare soli fino a questo punto? pensai. Che bisogno c’è? Con tutte le persone che vivono su questo pianeta, e se ognuno di noi cerca qualcosa nell’altro, perché alla fine dobbiamo essere cosí soli? A che scopo? Forse il pianeta continua a ruotare nutrendosi della solitudine delle persone?"
-   },
-   {
-    "type": "paragraph",
-    "text": "discendenti dello Sputnik, che continuavano ad attraversare il cielo, legati alla terra solo dalla forza di gravità. Solitari aggregati di metallo che nelle vuote tenebre del cosmo si incontrano per caso, quasi si sfiorano, quindi si separano per sempre. Senza scambiarsi parole, né promesse."
-   },
-   {
-    "type": "paragraph",
-    "text": "provato nel venire svegliato da quel rumore. Il dolore senza forma della notte, come se qualcosa di terribilmente affilato trafiggesse silenziosamente un corpo insensibile."
-   },
-   {
-    "type": "paragraph",
-    "text": "Cosí continuiamo a vivere la nostra vita, pensai. Segnati da perdite profonde e definitive, derubati delle cose per noi piú preziose, trasformati in persone diverse che di sé conservano solo lo strato esterno della pelle; tuttavia, silenziosamente, continuiamo a vivere."
-   },
-   {
-    "type": "paragraph",
-    "text": "Pensai che forse, in qualche luogo lontano, tutte le cose sono già segretamente perdute."
-   }
-  ]
- },
- {
-  "id": "quote-schiuma-dei-giorni",
-  "title": "La schiuma dei giorni",
-  "author": "Boris Vian",
-  "genre": "Novels & stories",
-  "kicker": "Boris Vian · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Non era più attanagliato dall’inquietudine degli ultimi giorni e si sentiva il cuore a forma d’arancio."
-   },
-   {
-    "type": "paragraph",
-    "text": "«Ma lei che cosa fa nella vita?» domandò il professore. «Imparo delle cose» disse Colin. «E amo Chloé»."
-   },
-   {
-    "type": "paragraph",
-    "text": "L’amore non salva la gente dal proprio destino, ma salva la loro esistenza nel momento in cui esistono."
-   }
-  ]
- },
- {
-  "id": "quote-camelie",
-  "title": "La signora delle camelie",
-  "author": "Alexandre Dumas",
-  "genre": "Novels & stories",
-  "kicker": "Alexandre Dumas · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Questo mondo che si mostra crudele affinchè lo si possa credere forte.",
-    "group": 23
-   },
-   {
-    "type": "paragraph",
-    "text": "È la mia morta preferita. Sapete, noi siamo quasi obbligati a voler bene ai morti, perchè ci tengono così occupati che non abbiamo il tempo di amare nient'altro.",
-    "group": 23
-   },
-   {
-    "type": "paragraph",
-    "text": "Quando feci il mio ingresso nel palco, Marguerite stava ridendo fragorosamente.\nAvrei voluto che fosse triste.",
-    "group": 23
-   },
-   {
-    "type": "paragraph",
-    "text": "Perchè sapendo che potrò vivere meno degli altri, mi sono ripromessa di vivere più in fretta.",
-    "group": 23
-   },
-   {
-    "type": "paragraph",
-    "text": "Ebbene, amico mio, avreste dovuto amarmi un po' di meno e capirmi un po' di più.",
-    "group": 23
-   },
-   {
-    "type": "paragraph",
-    "text": "E se proprio bisogna consumarsi, meglio gettarsi in un incendio che soffocare lentamente a causa del fumo.",
-    "group": 23
-   }
-  ]
- },
- {
   "id": "quote-tess",
   "title": "Tess dei d’Urberville",
   "author": "Thomas Hardy",
@@ -2745,136 +2803,102 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
-  "id": "quote-trionfo-della-morte",
-  "title": "Il trionfo della morte",
-  "author": "Gabriele D’Annunzio",
+  "id": "quote-city-walls",
+  "title": "The City and Its Uncertain Walls",
+  "author": "Haruki Murakami",
   "genre": "Novels & stories",
-  "kicker": "Gabriele D’Annunzio · Novels & stories",
+  "kicker": "Haruki Murakami · Novels & stories",
   "blocks": [
    {
     "type": "paragraph",
-    "text": "Nell'aria grigia e sorda morivano i romori rari.",
-    "group": 18
+    "text": "On a cold night a flickering reddish fire had the power to summon up a collective memory etched deep into our genetic makeup.",
+    "group": 42
    },
    {
     "type": "paragraph",
-    "text": "Io ho il gusto delle cose amare.",
-    "group": 18
+    "text": "- Is this also one of your little ceremonies?\n- Sort of. My own secret ceremony. Each day one menthol cigarette and one glass of single malt. Or sometimes wine.\n- Single people need those kind of modest rituals in their lives. To get through each day.",
+    "group": 42
    },
    {
     "type": "paragraph",
-    "text": "Egli non doveva dolersi dell'amata ma dell'amore.",
-    "group": 18
+    "text": "He was birn with other special abilities. Abilities unimaginable for ordinary people. In that sense you might say he's in something close to a divine realm. It might mean he's beloved by God, or, conversely, violating what God forbids.",
+    "group": 42
    },
    {
     "type": "paragraph",
-    "text": "Anche nella più alta ebbrezza, noi siamo due, sempre due, separati, estranei, interiormetre solitarii. Io bacio la tua fronte; e sotto la fronte si muove forse un pensiero che non è mio.",
-    "group": 18
+    "text": "And what is it I have been waiting for all this time? Was I simply patiently waiting for it to become clear what I was waiting for? Like a series of nested wooden boxes, a smaller box inside a larger one, an endless succession of exquisitely crafted boxes one after the other. Tbe boxes grew progressively smaller - as did what lay at the center of it all. What was the starting point, and where did the destination lie - if indeed there was one?",
+    "group": 42
    },
    {
     "type": "paragraph",
-    "text": "L'anatomia presuppone il cadavere.",
-    "group": 18
+    "text": "My young heart thumped out dryly, deep inside my chest. My feelings became a sharp-edged wedge driven with a mallet unfailingly into the right gap.",
+    "group": 42
+   }
+  ]
+ },
+ {
+  "id": "quote-the-complete-novels-the-trial-the-castle-amerika",
+  "title": "The Complete Novels (The Trial, The Castle, Amerika)",
+  "author": "Franz Kafka",
+  "genre": "Novels & stories",
+  "kicker": "Franz Kafka · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "It’s only because of their stupidity that they’re able to be so sure of themselves."
    },
    {
     "type": "paragraph",
-    "text": "-Vedi- ella disse [..] - tu mi guasti.",
-    "group": 18
+    "text": "“I expect you’ll say,” K. began, “that the matter really isn’t all that urgent and we don’t need to talk about it right now, but... “ “I never listen to introductions,” said Miss Bürstner."
    },
    {
     "type": "paragraph",
-    "text": "Un bagliore fievole attinse una collina, la sparse d'una doratura leggera, si spense. Altri bagliori si accesero, languirono.",
-    "group": 18
+    "text": "in, I only fear danger where I want to fear it."
    },
    {
     "type": "paragraph",
-    "text": "Ed egli, dal basso, vedeva la bocca di lei aprirsi con infinita lentezza e dal fondo sorgere il calice niveo dei denti. Ella la richiudeva: e ancora, lentamente, lentamente, le labbra si schiudevano, come un fiore di due petali; e sorgeva dal fondo il candore perlato.",
-    "group": 18
+    "text": "Big, strong girls like that often don’t know how to be anything but gentle and friendly."
    },
    {
     "type": "paragraph",
-    "text": "Una serenità quasi adamantina s'incurvava su la campagna sazia di acque. Ancora nell'aria diafana erravano atomi di luce crepuscolare.",
-    "group": 18
+    "text": "K. felt slightly abandoned as, probably observed by the priest, he walked by himself between the empty pews, and the size of the cathedral seemed to be just at the limit of what a man could bear."
+   }
+  ]
+ },
+ {
+  "id": "quote-house-of-mirth",
+  "title": "The House of Mirth",
+  "author": "Edith Wharton",
+  "genre": "Novels & stories",
+  "kicker": "Edith Wharton · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Invece che indurirla, la sfortuna l’aveva resa docile, e un materiale duttile si spezza più difficilmente di uno rigido."
    },
    {
     "type": "paragraph",
-    "text": "Le tazze fumigarono come turiboli.",
-    "group": 18
+    "text": "Era sempre stata una spettatrice della vita, e la sua mente somigliava a uno di quei minuscoli specchi che i suoi antenati olandesi erano soliti appendere ai lati delle finestre per poter vedere, pur nascosti nelle impenetrabili profondità della casa, cosa succedeva per strada."
    },
    {
     "type": "paragraph",
-    "text": "Se penso che tu non ci sei, ecco,il giorno si oscura, la luce mi diventa nemica, la terra mi appare come una tomba senza fondo: -io entro nella morte.",
-    "group": 18
+    "text": "L’alta società era un corpo celeste che veniva giudicato a seconda del posto che occupava nel firmamento di ciascun individuo; e in quel momento rivolgeva la sua faccia illuminata verso Lily."
    },
    {
     "type": "paragraph",
-    "text": "Mandami un fiore lungamente baciato.",
-    "group": 18
+    "text": "Ecco di nuovo davanti a lui, in tutta la sua completezza, la scelta di cui lei si appagava: nella stupida ricercatezza di quelle pietanze e nell'appariscente ovvietà della conversazione, nella disinvoltura dei discorsi che non diventava mai arguzia, nella libertà dell'agire che non diventava mai avventura."
    },
    {
     "type": "paragraph",
-    "text": "Qui tutto è violenza, spasimo, eccesso. Ma dove sono le mie delicatezze? Dove sono le mie malinconie squallide e complicate, certe afflizioni profonde e tortuose con cui l'anima si perdeva come in labirinti inestricabili?",
-    "group": 18
+    "text": "Ma c'è qualcos'altro che devo fare, prima». Si interruppe di nuovo, cercando di trasmettere alla voce la forza del sorriso appena ritrovato. <<C'è una persona a cui devo dire addio. Oh, non lei, noi ci rivedremo sicuramente: devo dire addio alla Lily Bart che lei conosceva. L'ho tenuta con me per tutto questo tempo, ma adesso dobbiamo dividerci per sempre, e l'ho riportata da lei... gliela lascio. Quando andrò, lei non verrà con me. Mi piacerà pensare che è rimasta qui con lei... e non la disturberà, non prenderà troppo spazio»."
    },
    {
     "type": "paragraph",
-    "text": "Con le dita strappavo piano piano i brani della pelle, e pensavo che forse in quei brani morti era ancora il segno della tua guancia e della tua bocca. Ho perduta la prima spoglia, come un serpente.",
-    "group": 18
+    "text": "E guardandosi in- dietro, si rese conto che non c'era mai stato un momento in cui avesse avuto una relazione diretta con la vita. Anche i suoi genitori erano gente senza radici, trascinata qua e là dal vento delle mode, senza un'esistenza personale a proteggerli dalle sue raffiche mutevoli. Lei stessa era cresciuta senza un luogo caro al suo cuore: non c'era alcun nucleo di devozioni pri- migenie, di tradizioni dolci e solenni a cui il suo animo potesse rivolgersi traendo forza per se stesso e affetto per gli altri. Quale che sia la forma sotto cui un passato lentamente accumulato vive nel nostro sangue che sia l'immagine concreta della vecchia magione piena di ricordi, o il pensiero di una casa non materialmente costruita, ma fatta di passioni e lealtà ereditate - quel passato ha comunque il potere di ampliare e ap- profondire l'esistenza individuale, di vincolarla con misteriosi legami di affinità alla somma ingente delle fatiche umane."
    },
    {
     "type": "paragraph",
-    "text": "Come farò? Mi pare di non poter più dormire se non sul tuo cuore.",
-    "group": 18
-   },
-   {
-    "type": "paragraph",
-    "text": "La vita gli parve un cieco fermento di materie impure.",
-    "group": 18
-   },
-   {
-    "type": "paragraph",
-    "text": "'Ha voluto morire per non aver potuto rendere la sua vita conforme al suo sogno'",
-    "group": 18
-   },
-   {
-    "type": "paragraph",
-    "text": "Aveva compreso che qualunque allettamento esteriore era trascurabile al paragone del fascino emanato dagli abissi ch'egli in sé medesimo scrutava.",
-    "group": 18
-   },
-   {
-    "type": "paragraph",
-    "text": "L'agonia del pudore",
-    "group": 18
-   },
-   {
-    "type": "paragraph",
-    "text": "- Tu arderai e ti consumerai come un cero.\n- T'illuminerò.",
-    "group": 18
-   },
-   {
-    "type": "paragraph",
-    "text": "L'orrore sacro dei meriggi canicolari su la plaga abitata da un dio immite e occulto.",
-    "group": 18
-   },
-   {
-    "type": "paragraph",
-    "text": "Come nella notte lunare al cospetto della vigna oltremirabile, ora la sostanza della sua vita e della vita di tutte le cose dissolvevasi in vapore di sogno.",
-    "group": 18
-   },
-   {
-    "type": "paragraph",
-    "text": "E la bocca appassita ove il sale delle lacrime scendeva a rendere più durevole il sapore dei baci.",
-    "group": 18
-   },
-   {
-    "type": "paragraph",
-    "text": "Fate ch'io ritrovi in fondo a qualunque inferno la mia volontà incandescente.",
-    "group": 18
-   },
-   {
-    "type": "paragraph",
-    "text": "-Confessami che tu vai là per questo- ella gli mormorò con una voce morbida come per i durlo a confessare.\n-Per che cosa? - domandò egli, provando sotto quelle mani la sensazione che si prova nell'impallidire.\n-Per la paura dei miei baci.",
-    "group": 18
+    "text": "Una simile visione di solidarietà non si era ancora mai offerta a Lily. Ne aveva avuto sentore quando i moti ciechi dell'istinto l'avevano spinta a quei moti erano stati soffocati dalle influenze a cercare un compagno, ma distruttive del'ambiente in cui viveva. Tutti gli uomini e le donne che conosceva erano come atomi vorticanti che si allontanavano l'uno dall'al- tra in una folle danza centrifuga."
    }
   ]
  },
@@ -2968,30 +2992,6 @@ window.FN_QUOTE_BOOKS = [
    {
     "type": "paragraph",
     "text": "perché quello che importa nella vita non è ricevere una salva di applausi; quello che importa è avere il coraggio di avventurarsi, nonostante l’incertezza dell’acclamazione»."
-   }
-  ]
- },
- {
-  "id": "quote-vegetariana",
-  "title": "La vegetariana",
-  "author": "Han Kang",
-  "genre": "Novels & stories",
-  "kicker": "Han Kang · Novels & stories",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Quello che aveva davanti agli occhi era il corpo di una bella ragazza, convenzionalmente un og- getto di desiderio, eppure era un corpo dal quale era stato eliminato ogni desiderio. E non il rozzo, crasso de- siderio carnale, non nel suo caso: ciò a cui la cognata a- veva rinunciato, o così sembrava, era piuttosto la vita stes sa che il suo corpo rappresentava. I raggi del sole che penetravano dall'ampia finestra frammentandosi e dis- solvendosi in minuscoli granelli di sabbia, e la bellezza di quel corpo che, per quanto non visibile a occhio nudo, si frammentava anch'esso senza sosta... La soverchiante i- neffabilità di quella scena lo travolse con la violenza di un'onda che si infrange sulle rocce, placando anche le spaventose, indecifrabili pulsioni che gli avevano causa- to tanta sofferenza nel corso dell'ultimo anno.",
-    "group": 24
-   },
-   {
-    "type": "paragraph",
-    "text": "E più lei ride, più lui fa il pagliaccio. Finché non ha passato in rassegna tutti i reconditi misteri della risa ta che l'essere umano abbia mai compreso, mobilitando ogni mezzo a sua disposizione. Non può immaginare quali sensi di colpa susciti questo in sua madre: vedere un bambino cosi piccolo fare di tutto solo per strappar- le un pochino di apparente felicità, senza nemmeno s pere che alla fine le sue risate si esauriranno.",
-    "group": 24
-   },
-   {
-    "type": "paragraph",
-    "text": "La vita è così strana, pensa dopo aver smesso di ridere. Le persone, anche dopo che gli sono successe certe cose non importa quanto terribili, continuano comunque a mangiare e a bere, ad andare al bagno e a lavarsi - in altre parole, a vivere. E a volte ridono perfino di gusto. E pro babilmente hanno questi stessi pensieri, e quando suc- cede si ricordano tutta la tristezza che erano riuscite per breve tempo a dimenticare.",
-    "group": 24
    }
   ]
  },
@@ -3093,6 +3093,121 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
+  "id": "quote-reaper-at-the-gates",
+  "title": "A Reaper at the Gates",
+  "author": "Sabaa Tahir",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Sabaa Tahir · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "The permanence of death will always feel like a betrayal."
+   },
+   {
+    "type": "paragraph",
+    "text": "flocculent"
+   },
+   {
+    "type": "paragraph",
+    "text": "belie"
+   },
+   {
+    "type": "paragraph",
+    "text": "pinion"
+   },
+   {
+    "type": "paragraph",
+    "text": "balefully,"
+   },
+   {
+    "type": "paragraph",
+    "text": "yip,"
+   },
+   {
+    "type": "paragraph",
+    "text": "knoll"
+   },
+   {
+    "type": "paragraph",
+    "text": "marauded."
+   },
+   {
+    "type": "paragraph",
+    "text": "“There is success,” I say. “And there is failure. The land in between is for those too weak to live."
+   }
+  ]
+ },
+ {
+  "id": "quote-sky-beyond-the-storm",
+  "title": "A Sky Beyond the Storm",
+  "author": "Sabaa Tahir",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Sabaa Tahir · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "fractals"
+   },
+   {
+    "type": "paragraph",
+    "text": "glaive"
+   },
+   {
+    "type": "paragraph",
+    "text": "sluices"
+   },
+   {
+    "type": "paragraph",
+    "text": "cowl"
+   },
+   {
+    "type": "paragraph",
+    "text": "perspicuity,”"
+   },
+   {
+    "type": "paragraph",
+    "text": "panoply"
+   },
+   {
+    "type": "paragraph",
+    "text": "Would that we all knew the cracked terrain of each other’s broken hearts. Perhaps then, we would not be so cruel to those who walk this lonely world with us."
+   },
+   {
+    "type": "paragraph",
+    "text": "And frightened people make poor foot soldiers. “Why?” Mamie Rila says softly, her tea forgotten in her hands."
+   },
+   {
+    "type": "paragraph",
+    "text": "“There’s always a reason that something isn’t our fault.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“I wish I could live a thousand lives so I could fall in love with you a thousand times,” he says."
+   }
+  ]
+ },
+ {
+  "id": "quote-ember",
+  "title": "An Ember in the Ashes",
+  "author": "Sabaa Tahir",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Sabaa Tahir · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "There is success, and there is failure. The land in between is for those to weak to live."
+   },
+   {
+    "type": "paragraph",
+    "text": "But there are two kinds of guilt, girl: the kind that drowns you until you’re useless, and the kind that fires your soul to purpose."
+   },
+   {
+    "type": "paragraph",
+    "text": "Life is hard enough without having to avoid entire rooms in my own head."
+   }
+  ]
+ },
+ {
   "id": "quote-babel-or-the-necessity-of-violence",
   "title": "Babel, or The Necessity of Violence",
   "author": "R.F. Kuang",
@@ -3143,172 +3258,6 @@ window.FN_QUOTE_BOOKS = [
    {
     "type": "paragraph",
     "text": "“And when everything is a matter of life and death for us, the stakes are higher. The more we gain, the more we lose.”"
-   }
-  ]
- },
- {
-  "id": "quote-the-bronzed-beasts",
-  "title": "The Bronzed Beasts",
-  "author": "Roshani Chokshi",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Roshani Chokshi · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "There was power in knowing not just how to move through the world, but how to make the world move around you."
-   },
-   {
-    "type": "paragraph",
-    "text": "Venice seemed like a place half-sculpted from a child’s daydream. It was a floating city knitted all over with marble bridges, full of sunken doors wearing the faces of grinning gods."
-   },
-   {
-    "type": "paragraph",
-    "text": "Holding on to him would be like trying to wrestle down the moon."
-   },
-   {
-    "type": "paragraph",
-    "text": "Hope was an exercise in delusion."
-   }
-  ]
- },
- {
-  "id": "quote-the-burning-god",
-  "title": "The Burning God",
-  "author": "R.F. Kuang",
-  "genre": "Fantasy & science fiction",
-  "kicker": "R.F. Kuang · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Hate was a funny thing. It gnawed at her insides like poison. It made every muscle in her body tense, made her veins boil so hot she thought her head might split in half, and yet it fueled everything she did. Hate was its own kind of fire and if you had nothing else, it kept you warm."
-   },
-   {
-    "type": "paragraph",
-    "text": "Maybe no one was truly a beast. Maybe that was just how murder became possible. You took away someone’s humanity, and then you killed them."
-   },
-   {
-    "type": "paragraph",
-    "text": "“You’re my bitch now, Souji."
-   },
-   {
-    "type": "paragraph",
-    "text": "The best plans were a secret until their execution. The hidden knife cut the deepest."
-   },
-   {
-    "type": "paragraph",
-    "text": "They would drown them in their blood."
-   },
-   {
-    "type": "paragraph",
-    "text": "“You don’t fix hurts by pretending they never happened. You treat them like infected wounds. You dig deep with a burning knife and gouge out the rotten flesh and then, maybe, you have a chance to heal.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“They’re skinning people alive,” Venka said. “Because they traded little girls for food rations.” “Oh. Fair enough.” Venka flicked an invisible speck of dust from her wrist. “I hope they castrated them, too.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“It doesn’t go away. It never will. But when it hurts, lean into it. It’s so much harder to stay alive. That doesn’t mean you don’t deserve to live. It means you’re brave.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Here we are, they said. Watch us thrive. We’ve escaped the past, and we own the future."
-   },
-   {
-    "type": "paragraph",
-    "text": "This wasn’t about lust, this was about power. This was about possession. He wanted to dominate her just so that later he could crow that he had."
-   },
-   {
-    "type": "paragraph",
-    "text": "“People are attracted to power, darling. They can’t help themselves. Power seduces. Exert it, make a show of it, and they’ll follow you.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Kill your rivals on sight.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "The Hesperians understand culture as a straight line.” Daji dragged her finger through the air. “One starting point, and one destination. They are at the end of the line. They loved the Mugenese because they came close. But any culture or state that diverges is necessarily inferior. We are inferior, until we speak, dress, act, and worship just like them.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Jiang whistled. “Well, that’s not a prison.” “It’s worse,” Rin said. “That’s a church.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "It wasn’t about the violence. It was about the power."
-   },
-   {
-    "type": "paragraph",
-    "text": "“He got plucky,” Daji said. “I turned him to mincemeat and sent him back to Vaisra in a dumpling basket.” Jiang arched an eyebrow. “Darling, fucking what?”"
-   },
-   {
-    "type": "paragraph",
-    "text": "She understood now what she needed to do to cling to power: submerge the world in chaos, and forge her authority from the broken pieces."
-   },
-   {
-    "type": "paragraph",
-    "text": "The point of revenge wasn’t to heal. The point was that the exhilaration, however temporary, drowned out the hurt."
-   },
-   {
-    "type": "paragraph",
-    "text": "You were only ever fighting to survive, Gurubai. I was fighting to win. And history doesn’t favor stability, it favors initiative.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“You cunt,” Souji gasped. “I love the way you talk to me,” she cooed."
-   },
-   {
-    "type": "paragraph",
-    "text": "Through love or hate, adoration or fear, she would have them one way or another."
-   },
-   {
-    "type": "paragraph",
-    "text": "I’m not crawling into oblivion with a whimper,"
-   },
-   {
-    "type": "paragraph",
-    "text": "he didn’t know whether he dreamed of transforming into a butterfly at night, or whether he was always living in a butterfly’s dream. This world is a butterfly’s dream. This world is the gods’ dream. And when we dream of the gods, that just means we’ve woken up. Does that make sense?”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Small wonder Nezha had chosen his Republic over her. She’d have done the same in a heartbeat. Enjoy your Republic, she thought, fingers curling against the cold armrest. Enjoy it while it lasts, Young Marshal. Take a good look at your splendor, and remember well how it feels. Because I am coming to burn it all down beneath you."
-   },
-   {
-    "type": "paragraph",
-    "text": "Yet, Rin supposed, lovers could still inflict that kind of violence on each other. Hadn’t Riga loved Daji? Hadn’t Jiang loved Tseveri? Hadn’t Nezha once loved her?"
-   },
-   {
-    "type": "paragraph",
-    "text": "that the universe was a waking dream, a fragile and mutable thing, a blur of colors shaped by the unpredictable whims of divinity."
-   },
-   {
-    "type": "paragraph",
-    "text": "“You can still love your weapons,” Altan said. “You can beat them into shape and then watch them destroy themselves and know that it was all fully necessary, but that doesn’t mean you can’t love them, too.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "He always looked so different in the moonlight."
-   },
-   {
-    "type": "paragraph",
-    "text": "Overnight, she had become as close to a god as a mortal could be. I’ve reached behind the canvas, she thought. And now I hold the brush."
-   },
-   {
-    "type": "paragraph",
-    "text": "Take what you want, it said. I’ll hate you for it. But I’ll love you forever. I can’t help but love you. Ruin me, ruin us, and I’ll let you."
-   },
-   {
-    "type": "paragraph",
-    "text": "He knew exactly what choice she’d made and what she’d intended. And that made everything—hating her, loving her, surviving her—so much harder. Fix this."
-   },
-   {
-    "type": "paragraph",
-    "text": "Fix this? Fix this? What did he have left to work with? She’d broken everything."
-   },
-   {
-    "type": "paragraph",
-    "text": "She was a goddess. She was a monster. She’d nearly destroyed this country. And then she’d given it one last, gasping chance to live."
    }
   ]
  },
@@ -3467,87 +3416,6 @@ window.FN_QUOTE_BOOKS = [
    {
     "type": "paragraph",
     "text": "“How much love people have denied themselves through the ages because they believed they did not deserve it. As if the waste of love is not the greater tragedy.”"
-   }
-  ]
- },
- {
-  "id": "quote-the-city-of-brass",
-  "title": "The City of Brass",
-  "author": "S.A. Chakraborty",
-  "genre": "Fantasy & science fiction",
-  "kicker": "S.A. Chakraborty · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "“You’re some kind of thief, then?” “That’s a very narrow-minded way of looking at it. I prefer to think of myself as a merchant of delicate tasks.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“I’m not sleeping alongside you in some temple dedicated to fish orgies.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "but she also knew the best time to negotiate was when your mark was desperate."
-   },
-   {
-    "type": "paragraph",
-    "text": "“Can I swim?” he snapped, as if the very idea offended him. “Can you burn?”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“It’s not haunted,” Wajed countered. “It simply … misses its founding family.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "stairs vanished under me the last time I was there, uncle,” Ali pointed out. “The water in the fountains turns to blood so often that people don’t drink it.” “So it misses them a lot.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“Someone steals from me, I steal from others, and I’m sure the people I stole from will eventually take something that doesn’t belong to them."
-   },
-   {
-    "type": "paragraph",
-    "text": "he was eager to escape for a cup of tea so strong it could hold a spoon upright."
-   },
-   {
-    "type": "paragraph",
-    "text": "There was something about the silence and lonely beauty of the fresh snowfall that made the solitude more intense."
-   },
-   {
-    "type": "paragraph",
-    "text": "He’s the literal enemy of the people you’re about to ask for sanctuary, and you want to add this to the ties already binding you? Only a fool would do such a thing. She kissed him."
-   },
-   {
-    "type": "paragraph",
-    "text": "But it is said that when a man and woman are alone in a closed room, their third companion is the devil.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Ali drew up, looking indignant. “You should not be here, Afshin."
-   },
-   {
-    "type": "paragraph",
-    "text": "Nahida’s time is precious. Only those who are ill or injured—” Dara abruptly raised a fist and then smashed it through the heavy, sandblasted glass table. The top shattered, sparkling shards of hazy glass cascading over the Afshin and the floor. He didn’t even flinch; instead, he raised his hand and looked at the jagged pieces of glass embedded in his skin with mock surprise. “There,” he deadpanned. “I’m injured.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“Don’t worry about my reputation,” she said lightly. “I do enough damage on my own.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“Greatness takes time, Banu Nahida. Often the mightiest things have the humblest beginnings.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "for once could you speak like someone with a heart instead of someone peddling stolen goods at the bazaar?”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“In what world do men and women pay the same price for passion? You’ll be the one blamed."
-   },
-   {
-    "type": "paragraph",
-    "text": "Nahri always smiled at her marks."
    }
   ]
  },
@@ -3790,6 +3658,1745 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
+  "id": "quote-dune",
+  "title": "Dune",
+  "author": "Frank Herbert",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Frank Herbert · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Pensò: I giorni sono colmi di un dolce ronzio, quando vi sono abbastanza api che lavorano per te."
+   },
+   {
+    "type": "paragraph",
+    "text": "Scoprì di non poter più odiare né il Bene Gesserit né l’Imperatore e neppure gli stessi Harkonnen."
+   },
+   {
+    "type": "paragraph",
+    "text": "tutti coinvolti nell’ineluttabile spinta della razza a rinnovare la propria eredità dispersa, incrociandosi, mescolando le stirpi in un gigantesco ribollire genetico."
+   },
+   {
+    "type": "paragraph",
+    "text": "Le tenebre, pensò. Un ricordo cieco. Aguzzi le orecchie alla ricerca dell’orda selvaggia, delle urla di coloro che hanno dato la caccia ai tuoi antenati in un passato così antico che soltanto le nostre cellule più primitive lo ricordano. Le orecchie vedono, le narici vedono. Qualche istante dopo Paul la raggiunse:"
+   },
+   {
+    "type": "paragraph",
+    "text": "«Pesante è la pietra e densa la sabbia; ma non sono nulla al confronto della furia di un pazzo.» – Volete dire che non farete"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ho visto il tempo livellare le montagne Nella sua ricerca e nella sua fame di me."
+   },
+   {
+    "type": "paragraph",
+    "text": "mio amico – disse Paul. – Credo"
+   },
+   {
+    "type": "paragraph",
+    "text": "Chi può distruggere una cosa, la controlla – replicò Paul."
+   },
+   {
+    "type": "paragraph",
+    "text": "profeti hanno l’abitudine di morire di morte violenta.»"
+   }
+  ]
+ },
+ {
+  "id": "quote-girls-made-of-snow-and-glass",
+  "title": "Girls Made of Snow and Glass",
+  "author": "Melissa Bashardoust",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Melissa Bashardoust · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "If you’re delicate, it means no one has tried to break you.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Your heart was shaped to survive, not to love,"
+   },
+   {
+    "type": "paragraph",
+    "text": "and your mother was selfish: she was incapable of loving someone who could never love her back.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "No one will ever love me anyway, so what’s the point in playing nice?"
+   },
+   {
+    "type": "paragraph",
+    "text": "It was a fair trade: she gave them something pleasing to stare at, and they gave her approval, acceptance, even affection. If they love you for anything, it will be for your beauty."
+   },
+   {
+    "type": "paragraph",
+    "text": "With her beauty, she had made people pay attention to her, to notice her without mocking her. But a queen— A queen had the power to make people love her."
+   },
+   {
+    "type": "paragraph",
+    "text": "What am I doing this for? she wondered now, and as always, a voice in her head answered, To feel alive. But this time there was another voice, one she had never heard before, and it offered a different answer: To die."
+   },
+   {
+    "type": "paragraph",
+    "text": "what she didn’t have, she would create."
+   },
+   {
+    "type": "paragraph",
+    "text": "“I need you to teach me what it means to be in love—what it looks like, how it feels. Love me, as best as you can, and I will learn from you.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "she understood now why gods were always said to be jealous."
+   },
+   {
+    "type": "paragraph",
+    "text": "If she shone brightly enough on the outside, could she blind everyone to what lay underneath?"
+   },
+   {
+    "type": "paragraph",
+    "text": "Because I made him and I can destroy him."
+   },
+   {
+    "type": "paragraph",
+    "text": "That was one of the tricks she’d learned from their walks together, to speak bold words in a demure manner. Pointing your chin downward encouraged a man to lift it up again. Stumbling while walking invited him to give you his arm. Faltering over words made him listen more closely, his eyes drawn to your lips. Weakness was more enticing than any seduction."
+   }
+  ]
+ },
+ {
+  "id": "quote-gods-of-jade-and-shadow",
+  "title": "Gods of Jade and Shadow",
+  "author": "Silvia Moreno-Garcia",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Silvia Moreno-Garcia · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "The pull of the familiar was strong, but stronger was curiosity and the blind optimism of youth that demanded go now, go quickly."
+   },
+   {
+    "type": "paragraph",
+    "text": "Like many young people, ultimately she saw herself as a completely new creature, a creation that had sprung from no ancient soils."
+   },
+   {
+    "type": "paragraph",
+    "text": "“That means you don’t dream,” she said. “Dreams are for mortals.” “Why?” “Because they must die.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“Words are seeds, Casiopea. With words you embroider narratives, and the narratives breed myths, and there’s power in the myth. Yes, the things you name have power,” he said."
+   },
+   {
+    "type": "paragraph",
+    "text": "“You’ll wish to return to this moment of perfection when you were the embodiment of all promises.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "The nature of hate is mysterious. It can gnaw at the heart for an eon, then depart when one expected it to remain as immobile as a mountain. But even mountains erode."
+   }
+  ]
+ },
+ {
+  "id": "quote-grishaverse",
+  "title": "Grishaverse",
+  "author": "Leigh Bardugo",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Leigh Bardugo · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Maybe love was a superstition, a prayer we said to keep the truth of loneliness at bay",
+    "group": 16
+   },
+   {
+    "type": "paragraph",
+    "text": "Fine. Make me your villain.",
+    "group": 16
+   },
+   {
+    "type": "paragraph",
+    "text": "I will not let him put himself beyond redemption.",
+    "group": 16
+   },
+   {
+    "type": "paragraph",
+    "text": "\"The ox feels the yoke\", she says, \"but does the bird feel the weight of its wings?\"",
+    "group": 16
+   },
+   {
+    "type": "paragraph",
+    "text": "\"Why won't you leave me alone?\"\n\"Then I'd be alone, too\"",
+    "group": 16
+   },
+   {
+    "type": "paragraph",
+    "text": "\"Yuyeh sesh. Despise your heart.\n  Ni weh sesh. I have no heart\"",
+    "group": 16
+   },
+   {
+    "type": "paragraph",
+    "text": "Everyone mourns the first blossom. Who will grieve the rest who fall?",
+    "group": 16
+   },
+   {
+    "type": "paragraph",
+    "text": "\"Na razhrusha'ya. E'ya razrushost. I am not ruined. I am ruination\"\n\"Remind me to stay on your good side\"\n\"Darling,\" she said, turning one scarred cheek to me, then the other, \"I don't have a good side anymore\".",
+    "group": 16
+   },
+   {
+    "type": "paragraph",
+    "text": "I will strip away all that you know, all that you love, until you have no shelter but me.",
+    "group": 16
+   },
+   {
+    "type": "paragraph",
+    "text": "Let me make a mark on this world before I leave it.",
+    "group": 16
+   },
+   {
+    "type": "paragraph",
+    "text": "Honesty was much like herbal tea - something well-meaning people recommended when they were out of better options.",
+    "group": 16
+   },
+   {
+    "type": "paragraph",
+    "text": "This country. They can't even hang a man right.",
+    "group": 16
+   },
+   {
+    "type": "paragraph",
+    "text": "Our first job is always to survive. I won't apologize for it.",
+    "group": 16
+   },
+   {
+    "type": "paragraph",
+    "text": "Most women suffer thorns for the sake of the flowers. But we who would wield power adorn ourselves in flowers to hide the sting of our thorns.",
+    "group": 16
+   },
+   {
+    "type": "paragraph",
+    "text": "You are strong enough to survive the fall.",
+    "group": 16
+   },
+   {
+    "type": "paragraph",
+    "text": "They would build a new world together.\nBut first they had to burn the old one down.",
+    "group": 16
+   },
+   {
+    "type": "paragraph",
+    "text": "Everyone mourns the first blossom.\nWho will weep for the rest that fall?\nI will remain to sing for you\nLong after the spring has gone.\nKing of scars"
+   }
+  ]
+ },
+ {
+  "id": "quote-principe-crudele",
+  "title": "Il principe crudele",
+  "author": "Holly Black",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Holly Black · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Ora che mi sono spinta fino all'orlo, voglio solo cadere.",
+    "group": 31
+   },
+   {
+    "type": "paragraph",
+    "text": "Se non potrò essere migliore di loro, diventerò molto peggio di loro.\nIf I cannot be better than them, I will become so much worse.",
+    "group": 31
+   },
+   {
+    "type": "paragraph",
+    "text": "In fondo, essere nati mortali è come essere nati già morti.",
+    "group": 31
+   },
+   {
+    "type": "paragraph",
+    "text": "Prina non sapevo fino a dove avrei potuto spingermi. Adesso credo di avere la risposta. Andrò più lontano che posso. Andrò oltre.",
+    "group": 31
+   },
+   {
+    "type": "paragraph",
+    "text": "Penso a cosa significhi essere la cattiva della storia.",
+    "group": 31
+   },
+   {
+    "type": "paragraph",
+    "text": "Adesso credo di avere la risposta. Andrò più lontano che posso. Andrò oltre."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ma tutti vogliamo cose stupide. E non significa che dobbiamo per forza ottenerle."
+   },
+   {
+    "type": "paragraph",
+    "text": "«Perché la tua fortuna è terribile e la mia è grande. Fai quello che ti dico e ritarderò il piacere di farti del male.»"
+   },
+   {
+    "type": "paragraph",
+    "text": "Invece di aver paura, saranno loro a temermi."
+   },
+   {
+    "type": "paragraph",
+    "text": "Sappiamo entrambi in cosa sono brava, ho appena inseguito mia sorella con una spada al piano di sotto. Ma farlo con talento, è un’altra cosa."
+   },
+   {
+    "type": "paragraph",
+    "text": "Nessuno sospetta della sfortuna."
+   },
+   {
+    "type": "paragraph",
+    "text": "L’aspetto strano dell’ambizione è questo: puoi prenderla come una febbre, ma poi non è facile liberarsene."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ma soprattutto ti odio perché ti penso. Spesso. È disgustoso e non riesco a evitarlo.»"
+   },
+   {
+    "type": "paragraph",
+    "text": "«Mi vuoi veramente» gli dico, così vicina da sentire il calore del suo respiro. «E odi volerlo.»"
+   },
+   {
+    "type": "paragraph",
+    "text": "Rabbrividisco come immagino succeda quando qualcuno ti cammina sulla tomba."
+   },
+   {
+    "type": "paragraph",
+    "text": "Le sue mani si muovono lentamente perché vorrebbe fermarsi. Però non vuole. Non vuole volerlo."
+   },
+   {
+    "type": "paragraph",
+    "text": "Mi piace tutto nel baciarlo. Quella sensazione familiare di paura, la consapevolezza che lo sto punendo, la prova che lui vuole me."
+   },
+   {
+    "type": "paragraph",
+    "text": "E capisco che una volta che hai baciato qualcuno, ti prende una voglia irresistibile di baciarlo ancora, per quanto l’idea sembrasse terribile la prima volta."
+   },
+   {
+    "type": "paragraph",
+    "text": "La parte arrotondata. Rabbrividisco e chiudo gli occhi nonostante il bruciante senso di vergogna. Cardan continua a parlare, ma poi si rende conto di quello che sta facendo e ritrae la mano. Adesso ci vergogniamo entrambi."
+   }
+  ]
+ },
+ {
+  "id": "quote-il-re-malvagio",
+  "title": "Il re malvagio",
+  "author": "Holly Black",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Holly Black · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Sono belli e terribili e, per quanto possano disprezzare la mia mortalità o sbeffeggiarla, io sono quassù e loro invece no."
+   },
+   {
+    "type": "paragraph",
+    "text": "«Ho sentito dire che per i mortali la sensazione di innamorarsi è molto simile alla sensazione che si prova davanti alla paura."
+   },
+   {
+    "type": "paragraph",
+    "text": "Il cuore batte forte, i sensi sono allertati, ti prende"
+   },
+   {
+    "type": "paragraph",
+    "text": "uno stordimento, ti vengono le..."
+   },
+   {
+    "type": "paragraph",
+    "text": "«Chi mi guarda le spalle può sempre infilzarmi con un coltello» gli ricordo."
+   },
+   {
+    "type": "paragraph",
+    "text": "Osservare la sua paura mi riempie di una soddisfazione quasi voluttuosa. Io, che ho avuto poco potere nella vita, devo guardarmi da quella sensazione. Il potere mi dà alla testa troppo in fretta, come il vino del mondo magico."
+   },
+   {
+    "type": "paragraph",
+    "text": "Il potere è di chi se lo prende."
+   },
+   {
+    "type": "paragraph",
+    "text": "«Ti stai srotolando come un rocchetto. Che succede quando non c’è più filo?» «Ne filerò dell’altro» replico io restando sulla sua metafora."
+   },
+   {
+    "type": "paragraph",
+    "text": "Appena se n’è andata, prendo i miei animali di peluche e me li metto vicino, sul tappeto."
+   },
+   {
+    "type": "paragraph",
+    "text": "Lancio loro un’ultima, lunga occhiata e poi, uno dopo l’altro, li getto nel fuoco. Non sono più una bambina e non ho più bisogno di conforto."
+   },
+   {
+    "type": "paragraph",
+    "text": "Il mio corpo si è abituato e adesso reclama quello che dovrebbe rigettare."
+   },
+   {
+    "type": "paragraph",
+    "text": "«Per un attimo» dice «mi sono chiesto se non fossi stata tu a tirarmi quelle frecce.» Io lo guardo male. «E cosa ti ha fatto pensare che non fossi stata io?» «Il fatto che non mi abbiano colpito» replica guardandomi."
+   },
+   {
+    "type": "paragraph",
+    "text": "«Baciami ancora» dice ubriaco e folle. «Baciami finché non ne potrò più.»"
+   },
+   {
+    "type": "paragraph",
+    "text": "Lui ti odia. Anche se ti desidera, lui ti odia. Forse ti odia proprio per quello."
+   },
+   {
+    "type": "paragraph",
+    "text": "«Se sei la malattia, immagino che tu non possa essere anche la cura.»"
+   },
+   {
+    "type": "paragraph",
+    "text": "«Vuoi sapere cosa ho fatto per diventare il suo braccio destro?» le chiedo piegandomi verso di lei, così vicino da farle sentire il calore del mio alito. «L’ho baciato sulla bocca e poi l’ho minacciato di baciarlo di nuovo se non avesse fatto esattamente quello che volevo.»"
+   },
+   {
+    "type": "paragraph",
+    "text": "Il potere è contagioso. Il potere divora."
+   },
+   {
+    "type": "paragraph",
+    "text": "«Non c’è niente di più dolce» dice baciandola sul dorso «di quel che manca.»"
+   },
+   {
+    "type": "paragraph",
+    "text": "di tutto ciò che mi ha fatto, farmi innamorare così di lui è in assoluto la peggiore."
+   },
+   {
+    "type": "paragraph",
+    "text": "«La tua ridicola famiglia potrebbe stupirsi di scoprire che non tutto si risolve uccidendo» mi grida Locke. «Ne saremmo stupiti anche noi» gli grido andandomene."
+   },
+   {
+    "type": "paragraph",
+    "text": "Penso che forse non bisognerebbe esagerare con il desiderio. Forse è come il mitridatismo. Forse ho assunto una dose letale quando avrei dovuto avvelenarmi lentamente, un bacio alla volta."
+   },
+   {
+    "type": "paragraph",
+    "text": "“Uccidilo” mi dice una parte di me, una parte che mi ricordo dalla sera in cui l’ho fatto prigioniero. “Uccidilo prima che ti faccia innamorare di lui.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "«È quello l’amore?» gli chiedo. «Se non è amore» mi dice «è qualcosa di molto simile.»"
+   },
+   {
+    "type": "paragraph",
+    "text": "Se non potevo avere la sua benevolenza, avrei avuto la sua collera."
+   },
+   {
+    "type": "paragraph",
+    "text": "Non sapevo se ti desideravo o se volevo che sparissi dalla mia vista per smettere di sentirmi come mi sentivo, e questo mi rendeva ancora più odioso. Ma quando sei sparita, sparita veramente sotto le onde, mi sono detestato come mai prima.»"
+   },
+   {
+    "type": "paragraph",
+    "text": "Lei pensa che io sia giovane e incapace e vuole prendermi le misure.»"
+   },
+   {
+    "type": "paragraph",
+    "text": "«Facciamole vedere che non sono un Sommo Re incapace.» «E come?» «Bella domanda» mi risponde. «Perché temo che abbia ragione.»"
+   },
+   {
+    "type": "paragraph",
+    "text": "In un duello il punto non è combattere bene, ma vincere."
+   },
+   {
+    "type": "paragraph",
+    "text": "Dalla sua arteria parte uno schizzo di sangue che finisce sul mio braccio e sull’erba. Brilla sul pugnale. Balekin si accascia a terra scomposto. Accade tutto così in fretta. Troppo in fretta. Voglio avere qualche reazione. Voglio tremare o sentirmi nauseata. Voglio essere il tipo di persona che comincia a piangere. Voglio essere chiunque tranne la persona che sono, che si guarda in giro per essere sicura che nessuna la veda, che pulisce il pugnale nella terra, che si pulisce le mani sui vestiti e scappa prima che accorrano le guardie."
+   },
+   {
+    "type": "paragraph",
+    "text": "Devi essere abbastanza forte da colpire e colpire e colpire ancora senza stancarti. La prima lezione è acquisire quella forza."
+   }
+  ]
+ },
+ {
+  "id": "quote-il-regno-corrotto",
+  "title": "Il regno corrotto",
+  "author": "Leigh Bardugo",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Leigh Bardugo · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "“Noi affrontiamo la paura” le aveva detto. “Noi salutiamo la visitatrice inaspettata e ascoltiamo quello che ha da dirci."
+   },
+   {
+    "type": "paragraph",
+    "text": "arriva, qualcosa sta per succedere.”"
+   }
+  ]
+ },
+ {
+  "id": "quote-viaggio-di-halla",
+  "title": "Il viaggio di Halla",
+  "author": "Naomi Mitchison",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Naomi Mitchison · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "«E le pettinerete i capelli ogni sera, sire?». «Li pettinerò con i miei stessi artigli», disse il drago. «Perché vedo che la bimba ha i capelli color dell’oro, che è l’unico colore giusto per i capelli»."
+   },
+   {
+    "type": "paragraph",
+    "text": "Gli uccelli non hanno affatto ricordi, ma è il ricordo ad avere loro, costringendoli a compiere, ciecamente e di buon grado, delle azioni bizzarre, facendogli intraprendere viaggi di migliaia di chilometri in mezzo a ogni genere di pericolo, oppure fissando rotte aeree verso e dai propri nidi in modo che, se i nidi fossero stati spostati soltanto di poco, la memoria avrebbe incessantemente impedito loro anche il più piccolo cambiamento capace di salvare le uova e i pulcini esposti al gelo."
+   },
+   {
+    "type": "paragraph",
+    "text": "I bracciali oscillavano pesantemente e davano alle braccia la consapevolezza dell’oro."
+   },
+   {
+    "type": "paragraph",
+    "text": "«Coloro che vivono nelle caverne, muoiono nelle caverne», rispose il dio, «e l’amore del Vagabondo è per i vagabondi»."
+   },
+   {
+    "type": "paragraph",
+    "text": "«Viaggia leggera, piccola mia, come viaggia leggero il Vagabondo, e il suo amore sarà con te»."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ma lui la lasciò andare delicatamente e Halla capì che era soltanto la sua ferita che parlava alle cicatrici che lei stessa portava su di sé."
+   },
+   {
+    "type": "paragraph",
+    "text": "«La prima cosa», disse amaramente Tarkan Der, «è ricordare tutto quello che ci ha detto Padre John sull’inchinarci, baciare il pavimento e comportarci come animali». «Nessun animale bacia il pavimento», disse Halla, «soltanto gli uomini»."
+   },
+   {
+    "type": "paragraph",
+    "text": "Era come se non volesse che lei fosse il tipo di donna che si ferma a parlare con i basilischi."
+   },
+   {
+    "type": "paragraph",
+    "text": "Nessuno può viaggiare leggero con una casa sulle spalle, nemmeno una chiocciola."
+   }
+  ]
+ },
+ {
+  "id": "quote-imagine-me",
+  "title": "Imagine Me",
+  "author": "Tahereh Mafi",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Tahereh Mafi · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Warner smelled like sugar, like decadence. I felt drunk on joy. I don’t want to wait, he said, taking my hand. Squeezing it. Let’s not wait."
+   },
+   {
+    "type": "paragraph",
+    "text": "“It’s hard to describe. It’s a pleasure so close to pain I sometimes can’t tell the two apart.” “That sounds awful.” “No,” he says. “It’s exquisite.” “I love you.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "I have eyes, two, feel them, rolling back and forth, around and around in my skull I have lips, two, feel them, wet and and heavy, pry them open have teeth, many, tongue, one and fingers, ten, count them onetwothreefourfive, again on the other side strange, ssstrange to have a tongue, sstrange it’s a sssstrange ssort of thing, a strange ssssssssssortofthing loneliness         it creeps up on you"
+   },
+   {
+    "type": "paragraph",
+    "text": "quiet         and still, sits by your side in the dark, strokes your hair as you sleep wrapssitself around your bones squeezing sotightyoualmostcan’t breathe almost can’t hear the pulse racing in your blood as it rush, rushes up your skin touches its lips to the soft hairs at the back of your neck loneliness is a strangesortof thinga sstrangesortofthing an old friend standing beside you in the mirror screaming you’re notenoughneverenough never ever enough sssssometimes it just won’t"
+   },
+   {
+    "type": "paragraph",
+    "text": "let     ..."
+   },
+   {
+    "type": "paragraph",
+    "text": "But       buried in the din is a single scream so steady it goes every day unheard. We see, but do not understand the way it stutters hearts, clenches jaws, curls fingers into fists. It’s a surprise, always a surprise, when it finally stops screaming long enough to speak. Fingers tremble. Flowers die. The sun flinches, the stars expire."
+   },
+   {
+    "type": "paragraph",
+    "text": "Kill me"
+   },
+   {
+    "type": "paragraph",
+    "text": "We are flies—gathering, swarming—bulging eyes and fragile bones flittering nervously toward imagined destinies. We hurl our bodies at the panes of tantalizing windows, aching for the world promised on the other side. Day after day we drag injured wings and eyes and organs around the same four walls; open or closed, the exits elude us. We hope to be rescued by a breeze, hoping for a chance to see the sun. Decades pass. Centuries stack together."
+   },
+   {
+    "type": "paragraph",
+    "text": "Our bruised bodies still careen through the air. We continue to hurl ourselves at promises."
+   },
+   {
+    "type": "paragraph",
+    "text": "repetition, in the repetition that underscores our lives. It is only in the desperate seconds before death that we realize the windows against which we bro..."
+   },
+   {
+    "type": "paragraph",
+    "text": "Come back to life, love I’ll be here when you wake up"
+   },
+   {
+    "type": "paragraph",
+    "text": "A spare. That’s all I ever was, I realize. A spare part kept in captivity. A backup weapon in the case that all else failed. Shatter me. Break glass in case of emergency."
+   },
+   {
+    "type": "paragraph",
+    "text": "“You don’t want to hear me say congratulations?” “No, I don’t want to hear you say I told you so.” “Yes, but I did fucking tell you so, didn’t I?”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Not just the regular kind of hungry, either, but that desperate hunger that’s so hungry it doesn’t even feel like hunger anymore."
+   },
+   {
+    "type": "paragraph",
+    "text": "“Besides, if I paid attention to every single person who found me attractive I’d never have time for anything else.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“Wow,” I say. “Your humility is a fucking inspiration.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Do you maybe want to, like, wash a little bit of the blood off your face before we eat?” Warner glares at me in response. I hold up my hands. “Okay. Cool. That’s fine.” I point at him. “Actually, I heard that blood’s good for you. You know—organic. Antioxidants and shit. Very popular with vampires.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“Do you still remember how to do this? Or did you need me to feed you?” I stab a piece of tofu and point it in his direction. “Say ah. The tofu choo choo is coming.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“Amelia was a psycho, Castle wants to be BFFs"
+   },
+   {
+    "type": "paragraph",
+    "text": "with Anderson, Warner has midnight fantasies about killing people, and Castle made Amelia think that Warner is a lost little bunny trying to find his way home.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "But sometimes I think—sometimes I wonder—if I were a monster—surely, I would feel it by now? I would feel angry and vicious and vengeful. I’d know blind rage and bloodlust and a need for vindication. Instead I feel an abyss within me that’s so deep, so dark I can’t see within it; I can’t see what it holds. I do not know what I am or what might happen to me. I do not know what I might do again."
+   },
+   {
+    "type": "paragraph",
+    "text": "“Besides, we don’t love him for his jokes, do we, Nazeera?” The two of them lock eyes for a moment. “We love him for his heart.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "I imagine Me extraordinary, unbroken the girl who shocked herself by surviving, the girl who loved herself through learning, the girl who respected her skin, understood her worth, found her strength s t r o n g         s t r o n g e r strongest"
+   },
+   {
+    "type": "paragraph",
+    "text": "Imagine me master of my own universe I am everything I ever dreamed of"
+   },
+   {
+    "type": "paragraph",
+    "text": "“Hey,” Nazeera says, her voice suddenly close."
+   },
+   {
+    "type": "paragraph",
+    "text": "so please don’t get yourself killed, okay?”"
+   },
+   {
+    "type": "paragraph",
+    "text": "I’ll be fine.” “You’re not going to be fine,” I hiss. “She’s going to kill you.” “That’s fine, too.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Run, Juliette run faster, run until your bones break and your shins split and your muscles atrophy Run run run until you can’t hear their feet behind you Run until you drop dead. Make sure your heart stops before they ever reach you. Before they ever touch you. Run, I said."
+   },
+   {
+    "type": "paragraph",
+    "text": "“You know my name,” he says softly. “You’ve always known me, love. I’ve always known you."
+   },
+   {
+    "type": "paragraph",
+    "text": "To the world, she is formidable. To me? She is the world."
+   }
+  ]
+ },
+ {
+  "id": "quote-iron-flame",
+  "title": "Iron Flame",
+  "author": "Rebecca Yarros",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Rebecca Yarros · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "“But at one point Xaden chose her.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“And at one point, you thought gruel was a satisfactory meal, until you grew some teeth and found the rest of the world’s food waiting."
+   },
+   {
+    "type": "paragraph",
+    "text": "The problem with mankind is we too often find our souls to be a fair price for power."
+   }
+  ]
+ },
+ {
+  "id": "quote-katabasis",
+  "title": "Katabasis",
+  "author": "R.F. Kuang",
+  "genre": "Fantasy & science fiction",
+  "kicker": "R.F. Kuang · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "They would forgive an ailing body, Peter determined, so long as they were intimidated by the mind. And oh, what a mind he would become."
+   },
+   {
+    "type": "paragraph",
+    "text": "No, she did not want to fade into those churning depths. Refused to petrify into comatose forest. She wanted to crash brilliantly against something, and when she went she wanted to leave a mark."
+   },
+   {
+    "type": "paragraph",
+    "text": "Life is an activity that’s got to be sustained. You have to fight for it. Otherwise it’s no life at all."
+   },
+   {
+    "type": "paragraph",
+    "text": "And she would not repeat that same mistake; to remain here, whittling away until all that mattered was puzzles and abstractions. She had outshone at puzzles and abstractions her entire life, and still she had not learned a single thing about how to live."
+   }
+  ]
+ },
+ {
+  "id": "quote-messia-di-dune",
+  "title": "Messia di Dune",
+  "author": "Frank Herbert",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Frank Herbert · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "La costituzione è la mobilitazione di un potere sociale privo di coscienza. Schiaccia sia il più grande che il più misero, cancellando ogni dignità e individualità. Il suo punto di equilibrio è instabile, e non ha limiti. Io, al contrario, ho i miei limiti."
+   },
+   {
+    "type": "paragraph",
+    "text": "Qui giace un Dio caduto. La sua caduta è stata tremenda. Noi ci siamo limitati a erigere il suo piedistallo: alto e stretto."
+   },
+   {
+    "type": "paragraph",
+    "text": "L’involuto vocabolario del legalismo è nato dalla necessità di nascondere ai nostri occhi la violenza che intendiamo usare fra noi. Privare un uomo di un’ora della sua vita... privarlo di tutta la sua vita: è soltanto una differenza di sfumature. In ambedue i casi gli abbiamo usato violenza, abbiamo sperperato le sue energie. Elaborati eufemismi possono nascondere la vostra volontà di uccidere, ma ogni impiego della forza contro un altro individuo si traduce sempre nell’ultima presunzione: «Mi nutro della tua energia.»"
+   },
+   {
+    "type": "paragraph",
+    "text": "Cos’è dunque una legge? Un controllo? La legge filtra il caos, e che cosa lascia gocciolare? La serenità? La legge... il nostro più grande ideale e la nostra vigliaccheria più grande. Non guardare troppo da vicino la legge. Fallo, e vi scoprirai le interpretazioni razionalizzate, la casistica legale, i precedenti di comodo. Sì, vi troverai la serenità, che è soltanto un altro modo di chiamare la morte."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ineluttabilmente, le vostre leggi finiscono per"
+   },
+   {
+    "type": "paragraph",
+    "text": "sostituirsi alla morale, alla coscienza, perfino alla religione in nome della quale siete convinti di governare."
+   }
+  ]
+ },
+ {
+  "id": "quote-nevernight-1",
+  "title": "Nevernight. Mai dimenticare",
+  "author": "Jay Kristoff",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Jay Kristoff · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Il succo è che due tipi di persone vivono in questo mondo o in qualunque altro: quelli che scappano e quelli che combattono. La vostra gente ha molti termini per questi ultimi. Furia omicida. Istinto assassino. Più palle che cervello."
+   },
+   {
+    "type": "paragraph",
+    "text": "«Un traditore è semplicemente un patriota dalla parte sbagliata rispetto a chi vince.»"
+   }
+  ]
+ },
+ {
+  "id": "quote-noi",
+  "title": "Noi",
+  "author": "Evgenij Zamjatin",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Evgenij Zamjatin · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Se essi non comprenderanno che noi portiamo loro la felicità matematicamente esatta, è nostro dovere costringerli ad essere felici.",
+    "group": 29
+   },
+   {
+    "type": "paragraph",
+    "text": "Perché il senso profondo della danza è appunto nell'assoluta dipendenza este- tica ad una costrizione ideale. E se è vero che i nostri antenati si abbandonavano alla danza nei momenti più ispirati della loro vita (i misteri religiosi, le parate mi- litari), ciò significa una cosa sola: che questo istinto di costrizione è sempre ed organicamente esistito nell'uomo, e noi, nella nostra vita attuale, ne abbiamo la consapevolezza...",
+    "group": 29
+   },
+   {
+    "type": "paragraph",
+    "text": "Non è forse ancora chiaro che la bea- titudine e l'invidia sono il numeratore e il denominatore di quella frazione chia- mata felicità?",
+    "group": 29
+   },
+   {
+    "type": "paragraph",
+    "text": "\"L'amore e la fame dominano il mondo\". Ergo: per domi- nare il mondo, l'uomo deve dominare i dominatori del mondo.",
+    "group": 29
+   },
+   {
+    "type": "paragraph",
+    "text": "La li- bertà e la delinquenza sono così in- dissolubilmente legate tra loro come... mettiamo, il movimento dell'aereo e la sua velocità; la velocità dell'aereo se la velocità dell'aereo = 0, l'aereo non si muove; se la libertà dell'uomo = 0, egli non commette delitti. È chiaro.",
+    "group": 29
+   },
+   {
+    "type": "paragraph",
+    "text": "La conoscenza, convinta di essere esatta, si chiama fede.",
+    "group": 29
+   },
+   {
+    "type": "paragraph",
+    "text": "Gli dei sono diventati come noi, ergo noi siamo diventati come dei.",
+    "group": 29
+   },
+   {
+    "type": "paragraph",
+    "text": "Tutto è imbevuto del tenero sangue solare, tutto è vivo: vive e morbide le pietre; vivo e caldo il ferro; vivi e sorridenti gli uomini.",
+    "group": 29
+   },
+   {
+    "type": "paragraph",
+    "text": "La matematica e la morte non sbagliano mai.",
+    "group": 29
+   },
+   {
+    "type": "paragraph",
+    "text": "Solo gli antichi conoscevano la pietà a causa della scarsa conoscenza dell'aritmetica: noi la consideriamo ridicola.",
+    "group": 29
+   },
+   {
+    "type": "paragraph",
+    "text": "La sola via naturale dalla nullità alla grandezza, sta nel dimenticare che si è un grammo per sentirsi la milionesima parte di una tonnellata.",
+    "group": 29
+   },
+   {
+    "type": "paragraph",
+    "text": "\"Noi\" deriviamo da Dio, ma\"Io\" dal diavolo.",
+    "group": 29
+   },
+   {
+    "type": "paragraph",
+    "text": "Ma è anche il fiorire pur sempre una malattia? Il bocciolo che si schiude, non prova anch'esso dolore? E non ci pensate al fatto che lo spermatozoo sia il più terribile dei microbi?",
+    "group": 29
+   },
+   {
+    "type": "paragraph",
+    "text": "L'uomo è come un romanzo: fino all'ultima pagina non sai come finisce. Altrimenti non varrebbe la pena di leggere...",
+    "group": 29
+   },
+   {
+    "type": "paragraph",
+    "text": "E le stelle sembrano essere delle gocce di geludo sudore argenteo... Ed ecco la sinistra notte, insoppor- tabilmente chiara, nera, stellare, solare. Come se foste diventati improvvisa- mente sordi: voi vedete le trombe suo- nare, ma le vedete soltanto, le trombe sono mute, silenziose. E così era il sole - muto.",
+    "group": 29
+   },
+   {
+    "type": "paragraph",
+    "text": "E lo stesso Dio cri- stiano, il più misericordioso, che lenta- mente brucia nel fuoco infernale tutti i ribelli, non è forse un carnefice?",
+    "group": 29
+   },
+   {
+    "type": "paragraph",
+    "text": "L'antico sogno del paradiso... Ri- cordate; nel paradiso non si conoscono i desideri, non si conoscono la pietà e l'amore, là sono tutti beati perché non hanno fantasia (e solo per questo sono beati) - angeli, servi di Dio...",
+    "group": 29
+   },
+   {
+    "type": "paragraph",
+    "text": "Ma nessuno sente, nessuno sente come grido io: \"Salva- temi, salvatemi!\" ecco, oh, se avessi una madre, come l'avevano gli antichi: ecco mia madre. Oh, se per lei io non fossi il Costruttore dell'Integrale, non fossi il numero D-503, non fossi una molecola dello Stato Unico, ma un semplice pezzetto umano, un pezzetto di lei pe- stato, schiacciato, buttato via... Oh, sicu- ramente lei, mentre io vengo inchiodato o inchiodo altri sulla croce - che forse poi è la stessa cosa! - lei sentirebbe cer- tamente quello che nessun altro sente e le sue labbra di vecchia, tutte solcate di rughe...",
+    "group": 29
+   },
+   {
+    "type": "paragraph",
+    "text": "nel selvaggio stato di completa libertà."
+   },
+   {
+    "type": "paragraph",
+    "text": "Lo scrivo — e sento: mi ardono le gote. Sì: integrare la grandiosa equazione universale. Sì: raddrizzare la selvaggia curva, raddrizzarla secondo la tangente — asintote — seguendo la linea retta."
+   },
+   {
+    "type": "paragraph",
+    "text": "ad aver vinto il vecchio Dio e la vecchia vita e ad aver creato tutto questo,"
+   },
+   {
+    "type": "paragraph",
+    "text": "la velocità della lingua calcolata a secondi deve essere sempre minore di almeno un secondo alla rapidità del pensiero, e non il contrario."
+   },
+   {
+    "type": "paragraph",
+    "text": "tutta la storia dell’umanità, per quanto la conosciamo, è la storia del passaggio dalle forme nomadi a quelle sempre più sedentarie."
+   },
+   {
+    "type": "paragraph",
+    "text": "Lo stato (per umanità) proibiva di uccidere il singolo individuo e non proibiva di uccidere mezzo milione di uomini."
+   },
+   {
+    "type": "paragraph",
+    "text": "Non è ridicolo conoscere l’arte del giardinaggio, della pollicoltura e della pescicoltura (abbiamo dati precisi che essi conoscevano tutto ciò) e di non saper arrivare all’ultimo gradino di questa scala logica: la puericultura."
+   },
+   {
+    "type": "paragraph",
+    "text": "eternamente lavati dalla luce."
+   },
+   {
+    "type": "paragraph",
+    "text": "“L’amore e la fame dominano il mondo”. Ergo: per dominare il mondo, l’uomo deve dominare i dominatori del mondo."
+   },
+   {
+    "type": "paragraph",
+    "text": "Non è forse ancora chiaro che la beatitudine e l’invidia sono il numeratore e il denominatore di quella frazione chiamata felicità?"
+   },
+   {
+    "type": "paragraph",
+    "text": "È naturale che, avendo sottomesso la Fame (algebricamente = la somma dei beni esterni), lo Stato Unico procedesse contro l’altro dominatore del mondo, contro l’Amore. Finalmente, anche questo elemento fu alla fine sconfitto, cioè organizzato, matematicamente, e oltre trecento anni fa fu proclamata la nostra storica “Lex sexualis”: “ognuno dei numeri ha diritto, come prodotto sessuale, a un altro numero a fini sessuali”."
+   },
+   {
+    "type": "paragraph",
+    "text": "Mi venne un’idea: e cioè che l’uomo è costruito così stupidamente come quegli assurdi “appartamenti”, che hanno teste umane opache con solo piccolissime finestre per veder dentro gli occhi. Lei sembrò indovinare — si voltò: “Allora, ecco i miei occhi. Che ne dite?” (Tutto questo, naturalmente, in silenzio)."
+   },
+   {
+    "type": "paragraph",
+    "text": "La libertà e la delinquenza sono così indissolubilmente legate tra loro come... mettiamo, il movimento dell’aereo e la sua velocità; la velocità dell’aereo — se la velocità dell’aereo = 0, l’aereo non si muove; se la libertà dell’uomo = 0, egli non commette delitti. È chiaro."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ma loro erano al servizio di un Dio assurdo, ignoto, noi serviamo un Dio sensato, noto nei minimi dettagli; il loro Dio non pretese niente da loro, ad eccezione di eterne, tormentose ricerche; il loro Dio non immaginò niente di più saggio che, chissà perché,"
+   },
+   {
+    "type": "paragraph",
+    "text": "chiedere loro di sacrificarsi — noi invece portiamo al nostro Dio, lo Stato Unico, un sacrificio sereno, meditato e ragionevole."
+   },
+   {
+    "type": "paragraph",
+    "text": "La conoscenza, convinta di essere assolutamente esatta, si chiama fede."
+   },
+   {
+    "type": "paragraph",
+    "text": "Tutto il mondo era una sola donna impossibile da abbracciare e noi eravamo ancora nel suo grembo, non eravamo ancora nati, maturavamo con gioia."
+   },
+   {
+    "type": "paragraph",
+    "text": "pesante carico di ineluttabile felicità che egli porterà lassù, a voi, sconosciuti, a voi che cercate continuamente senza mai trovare."
+   },
+   {
+    "type": "paragraph",
+    "text": "“Vanno male le vostre cose! A quanto pare, vi si è formata un’anima.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "e la matematica e la morte non si sbagliano mai."
+   },
+   {
+    "type": "paragraph",
+    "text": "Voi, uraniani — severi e neri come antichi spagnoli, che sapevano salire sui roghi con saggezza — voi state zitti, se non sbaglio, voi state dalla mia parte."
+   },
+   {
+    "type": "paragraph",
+    "text": "E che strana cosa, considerarmi soltanto come l’ombra di qualcuno. Forse, voi siete tutti mie ombre! Non vi ho forse reso proprio io abitanti di queste mie pagine, che solo poco tempo fa erano dei fogli bianchi vuoti?"
+   },
+   {
+    "type": "paragraph",
+    "text": "nel puro azzurro del mattino, sul quale non s’erano ancora asciugate le lacrime della notte, c’era una macchia quasi impercettibile, ora oscura, ora rivestita di raggi."
+   },
+   {
+    "type": "paragraph",
+    "text": "Non ci sarà mai un’ultima rivoluzione, le rivoluzioni sono senza fine."
+   },
+   {
+    "type": "paragraph",
+    "text": "E i filosofi coraggiosi sono bambini. Bisogna che sia sempre così: e poi?”"
+   },
+   {
+    "type": "paragraph",
+    "text": "le stelle sembrano essere delle gocce di gelido sudore argenteo..."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ed ecco la sinistra notte, insopportabilmente chiara, nera, stellare, solare. Come se foste diventati improvvisamente sordi: voi vedete le trombe suonare, ma le vedete soltanto, le trombe sono mute, silenziose. E così era il sole-muto."
+   },
+   {
+    "type": "paragraph",
+    "text": "E lo stesso Dio cristiano, il più misericordioso, che lentamente brucia nel fuoco infernale tutti i ribelli, non è forse un carnefice?"
+   },
+   {
+    "type": "paragraph",
+    "text": "L’antico sogno del paradiso... Ricordate; nel paradiso non si conoscono i desideri, non si conoscono la pietà e l’amore, là sono tutti beati perché non hanno fantasia (e solo per questo sono beati) — angeli, servi di Dio..."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ma nessuno sente, nessuno sente come grido io: “Salvatemi, salvatemi!” ecco, oh, se avessi una madre, come l’avevano gli antichi: ecco mia madre. Oh, se per lei io non fossi il Costruttore dell’Integrale, non fossi il numero D-503, non fossi una molecola dello Stato Unico, ma un semplice pezzetto umano, un pezzetto di lei — pestato, schiacciato, buttato via... Oh, sicuramente lei, mentre io vengo inchiodato o inchiodo altri sulla croce — che forse poi è la stessa cosa! — lei sentirebbe certamente quello che nessun altro sente e le sue labbra di vecchia, tutte solcate di rughe..."
+   },
+   {
+    "type": "paragraph",
+    "text": "(Non so quale. Forse tutto il sommario è questo: una sigaretta gettata via.)"
+   }
+  ]
+ },
+ {
+  "id": "quote-oltre-i-confini-del-tempo",
+  "title": "Oltre i confini del tempo",
+  "author": "Amabile Giusti",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Amabile Giusti · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Non c’è nulla di più imbarazzante dell’idea di essere derise per chi è abituato a deridere."
+   },
+   {
+    "type": "paragraph",
+    "text": "«C’è sempre un ma, in tutte le cose che ci uniscono e ci separano.»"
+   },
+   {
+    "type": "paragraph",
+    "text": "Poiché chi ha conosciuto il dolore non può certo ridere di chi soffre."
+   },
+   {
+    "type": "paragraph",
+    "text": "Aveva capito che non si può rimanere legati per sempre a un ricordo, che l’amore ha bisogno di nutrimento, che i sogni non resistono all’imperiosa luce dell’alba e che le promesse pronunciate da un bugiardo sanno di sangue e di sale."
+   },
+   {
+    "type": "paragraph",
+    "text": "«Mai scherzare con l’orgoglio di un uomo. Credo che molti presunti eroi del passato fossero solo miti personaggi offesi da una donna imprudente.»"
+   },
+   {
+    "type": "paragraph",
+    "text": "«A mio modo ti amo, Ody.» In un altro tempo, in un altro momento, l’altra Ody, con quelle parole, avrebbe imparato a volare. Si sarebbe fatta confondere e annebbiare, sarebbe morta e risorta e morta ancora. Col cuore aperto, palpitante come un orologio meccanico. Questa Ody aveva perso il disincanto. Questa Ody voleva di più, voleva l’Amore, non una specie di amore."
+   },
+   {
+    "type": "paragraph",
+    "text": "Era bello come qualcuno che è sempre stato bello, ma poi è partito, e quando torna ti pare più bello di prima. Era bello come ogni primo, e ultimo amore."
+   },
+   {
+    "type": "paragraph",
+    "text": "più piangeva più si sentiva viva, e più si sentiva viva più desiderava essere morta."
+   },
+   {
+    "type": "paragraph",
+    "text": "Le Megere erano un incrocio tra Sirene e Arpie. Per natura avevano un aspetto rivoltante, ma quando incontravano un incauto cavaliere, abbastanza sciocco da smarrirsi da quelle parti, erano abili a tramutarsi in donne bellissime, con l’intento di accoppiarsi per perpetuare la specie, e poi divorarlo. Non nascevano mai maschi, tra le Megere, ed era necessario per loro costringere i viandanti a contatti che quelli avrebbero volentieri evitato."
+   },
+   {
+    "type": "paragraph",
+    "text": "poiché, fondamentalmente, non erano di indole crudele e agivano in tal modo solo per garantirsi la sopravvivenza, al termine del loro pasto umano scoppiavano in lacrime di pentimento, e quelle lacrime, accumulatesi nei secoli dentro una conca, avevano originato l’omonimo acquitrino."
+   },
+   {
+    "type": "paragraph",
+    "text": "«Lascia perdere il cuore! È la testa che bisogna assecondare! Il ragionamento! Il cuore porta alla sconfitta, all’umiliazione, alla solitudine. Occorre riflettere sulle cose, far vincere l’orgoglio e la dignità!"
+   },
+   {
+    "type": "paragraph",
+    "text": "Non farlo rimanere, non farlo rimanere. Se glielo permetterai, non tornerai mai più indietro. Lo amerai fino alla fine dei tuoi giorni."
+   },
+   {
+    "type": "paragraph",
+    "text": "Lo amo già fino alla fine dei miei giorni."
+   },
+   {
+    "type": "paragraph",
+    "text": "«Ti amo. Senza finzioni. Senza dannati misteri. Ti amo e basta»."
+   },
+   {
+    "type": "paragraph",
+    "text": "E io cosa farò? Non ne aveva idea, sentiva solo il cuore pesante come un blocco di marmo. Anche il suo corpo si rifiutava di collaborare. Non aveva fame e non aveva sete. Il suo corpo voleva morire. Si girò ancora su se stessa, chiuse gli occhi, e aspettò che il destino dei vinti facesse il suo corso."
+   },
+   {
+    "type": "paragraph",
+    "text": "Era questo, crescere?"
+   },
+   {
+    "type": "paragraph",
+    "text": "per il passato, aggrapparsi disperatamente al presente per paura che il futuro, con le sue incognite, irrompesse troppo in fretta? Era questo?"
+   }
+  ]
+ },
+ {
+  "id": "quote-oltre-il-coraggio-del-sacrificio",
+  "title": "Oltre il coraggio del sacrificio",
+  "author": "Amabile Giusti",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Amabile Giusti · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Non ci sono posti meravigliosi o orridi in assoluto, ma dipende da quello che accade, dalla gente, dai ricordi che mettiamo insieme."
+   },
+   {
+    "type": "paragraph",
+    "text": "Sono vigliacca, ma, quando si ha una ferita che non guarisce, occorre evitare i coltelli."
+   },
+   {
+    "type": "paragraph",
+    "text": "La vera se stessa voleva risponderle un fulmineo sì, lo amo, e non soltanto ancora, lo amo sempre, lo amerò sempre, fino a quando sarò viva su questa terra di lacrime e sogni assassinati. Lo amo e mi manca e ho paura per lui, e anche se respiro e faccio cose e sembro imparentata col sorriso, sono soltanto una che sa fingere bene, benino, male, ma ci prova."
+   },
+   {
+    "type": "paragraph",
+    "text": "Un affetto senza altruismo è un falso affetto"
+   },
+   {
+    "type": "paragraph",
+    "text": "Le parve di diventare fluida e flessuosa, creta calda, vetro plasmato a forma di calice che desidera traboccare, cuore diviso a metà che cerca la sua parte mancante, inverno senza la neve, estate senza la luce."
+   },
+   {
+    "type": "paragraph",
+    "text": "In fondo l’amore non esiste. È un’idiozia per ubriaconi che guardano la luna e per dementi che perdono la bussola."
+   },
+   {
+    "type": "paragraph",
+    "text": "Le menzogne sulle labbra delle ragazzine erano bugie mezze bianche. Facevano parte della libertà. Nessuna delle due mentiva per svago. Era solo un modo per crescere lasciando alle madri l’illusione di non crescere affatto. Un giorno o l’altro l’arcano sarebbe stato svelato, e le madri avrebbero avuto paura."
+   },
+   {
+    "type": "paragraph",
+    "text": "Lei stessa si sentiva persa in uno spazio infinito, come una stella vecchia implosa, abbandonata in mezzo a una galassia piena di un infinito niente."
+   },
+   {
+    "type": "paragraph",
+    "text": "La solitudine era parte di lei, carne e sangue del medesimo cuore. La solitudine era una cellula, nel suo corpo di ragazzina contusa."
+   },
+   {
+    "type": "paragraph",
+    "text": "Durante il viaggio pensò a se stessa, alla bambina imbranata di quattro anni prima, e ringraziò e maledì il destino, la vita, amò e odiò ciò che l’aveva resa più matura, più sicura, più grande, tutto il bene e il male che l’avevano costretta a trovare le parole, a non incespicare con le emozioni, a non lasciarsi seppellire dalle piene, ad accantonare il guscio, per diventare quasi donna."
+   },
+   {
+    "type": "paragraph",
+    "text": "quando rideva smettere di amarlo era un’impresa eroica."
+   },
+   {
+    "type": "paragraph",
+    "text": "Hai un cuore troppo grande per metterci dei paletti,"
+   },
+   {
+    "type": "paragraph",
+    "text": "quando si sta male si tende a leggere con difficoltà nel proprio cuore, a pensare al passato e idealizzarlo. È facile quando il presente pesa: ieri diventa magico quando oggi è difficile."
+   },
+   {
+    "type": "paragraph",
+    "text": "Si abbracciò a Jacko come se fosse la sua vita, la sua zattera, ancora e per sempre il suo Nord, il suo Sud, il suo Est e il suo Ovest."
+   }
+  ]
+ },
+ {
+  "id": "quote-oltre-le-catene-dell-orgoglio",
+  "title": "Oltre le catene dell'orgoglio",
+  "author": "Amabile Giusti",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Amabile Giusti · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Mia madre dice sempre che una brava ragazza non fa morbose domande, ma una ragazza ancora più brava non si mette nelle condizioni che le vengano fatte."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ciò che non seppe, fu che lui attese fuori dalla sua finestra per quasi un’ora. Udì il suo pianto e le frasi consolanti di sua madre. Immobile, col freddo della notte che gli artigliava il viso, le spalle appoggiate alla facciata della casa, furioso con se stesso, andò via solo quando la pioggia cominciò ad abbattersi sugli alberi, solo dopo che i suoi capelli furono completamente bagnati, e solo dopo aver avuto la sconcertante certezza di avere commesso uno degli errori più gravi di tutta la sua vita."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ma i vivi sono spesso egoisti e banali, credono che quando muore una persona malata, brutta o solitaria debba essersi uccisa, perché per voler vivere si deve essere per forza sani, attraenti e simpatici!"
+   },
+   {
+    "type": "paragraph",
+    "text": "rivelargli che l’amore che provava era troppo forte per permettere a una timida rabbia o una parvenza di odio di durare più di un tramonto."
+   },
+   {
+    "type": "paragraph",
+    "text": "Era come dover rinunciare alla cioccolata quando tutto il mondo profumava di cacao."
+   },
+   {
+    "type": "paragraph",
+    "text": "«Ti piace?» Cosa avrebbe potuto risponderle? Sì, è un discreto fusto, e mi fa il filo come un tessitore, ma io sono così scema da sbavare per quel cafone di tuo fratello?"
+   },
+   {
+    "type": "paragraph",
+    "text": "scorda chi potrai amare scorda adesso chi già ami."
+   },
+   {
+    "type": "paragraph",
+    "text": "per poter usare il suo petto come giaciglio, il suo braccio come recinto e il suo profumo come cuscino."
+   },
+   {
+    "type": "paragraph",
+    "text": "«L’amore, perché è questo, anche se ho provato a chiamarlo con altri nomi, è questo. L’amore, questo mostro affamato, mi sta indebolendo, mi sta uccidendo."
+   },
+   {
+    "type": "paragraph",
+    "text": "Cosa pensi di fare? Chiuderti in una scatola e attendere che la vita passi? Poi potrai dire d’essere stato un uomo tutto d’un pezzo, forte, formidabile ma senza sentimenti."
+   },
+   {
+    "type": "paragraph",
+    "text": "finché potrò scapperò, ma dalla morte, non dalla vita!»"
+   },
+   {
+    "type": "paragraph",
+    "text": "Di sicuro aveva capito male, per colpa di quel maledetto mal di testa. Chissà cosa aveva detto davvero. Certamente non ciò che credeva di aver sentito. Certamente non le aveva sussurrato: «Morirei per te»."
+   },
+   {
+    "type": "paragraph",
+    "text": "La facilità ad innamorarsi, che è propria delle donne, non può significare che voi sapete amare di più. Voi siete prede di molti piccoli fuochi, mentre un uomo si innamora veramente con maggiore difficoltà, ma quando è preso, nessun sentimento femminile potrà eguagliarlo.»"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ogni volta, quando si ripeteva la storia, lei era destinata a morire e c’era sempre una pagina in cui avrebbe supplicato un pugnale di riposare nel suo petto."
+   },
+   {
+    "type": "paragraph",
+    "text": "viene per tutti un momento in cui la vita si spacca, e le scelte possono essere giuste o sbagliate ma provocare comunque un male indicibile."
+   },
+   {
+    "type": "paragraph",
+    "text": "Emily Dickinson. Declamando: L’altro giorno ho perso un mondo, qualcuno lo ha trovato? Lo si riconosce dal diadema di stelle che gli incornicia la fronte..."
+   },
+   {
+    "type": "paragraph",
+    "text": "La loro amicizia era morta, e non è d’uso che i morti muoiano più di una volta."
+   },
+   {
+    "type": "paragraph",
+    "text": "Avrebbe voluto che qualcuno le giurasse che esistevano cose buone e durevoli, sentimenti ispirati e sinceri, capaci di andare oltre le sue debolezze e la sua incapacità evidente di suscitarli."
+   },
+   {
+    "type": "paragraph",
+    "text": "Avrebbe voluto crescere presto, subito, imparare un milione di cose a velocità accelerata, smetterla di essere inerme per colpa di quella disperata e inconcludente giovinezza."
+   },
+   {
+    "type": "paragraph",
+    "text": "E allo stesso tempo tornare bambina, un’altra bambina, non più una cosina piccola e magra che correva nel temporale aggrappata a sua madre, ma una bambina serena sotto il sole, i..."
+   },
+   {
+    "type": "paragraph",
+    "text": "Era come stare sul ciglio di un pozzo, dentro il quale poteva esserci di tutto, fiori e fiamme, erba e spine, cuscini di seta e un tappeto di lame, era come avere paura e allo stesso tempo volersi tuffare in quel buio, per capire, per scoprire."
+   },
+   {
+    "type": "paragraph",
+    "text": "Vorrei che mi amassi, ma se non puoi, almeno trattami come se fossi una donna e non una reliquia. Smettila di crocifiggerti ogni volta che mi baci e ti piace baciarmi."
+   },
+   {
+    "type": "paragraph",
+    "text": "Sei una ragazzina, la tua innocenza mi abbaglia e mi spaventa, non voglio contaminarla, non voglio distruggerla. Mi attrai, come negarlo? Mi piaci, mi sorprendi, mi sconvolgi. Ero dannatamente geloso quando stavi con Jordy e lo sono anche adesso, al pensiero che starai con qualcun altro, qualcuno che non sono io. Vorrei farlo a pezzi questo qualcuno e, allo stesso tempo, spero che arrivi, che ti porti via, che ti salvi da me."
+   },
+   {
+    "type": "paragraph",
+    "text": "L’amore la invadeva come un nemico, scavava trincee nel suo petto, accendeva falò nel suo grembo, faceva esplodere ordigni tra i suoi pensieri."
+   },
+   {
+    "type": "paragraph",
+    "text": "«Stai attenta. Ma non crescere troppo, ti prego.»"
+   },
+   {
+    "type": "paragraph",
+    "text": "Piango perché so che ce la farò."
+   },
+   {
+    "type": "paragraph",
+    "text": "Perché io, pur sapendo che il tuo è l’atteggiamento giusto, voglio che mi aspetti e che ti comporti bene e che non guardi nessuno e che non ami nessuno e che pensi a me in ogni istante senza trovare sollievo. Voglio rivelarti ciò che non sai sul mio conto, e voglio che mi accetti senza battere ciglio, voglio che tu mi dica che non ti importa, che non sono un mostro. Voglio tutto questo."
+   }
+  ]
+ },
+ {
+  "id": "quote-poison-s-kiss",
+  "title": "Poison's Kiss",
+  "author": "Breeana Shields",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Breeana Shields · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "I press my thumb against the fruit and it yields slightly."
+   },
+   {
+    "type": "paragraph",
+    "text": "know something is ready to be devoured, when it gives just a little under pressure. It’s the same with people."
+   }
+  ]
+ },
+ {
+  "id": "quote-realm-breaker",
+  "title": "Realm Breaker",
+  "author": "Victoria Aveyard",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Victoria Aveyard · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "“Today, we fight for tomorrow.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "picked"
+   }
+  ]
+ },
+ {
+  "id": "quote-rule-of-wolves",
+  "title": "Rule of Wolves",
+  "author": "Leigh Bardugo",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Leigh Bardugo · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "“Men who see too much have a way of losing their eyes.” “And queens who trust too little have a way of losing their thrones.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "His groom had suggested it wasn’t appropriate for a king to ride out on a horse named Punchline,"
+   },
+   {
+    "type": "paragraph",
+    "text": "But kings did what they wished; bastards did what they must."
+   },
+   {
+    "type": "paragraph",
+    "text": "“You will invite me to a fine dinner. We’ll both drink too much wine. You’ll get me to talk about myself, the pressures of my position, the sadness of my past. Perhaps I’ll shed a tear or two. You’ll listen sensitively and astutely and somehow discover my secret self. Something like that?” “Well, not precisely. But … yes!” He leaned forward. “I want to know the true you, Zoya.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "If Ravka needed her to be gracious, she would damn well be gracious."
+   },
+   {
+    "type": "paragraph",
+    "text": "“People only say that when they know it won’t last.” “Of course it won’t last,” said Zoya. “What does?” “True love?” suggested Tamar. “Great art?” said Tolya. “A proper grudge,” replied Zoya."
+   },
+   {
+    "type": "paragraph",
+    "text": "The dragon knows how small human lives are, how wearying. They are fireflies. Sparks that dwindle in the night, while we burn on and on.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Death is my gift, Nina thought, and I do not fear the lost."
+   },
+   {
+    "type": "paragraph",
+    "text": "“I can keep hope in my heart and a blade in my hand.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "No one takes care to guard against a dull blade."
+   },
+   {
+    "type": "paragraph",
+    "text": "I will forever be the weapon in your hand, the fighter at your side, the friend who awaits your return.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“I have no queen, no king, and no country,” said Tolya. “I have only ever had what I believe.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Let the hounds give chase. I do not fear death, because I command it.’”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Not my brave girl. There are some hearts that beat stronger than others."
+   },
+   {
+    "type": "paragraph",
+    "text": "We are the dragon. We do not lie down to die."
+   },
+   {
+    "type": "paragraph",
+    "text": "When the larder was bare, when her husband couldn’t find work, when her hands cracked from taking in the neighbors’ washing. This is what love does."
+   },
+   {
+    "type": "paragraph",
+    "text": "Grief was the shadow love left when it was gone."
+   },
+   {
+    "type": "paragraph",
+    "text": "Real power frightens them.” She’d waved at the painted altarpiece. “They want the illusion of it. An image on a wall, silent and safe.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "He would teach the world awe."
+   },
+   {
+    "type": "paragraph",
+    "text": "Because I find I don’t want to fight for a future if I can’t find a way to make a future with you."
+   },
+   {
+    "type": "paragraph",
+    "text": "You chose your path. You walked it. You hoped to find a way home again."
+   },
+   {
+    "type": "paragraph",
+    "text": "I will give you a conflagration. I will give you a new name for fire."
+   },
+   {
+    "type": "paragraph",
+    "text": "“Why does it matter?” asked Nikolai. “Because unlike Kaz, I have a conscience.” “I have a conscience,” said Kaz. “It just knows when to keep its mouth shut.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“You take your time or you take your chances,”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“I’m not susceptible to flattery, only stacks of cash."
+   },
+   {
+    "type": "paragraph",
+    "text": "“A word of advice, from one bastard to another: Sometimes it’s best to let the demon have its day.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“Ask me to be brave, not safe,”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Love was on the other side and it was terrifying. Open the door."
+   },
+   {
+    "type": "paragraph",
+    "text": "“Everyone mourns the first blossom,” Mayu said softly. “Who will weep for the rest that fall?” “I will remain to sing for you,” Tamar continued the poem. Tolya placed a hand to his heart. “Long after the spring has gone.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Why think of the next world when she was in this one?"
+   },
+   {
+    "type": "paragraph",
+    "text": "“My name is Aleksander Morozova,” he said, his voice echoing through the clearing. “But I have had a hundred names and I have committed a thousand crimes.” The monks placed their hands upon the roots of the tree, the trunk, the hanging boughs. The Darkling spread his arms wide, his lean body pale in the winter light. “I am not sorry.” The great tree’s bark began to move and shift. They’re Fabrikators, Nikolai realized, watching the monks concentrate. All of them. “I do not repent!” said the Darkling."
+   }
+  ]
+ },
+ {
+  "id": "quote-serpent-dove",
+  "title": "Serpent & Dove",
+  "author": "Shelby Mahurin",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Shelby Mahurin · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "“My mistress hired them as security.” “Security?” Coco scoffed, reaching into her coat for her own knife. Andre bared his teeth. “Since when is voyeurism considered security?”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Death is the kindest of their torments—a gift bestowed only to those who have earned it."
+   },
+   {
+    "type": "paragraph",
+    "text": "“Why are you dressed like a man?” “Have you ever worn a corset?” I spun around to face him, reattaching my mustache with as much dignity as I could muster. “I doubt you’d ask such a question if you had. Trousers are infinitely more freeing.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ah. Chasseurs were holy men. He probably thought me the devil. He wouldn’t have been wrong."
+   },
+   {
+    "type": "paragraph",
+    "text": "“Are you a courtesan, then?”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“Alas, no, and hearts all over Cesarine are breaking for it.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“As if God could be a woman.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "for it is better to marry than to burn with passion.’"
+   }
+  ]
+ },
+ {
+  "id": "quote-shades-of-magic",
+  "title": "Shades of Magic",
+  "author": "V. E. Schwab",
+  "genre": "Fantasy & science fiction",
+  "kicker": "V. E. Schwab · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "There has to be more. I have to be more.",
+    "group": 39
+   },
+   {
+    "type": "paragraph",
+    "text": "A life worth having is a life worth taking.",
+    "group": 39
+   },
+   {
+    "type": "paragraph",
+    "text": "I'd rather die on an adventure than living standing still.",
+    "group": 39
+   },
+   {
+    "type": "paragraph",
+    "text": "\"I'm not going to die\", she said \"not till I've seen it\".\n\"Seen what?\"\nHer smile widened. \"Everything.\"",
+    "group": 39
+   },
+   {
+    "type": "paragraph",
+    "text": "For the ones who fight their way forward.",
+    "group": 39
+   },
+   {
+    "type": "paragraph",
+    "text": "Whatever I am, she tought, pressing her hand to the wall, let it be enough.",
+    "group": 39
+   },
+   {
+    "type": "paragraph",
+    "text": "No one suffers as beautifully as you.",
+    "group": 39
+   },
+   {
+    "type": "paragraph",
+    "text": "Power required corruption, and corruption rewarded power.",
+    "group": 39
+   },
+   {
+    "type": "paragraph",
+    "text": "Better safe than sorry.",
+    "group": 39
+   },
+   {
+    "type": "paragraph",
+    "text": "We don't choose who we are, but we choose what we do.",
+    "group": 39
+   },
+   {
+    "type": "paragraph",
+    "text": "I will wear your body through the streets until it burns.",
+    "group": 39
+   }
+  ]
+ },
+ {
+  "id": "quote-the-bronzed-beasts",
+  "title": "The Bronzed Beasts",
+  "author": "Roshani Chokshi",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Roshani Chokshi · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "There was power in knowing not just how to move through the world, but how to make the world move around you."
+   },
+   {
+    "type": "paragraph",
+    "text": "Venice seemed like a place half-sculpted from a child’s daydream. It was a floating city knitted all over with marble bridges, full of sunken doors wearing the faces of grinning gods."
+   },
+   {
+    "type": "paragraph",
+    "text": "Holding on to him would be like trying to wrestle down the moon."
+   },
+   {
+    "type": "paragraph",
+    "text": "Hope was an exercise in delusion."
+   }
+  ]
+ },
+ {
+  "id": "quote-the-burning-god",
+  "title": "The Burning God",
+  "author": "R.F. Kuang",
+  "genre": "Fantasy & science fiction",
+  "kicker": "R.F. Kuang · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Hate was a funny thing. It gnawed at her insides like poison. It made every muscle in her body tense, made her veins boil so hot she thought her head might split in half, and yet it fueled everything she did. Hate was its own kind of fire and if you had nothing else, it kept you warm."
+   },
+   {
+    "type": "paragraph",
+    "text": "Maybe no one was truly a beast. Maybe that was just how murder became possible. You took away someone’s humanity, and then you killed them."
+   },
+   {
+    "type": "paragraph",
+    "text": "“You’re my bitch now, Souji."
+   },
+   {
+    "type": "paragraph",
+    "text": "The best plans were a secret until their execution. The hidden knife cut the deepest."
+   },
+   {
+    "type": "paragraph",
+    "text": "They would drown them in their blood."
+   },
+   {
+    "type": "paragraph",
+    "text": "“You don’t fix hurts by pretending they never happened. You treat them like infected wounds. You dig deep with a burning knife and gouge out the rotten flesh and then, maybe, you have a chance to heal.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“They’re skinning people alive,” Venka said. “Because they traded little girls for food rations.” “Oh. Fair enough.” Venka flicked an invisible speck of dust from her wrist. “I hope they castrated them, too.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“It doesn’t go away. It never will. But when it hurts, lean into it. It’s so much harder to stay alive. That doesn’t mean you don’t deserve to live. It means you’re brave.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Here we are, they said. Watch us thrive. We’ve escaped the past, and we own the future."
+   },
+   {
+    "type": "paragraph",
+    "text": "This wasn’t about lust, this was about power. This was about possession. He wanted to dominate her just so that later he could crow that he had."
+   },
+   {
+    "type": "paragraph",
+    "text": "“People are attracted to power, darling. They can’t help themselves. Power seduces. Exert it, make a show of it, and they’ll follow you.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Kill your rivals on sight.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "The Hesperians understand culture as a straight line.” Daji dragged her finger through the air. “One starting point, and one destination. They are at the end of the line. They loved the Mugenese because they came close. But any culture or state that diverges is necessarily inferior. We are inferior, until we speak, dress, act, and worship just like them.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Jiang whistled. “Well, that’s not a prison.” “It’s worse,” Rin said. “That’s a church.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "It wasn’t about the violence. It was about the power."
+   },
+   {
+    "type": "paragraph",
+    "text": "“He got plucky,” Daji said. “I turned him to mincemeat and sent him back to Vaisra in a dumpling basket.” Jiang arched an eyebrow. “Darling, fucking what?”"
+   },
+   {
+    "type": "paragraph",
+    "text": "She understood now what she needed to do to cling to power: submerge the world in chaos, and forge her authority from the broken pieces."
+   },
+   {
+    "type": "paragraph",
+    "text": "The point of revenge wasn’t to heal. The point was that the exhilaration, however temporary, drowned out the hurt."
+   },
+   {
+    "type": "paragraph",
+    "text": "You were only ever fighting to survive, Gurubai. I was fighting to win. And history doesn’t favor stability, it favors initiative.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“You cunt,” Souji gasped. “I love the way you talk to me,” she cooed."
+   },
+   {
+    "type": "paragraph",
+    "text": "Through love or hate, adoration or fear, she would have them one way or another."
+   },
+   {
+    "type": "paragraph",
+    "text": "I’m not crawling into oblivion with a whimper,"
+   },
+   {
+    "type": "paragraph",
+    "text": "he didn’t know whether he dreamed of transforming into a butterfly at night, or whether he was always living in a butterfly’s dream. This world is a butterfly’s dream. This world is the gods’ dream. And when we dream of the gods, that just means we’ve woken up. Does that make sense?”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Small wonder Nezha had chosen his Republic over her. She’d have done the same in a heartbeat. Enjoy your Republic, she thought, fingers curling against the cold armrest. Enjoy it while it lasts, Young Marshal. Take a good look at your splendor, and remember well how it feels. Because I am coming to burn it all down beneath you."
+   },
+   {
+    "type": "paragraph",
+    "text": "Yet, Rin supposed, lovers could still inflict that kind of violence on each other. Hadn’t Riga loved Daji? Hadn’t Jiang loved Tseveri? Hadn’t Nezha once loved her?"
+   },
+   {
+    "type": "paragraph",
+    "text": "that the universe was a waking dream, a fragile and mutable thing, a blur of colors shaped by the unpredictable whims of divinity."
+   },
+   {
+    "type": "paragraph",
+    "text": "“You can still love your weapons,” Altan said. “You can beat them into shape and then watch them destroy themselves and know that it was all fully necessary, but that doesn’t mean you can’t love them, too.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "He always looked so different in the moonlight."
+   },
+   {
+    "type": "paragraph",
+    "text": "Overnight, she had become as close to a god as a mortal could be. I’ve reached behind the canvas, she thought. And now I hold the brush."
+   },
+   {
+    "type": "paragraph",
+    "text": "Take what you want, it said. I’ll hate you for it. But I’ll love you forever. I can’t help but love you. Ruin me, ruin us, and I’ll let you."
+   },
+   {
+    "type": "paragraph",
+    "text": "He knew exactly what choice she’d made and what she’d intended. And that made everything—hating her, loving her, surviving her—so much harder. Fix this."
+   },
+   {
+    "type": "paragraph",
+    "text": "Fix this? Fix this? What did he have left to work with? She’d broken everything."
+   },
+   {
+    "type": "paragraph",
+    "text": "She was a goddess. She was a monster. She’d nearly destroyed this country. And then she’d given it one last, gasping chance to live."
+   }
+  ]
+ },
+ {
+  "id": "quote-the-city-of-brass",
+  "title": "The City of Brass",
+  "author": "S.A. Chakraborty",
+  "genre": "Fantasy & science fiction",
+  "kicker": "S.A. Chakraborty · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "“You’re some kind of thief, then?” “That’s a very narrow-minded way of looking at it. I prefer to think of myself as a merchant of delicate tasks.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“I’m not sleeping alongside you in some temple dedicated to fish orgies.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "but she also knew the best time to negotiate was when your mark was desperate."
+   },
+   {
+    "type": "paragraph",
+    "text": "“Can I swim?” he snapped, as if the very idea offended him. “Can you burn?”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“It’s not haunted,” Wajed countered. “It simply … misses its founding family.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "stairs vanished under me the last time I was there, uncle,” Ali pointed out. “The water in the fountains turns to blood so often that people don’t drink it.” “So it misses them a lot.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“Someone steals from me, I steal from others, and I’m sure the people I stole from will eventually take something that doesn’t belong to them."
+   },
+   {
+    "type": "paragraph",
+    "text": "he was eager to escape for a cup of tea so strong it could hold a spoon upright."
+   },
+   {
+    "type": "paragraph",
+    "text": "There was something about the silence and lonely beauty of the fresh snowfall that made the solitude more intense."
+   },
+   {
+    "type": "paragraph",
+    "text": "He’s the literal enemy of the people you’re about to ask for sanctuary, and you want to add this to the ties already binding you? Only a fool would do such a thing. She kissed him."
+   },
+   {
+    "type": "paragraph",
+    "text": "But it is said that when a man and woman are alone in a closed room, their third companion is the devil.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ali drew up, looking indignant. “You should not be here, Afshin."
+   },
+   {
+    "type": "paragraph",
+    "text": "Nahida’s time is precious. Only those who are ill or injured—” Dara abruptly raised a fist and then smashed it through the heavy, sandblasted glass table. The top shattered, sparkling shards of hazy glass cascading over the Afshin and the floor. He didn’t even flinch; instead, he raised his hand and looked at the jagged pieces of glass embedded in his skin with mock surprise. “There,” he deadpanned. “I’m injured.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“Don’t worry about my reputation,” she said lightly. “I do enough damage on my own.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“Greatness takes time, Banu Nahida. Often the mightiest things have the humblest beginnings.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "for once could you speak like someone with a heart instead of someone peddling stolen goods at the bazaar?”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“In what world do men and women pay the same price for passion? You’ll be the one blamed."
+   },
+   {
+    "type": "paragraph",
+    "text": "Nahri always smiled at her marks."
+   }
+  ]
+ },
+ {
   "id": "quote-diabolic",
   "title": "The Diabolic",
   "author": "S.J. Kincaid",
@@ -3908,72 +5515,6 @@ window.FN_QUOTE_BOOKS = [
    {
     "type": "paragraph",
     "text": "Together, spoke the Phoenix, we will burn down this world. She slammed her fist against the table. “I am.”"
-   }
-  ]
- },
- {
-  "id": "quote-dune",
-  "title": "Dune",
-  "author": "Frank Herbert",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Frank Herbert · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Pensò: I giorni sono colmi di un dolce ronzio, quando vi sono abbastanza api che lavorano per te."
-   },
-   {
-    "type": "paragraph",
-    "text": "Scoprì di non poter più odiare né il Bene Gesserit né l’Imperatore e neppure gli stessi Harkonnen."
-   },
-   {
-    "type": "paragraph",
-    "text": "tutti coinvolti nell’ineluttabile spinta della razza a rinnovare la propria eredità dispersa, incrociandosi, mescolando le stirpi in un gigantesco ribollire genetico."
-   },
-   {
-    "type": "paragraph",
-    "text": "Le tenebre, pensò. Un ricordo cieco. Aguzzi le orecchie alla ricerca dell’orda selvaggia, delle urla di coloro che hanno dato la caccia ai tuoi antenati in un passato così antico che soltanto le nostre cellule più primitive lo ricordano. Le orecchie vedono, le narici vedono. Qualche istante dopo Paul la raggiunse:"
-   },
-   {
-    "type": "paragraph",
-    "text": "«Pesante è la pietra e densa la sabbia; ma non sono nulla al confronto della furia di un pazzo.» – Volete dire che non farete"
-   },
-   {
-    "type": "paragraph",
-    "text": "Ho visto il tempo livellare le montagne Nella sua ricerca e nella sua fame di me."
-   },
-   {
-    "type": "paragraph",
-    "text": "mio amico – disse Paul. – Credo"
-   },
-   {
-    "type": "paragraph",
-    "text": "Chi può distruggere una cosa, la controlla – replicò Paul."
-   },
-   {
-    "type": "paragraph",
-    "text": "profeti hanno l’abitudine di morire di morte violenta.»"
-   }
-  ]
- },
- {
-  "id": "quote-ember",
-  "title": "An Ember in the Ashes",
-  "author": "Sabaa Tahir",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Sabaa Tahir · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "There is success, and there is failure. The land in between is for those to weak to live."
-   },
-   {
-    "type": "paragraph",
-    "text": "But there are two kinds of guilt, girl: the kind that drowns you until you’re useless, and the kind that fires your soul to purpose."
-   },
-   {
-    "type": "paragraph",
-    "text": "Life is hard enough without having to avoid entire rooms in my own head."
    }
   ]
  },
@@ -4274,322 +5815,6 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
-  "id": "quote-girls-made-of-snow-and-glass",
-  "title": "Girls Made of Snow and Glass",
-  "author": "Melissa Bashardoust",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Melissa Bashardoust · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "If you’re delicate, it means no one has tried to break you.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Your heart was shaped to survive, not to love,"
-   },
-   {
-    "type": "paragraph",
-    "text": "and your mother was selfish: she was incapable of loving someone who could never love her back.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "No one will ever love me anyway, so what’s the point in playing nice?"
-   },
-   {
-    "type": "paragraph",
-    "text": "It was a fair trade: she gave them something pleasing to stare at, and they gave her approval, acceptance, even affection. If they love you for anything, it will be for your beauty."
-   },
-   {
-    "type": "paragraph",
-    "text": "With her beauty, she had made people pay attention to her, to notice her without mocking her. But a queen— A queen had the power to make people love her."
-   },
-   {
-    "type": "paragraph",
-    "text": "What am I doing this for? she wondered now, and as always, a voice in her head answered, To feel alive. But this time there was another voice, one she had never heard before, and it offered a different answer: To die."
-   },
-   {
-    "type": "paragraph",
-    "text": "what she didn’t have, she would create."
-   },
-   {
-    "type": "paragraph",
-    "text": "“I need you to teach me what it means to be in love—what it looks like, how it feels. Love me, as best as you can, and I will learn from you.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "she understood now why gods were always said to be jealous."
-   },
-   {
-    "type": "paragraph",
-    "text": "If she shone brightly enough on the outside, could she blind everyone to what lay underneath?"
-   },
-   {
-    "type": "paragraph",
-    "text": "Because I made him and I can destroy him."
-   },
-   {
-    "type": "paragraph",
-    "text": "That was one of the tricks she’d learned from their walks together, to speak bold words in a demure manner. Pointing your chin downward encouraged a man to lift it up again. Stumbling while walking invited him to give you his arm. Faltering over words made him listen more closely, his eyes drawn to your lips. Weakness was more enticing than any seduction."
-   }
-  ]
- },
- {
-  "id": "quote-gods-of-jade-and-shadow",
-  "title": "Gods of Jade and Shadow",
-  "author": "Silvia Moreno-Garcia",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Silvia Moreno-Garcia · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "The pull of the familiar was strong, but stronger was curiosity and the blind optimism of youth that demanded go now, go quickly."
-   },
-   {
-    "type": "paragraph",
-    "text": "Like many young people, ultimately she saw herself as a completely new creature, a creation that had sprung from no ancient soils."
-   },
-   {
-    "type": "paragraph",
-    "text": "“That means you don’t dream,” she said. “Dreams are for mortals.” “Why?” “Because they must die.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“Words are seeds, Casiopea. With words you embroider narratives, and the narratives breed myths, and there’s power in the myth. Yes, the things you name have power,” he said."
-   },
-   {
-    "type": "paragraph",
-    "text": "“You’ll wish to return to this moment of perfection when you were the embodiment of all promises.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "The nature of hate is mysterious. It can gnaw at the heart for an eon, then depart when one expected it to remain as immobile as a mountain. But even mountains erode."
-   }
-  ]
- },
- {
-  "id": "quote-grishaverse",
-  "title": "Grishaverse",
-  "author": "Leigh Bardugo",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Leigh Bardugo · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Maybe love was a superstition, a prayer we said to keep the truth of loneliness at bay",
-    "group": 16
-   },
-   {
-    "type": "paragraph",
-    "text": "Fine. Make me your villain.",
-    "group": 16
-   },
-   {
-    "type": "paragraph",
-    "text": "I will not let him put himself beyond redemption.",
-    "group": 16
-   },
-   {
-    "type": "paragraph",
-    "text": "\"The ox feels the yoke\", she says, \"but does the bird feel the weight of its wings?\"",
-    "group": 16
-   },
-   {
-    "type": "paragraph",
-    "text": "\"Why won't you leave me alone?\"\n\"Then I'd be alone, too\"",
-    "group": 16
-   },
-   {
-    "type": "paragraph",
-    "text": "\"Yuyeh sesh. Despise your heart.\n  Ni weh sesh. I have no heart\"",
-    "group": 16
-   },
-   {
-    "type": "paragraph",
-    "text": "Everyone mourns the first blossom. Who will grieve the rest who fall?",
-    "group": 16
-   },
-   {
-    "type": "paragraph",
-    "text": "\"Na razhrusha'ya. E'ya razrushost. I am not ruined. I am ruination\"\n\"Remind me to stay on your good side\"\n\"Darling,\" she said, turning one scarred cheek to me, then the other, \"I don't have a good side anymore\".",
-    "group": 16
-   },
-   {
-    "type": "paragraph",
-    "text": "I will strip away all that you know, all that you love, until you have no shelter but me.",
-    "group": 16
-   },
-   {
-    "type": "paragraph",
-    "text": "Let me make a mark on this world before I leave it.",
-    "group": 16
-   },
-   {
-    "type": "paragraph",
-    "text": "Honesty was much like herbal tea - something well-meaning people recommended when they were out of better options.",
-    "group": 16
-   },
-   {
-    "type": "paragraph",
-    "text": "This country. They can't even hang a man right.",
-    "group": 16
-   },
-   {
-    "type": "paragraph",
-    "text": "Our first job is always to survive. I won't apologize for it.",
-    "group": 16
-   },
-   {
-    "type": "paragraph",
-    "text": "Most women suffer thorns for the sake of the flowers. But we who would wield power adorn ourselves in flowers to hide the sting of our thorns.",
-    "group": 16
-   },
-   {
-    "type": "paragraph",
-    "text": "You are strong enough to survive the fall.",
-    "group": 16
-   },
-   {
-    "type": "paragraph",
-    "text": "They would build a new world together.\nBut first they had to burn the old one down.",
-    "group": 16
-   },
-   {
-    "type": "paragraph",
-    "text": "Everyone mourns the first blossom.\nWho will weep for the rest that fall?\nI will remain to sing for you\nLong after the spring has gone.\nKing of scars"
-   }
-  ]
- },
- {
-  "id": "quote-imagine-me",
-  "title": "Imagine Me",
-  "author": "Tahereh Mafi",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Tahereh Mafi · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Warner smelled like sugar, like decadence. I felt drunk on joy. I don’t want to wait, he said, taking my hand. Squeezing it. Let’s not wait."
-   },
-   {
-    "type": "paragraph",
-    "text": "“It’s hard to describe. It’s a pleasure so close to pain I sometimes can’t tell the two apart.” “That sounds awful.” “No,” he says. “It’s exquisite.” “I love you.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "I have eyes, two, feel them, rolling back and forth, around and around in my skull I have lips, two, feel them, wet and and heavy, pry them open have teeth, many, tongue, one and fingers, ten, count them onetwothreefourfive, again on the other side strange, ssstrange to have a tongue, sstrange it’s a sssstrange ssort of thing, a strange ssssssssssortofthing loneliness         it creeps up on you"
-   },
-   {
-    "type": "paragraph",
-    "text": "quiet         and still, sits by your side in the dark, strokes your hair as you sleep wrapssitself around your bones squeezing sotightyoualmostcan’t breathe almost can’t hear the pulse racing in your blood as it rush, rushes up your skin touches its lips to the soft hairs at the back of your neck loneliness is a strangesortof thinga sstrangesortofthing an old friend standing beside you in the mirror screaming you’re notenoughneverenough never ever enough sssssometimes it just won’t"
-   },
-   {
-    "type": "paragraph",
-    "text": "let     ..."
-   },
-   {
-    "type": "paragraph",
-    "text": "But       buried in the din is a single scream so steady it goes every day unheard. We see, but do not understand the way it stutters hearts, clenches jaws, curls fingers into fists. It’s a surprise, always a surprise, when it finally stops screaming long enough to speak. Fingers tremble. Flowers die. The sun flinches, the stars expire."
-   },
-   {
-    "type": "paragraph",
-    "text": "Kill me"
-   },
-   {
-    "type": "paragraph",
-    "text": "We are flies—gathering, swarming—bulging eyes and fragile bones flittering nervously toward imagined destinies. We hurl our bodies at the panes of tantalizing windows, aching for the world promised on the other side. Day after day we drag injured wings and eyes and organs around the same four walls; open or closed, the exits elude us. We hope to be rescued by a breeze, hoping for a chance to see the sun. Decades pass. Centuries stack together."
-   },
-   {
-    "type": "paragraph",
-    "text": "Our bruised bodies still careen through the air. We continue to hurl ourselves at promises."
-   },
-   {
-    "type": "paragraph",
-    "text": "repetition, in the repetition that underscores our lives. It is only in the desperate seconds before death that we realize the windows against which we bro..."
-   },
-   {
-    "type": "paragraph",
-    "text": "Come back to life, love I’ll be here when you wake up"
-   },
-   {
-    "type": "paragraph",
-    "text": "A spare. That’s all I ever was, I realize. A spare part kept in captivity. A backup weapon in the case that all else failed. Shatter me. Break glass in case of emergency."
-   },
-   {
-    "type": "paragraph",
-    "text": "“You don’t want to hear me say congratulations?” “No, I don’t want to hear you say I told you so.” “Yes, but I did fucking tell you so, didn’t I?”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Not just the regular kind of hungry, either, but that desperate hunger that’s so hungry it doesn’t even feel like hunger anymore."
-   },
-   {
-    "type": "paragraph",
-    "text": "“Besides, if I paid attention to every single person who found me attractive I’d never have time for anything else.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“Wow,” I say. “Your humility is a fucking inspiration.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Do you maybe want to, like, wash a little bit of the blood off your face before we eat?” Warner glares at me in response. I hold up my hands. “Okay. Cool. That’s fine.” I point at him. “Actually, I heard that blood’s good for you. You know—organic. Antioxidants and shit. Very popular with vampires.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“Do you still remember how to do this? Or did you need me to feed you?” I stab a piece of tofu and point it in his direction. “Say ah. The tofu choo choo is coming.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“Amelia was a psycho, Castle wants to be BFFs"
-   },
-   {
-    "type": "paragraph",
-    "text": "with Anderson, Warner has midnight fantasies about killing people, and Castle made Amelia think that Warner is a lost little bunny trying to find his way home.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "But sometimes I think—sometimes I wonder—if I were a monster—surely, I would feel it by now? I would feel angry and vicious and vengeful. I’d know blind rage and bloodlust and a need for vindication. Instead I feel an abyss within me that’s so deep, so dark I can’t see within it; I can’t see what it holds. I do not know what I am or what might happen to me. I do not know what I might do again."
-   },
-   {
-    "type": "paragraph",
-    "text": "“Besides, we don’t love him for his jokes, do we, Nazeera?” The two of them lock eyes for a moment. “We love him for his heart.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "I imagine Me extraordinary, unbroken the girl who shocked herself by surviving, the girl who loved herself through learning, the girl who respected her skin, understood her worth, found her strength s t r o n g         s t r o n g e r strongest"
-   },
-   {
-    "type": "paragraph",
-    "text": "Imagine me master of my own universe I am everything I ever dreamed of"
-   },
-   {
-    "type": "paragraph",
-    "text": "“Hey,” Nazeera says, her voice suddenly close."
-   },
-   {
-    "type": "paragraph",
-    "text": "so please don’t get yourself killed, okay?”"
-   },
-   {
-    "type": "paragraph",
-    "text": "I’ll be fine.” “You’re not going to be fine,” I hiss. “She’s going to kill you.” “That’s fine, too.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Run, Juliette run faster, run until your bones break and your shins split and your muscles atrophy Run run run until you can’t hear their feet behind you Run until you drop dead. Make sure your heart stops before they ever reach you. Before they ever touch you. Run, I said."
-   },
-   {
-    "type": "paragraph",
-    "text": "“You know my name,” he says softly. “You’ve always known me, love. I’ve always known you."
-   },
-   {
-    "type": "paragraph",
-    "text": "To the world, she is formidable. To me? She is the world."
-   }
-  ]
- },
- {
   "id": "quote-the-invisible-life-of-addie-larue",
   "title": "The Invisible Life of Addie LaRue",
   "author": "V.E. Schwab",
@@ -4627,27 +5852,6 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
-  "id": "quote-iron-flame",
-  "title": "Iron Flame",
-  "author": "Rebecca Yarros",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Rebecca Yarros · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "“But at one point Xaden chose her.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“And at one point, you thought gruel was a satisfactory meal, until you grew some teeth and found the rest of the world’s food waiting."
-   },
-   {
-    "type": "paragraph",
-    "text": "The problem with mankind is we too often find our souls to be a fair price for power."
-   }
-  ]
- },
- {
   "id": "quote-jasmine-throne",
   "title": "The Jasmine Throne",
   "author": "Tasha Suri",
@@ -4665,31 +5869,6 @@ window.FN_QUOTE_BOOKS = [
    {
     "type": "paragraph",
     "text": "“I’ll stop you. I’ll turn any blade to grass, or to flowers."
-   }
-  ]
- },
- {
-  "id": "quote-katabasis",
-  "title": "Katabasis",
-  "author": "R.F. Kuang",
-  "genre": "Fantasy & science fiction",
-  "kicker": "R.F. Kuang · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "They would forgive an ailing body, Peter determined, so long as they were intimidated by the mind. And oh, what a mind he would become."
-   },
-   {
-    "type": "paragraph",
-    "text": "No, she did not want to fade into those churning depths. Refused to petrify into comatose forest. She wanted to crash brilliantly against something, and when she went she wanted to leave a mark."
-   },
-   {
-    "type": "paragraph",
-    "text": "Life is an activity that’s got to be sustained. You have to fight for it. Otherwise it’s no life at all."
-   },
-   {
-    "type": "paragraph",
-    "text": "And she would not repeat that same mistake; to remain here, whittling away until all that mattered was puzzles and abstractions. She had outshone at puzzles and abstractions her entire life, and still she had not learned a single thing about how to live."
    }
   ]
  },
@@ -4755,39 +5934,6 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
-  "id": "quote-messia-di-dune",
-  "title": "Messia di Dune",
-  "author": "Frank Herbert",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Frank Herbert · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "La costituzione è la mobilitazione di un potere sociale privo di coscienza. Schiaccia sia il più grande che il più misero, cancellando ogni dignità e individualità. Il suo punto di equilibrio è instabile, e non ha limiti. Io, al contrario, ho i miei limiti."
-   },
-   {
-    "type": "paragraph",
-    "text": "Qui giace un Dio caduto. La sua caduta è stata tremenda. Noi ci siamo limitati a erigere il suo piedistallo: alto e stretto."
-   },
-   {
-    "type": "paragraph",
-    "text": "L’involuto vocabolario del legalismo è nato dalla necessità di nascondere ai nostri occhi la violenza che intendiamo usare fra noi. Privare un uomo di un’ora della sua vita... privarlo di tutta la sua vita: è soltanto una differenza di sfumature. In ambedue i casi gli abbiamo usato violenza, abbiamo sperperato le sue energie. Elaborati eufemismi possono nascondere la vostra volontà di uccidere, ma ogni impiego della forza contro un altro individuo si traduce sempre nell’ultima presunzione: «Mi nutro della tua energia.»"
-   },
-   {
-    "type": "paragraph",
-    "text": "Cos’è dunque una legge? Un controllo? La legge filtra il caos, e che cosa lascia gocciolare? La serenità? La legge... il nostro più grande ideale e la nostra vigliaccheria più grande. Non guardare troppo da vicino la legge. Fallo, e vi scoprirai le interpretazioni razionalizzate, la casistica legale, i precedenti di comodo. Sì, vi troverai la serenità, che è soltanto un altro modo di chiamare la morte."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ineluttabilmente, le vostre leggi finiscono per"
-   },
-   {
-    "type": "paragraph",
-    "text": "sostituirsi alla morale, alla coscienza, perfino alla religione in nome della quale siete convinti di governare."
-   }
-  ]
- },
- {
   "id": "quote-name-of-the-wind",
   "title": "The Name of the Wind",
   "author": "Patrick Rothfuss",
@@ -4849,246 +5995,6 @@ window.FN_QUOTE_BOOKS = [
    {
     "type": "paragraph",
     "text": "something of infinitely greater value than a skilled leader: he’d given them an evil to overcome, then he’d let them overcome him. And a citizenry that had vanquished a dictator knew itself capable of any aim it pursued."
-   }
-  ]
- },
- {
-  "id": "quote-nevernight-1",
-  "title": "Nevernight. Mai dimenticare",
-  "author": "Jay Kristoff",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Jay Kristoff · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Il succo è che due tipi di persone vivono in questo mondo o in qualunque altro: quelli che scappano e quelli che combattono. La vostra gente ha molti termini per questi ultimi. Furia omicida. Istinto assassino. Più palle che cervello."
-   },
-   {
-    "type": "paragraph",
-    "text": "«Un traditore è semplicemente un patriota dalla parte sbagliata rispetto a chi vince.»"
-   }
-  ]
- },
- {
-  "id": "quote-noi",
-  "title": "Noi",
-  "author": "Evgenij Zamjatin",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Evgenij Zamjatin · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Se essi non comprenderanno che noi portiamo loro la felicità matematicamente esatta, è nostro dovere costringerli ad essere felici.",
-    "group": 29
-   },
-   {
-    "type": "paragraph",
-    "text": "Perché il senso profondo della danza è appunto nell'assoluta dipendenza este- tica ad una costrizione ideale. E se è vero che i nostri antenati si abbandonavano alla danza nei momenti più ispirati della loro vita (i misteri religiosi, le parate mi- litari), ciò significa una cosa sola: che questo istinto di costrizione è sempre ed organicamente esistito nell'uomo, e noi, nella nostra vita attuale, ne abbiamo la consapevolezza...",
-    "group": 29
-   },
-   {
-    "type": "paragraph",
-    "text": "Non è forse ancora chiaro che la bea- titudine e l'invidia sono il numeratore e il denominatore di quella frazione chia- mata felicità?",
-    "group": 29
-   },
-   {
-    "type": "paragraph",
-    "text": "\"L'amore e la fame dominano il mondo\". Ergo: per domi- nare il mondo, l'uomo deve dominare i dominatori del mondo.",
-    "group": 29
-   },
-   {
-    "type": "paragraph",
-    "text": "La li- bertà e la delinquenza sono così in- dissolubilmente legate tra loro come... mettiamo, il movimento dell'aereo e la sua velocità; la velocità dell'aereo se la velocità dell'aereo = 0, l'aereo non si muove; se la libertà dell'uomo = 0, egli non commette delitti. È chiaro.",
-    "group": 29
-   },
-   {
-    "type": "paragraph",
-    "text": "La conoscenza, convinta di essere esatta, si chiama fede.",
-    "group": 29
-   },
-   {
-    "type": "paragraph",
-    "text": "Gli dei sono diventati come noi, ergo noi siamo diventati come dei.",
-    "group": 29
-   },
-   {
-    "type": "paragraph",
-    "text": "Tutto è imbevuto del tenero sangue solare, tutto è vivo: vive e morbide le pietre; vivo e caldo il ferro; vivi e sorridenti gli uomini.",
-    "group": 29
-   },
-   {
-    "type": "paragraph",
-    "text": "La matematica e la morte non sbagliano mai.",
-    "group": 29
-   },
-   {
-    "type": "paragraph",
-    "text": "Solo gli antichi conoscevano la pietà a causa della scarsa conoscenza dell'aritmetica: noi la consideriamo ridicola.",
-    "group": 29
-   },
-   {
-    "type": "paragraph",
-    "text": "La sola via naturale dalla nullità alla grandezza, sta nel dimenticare che si è un grammo per sentirsi la milionesima parte di una tonnellata.",
-    "group": 29
-   },
-   {
-    "type": "paragraph",
-    "text": "\"Noi\" deriviamo da Dio, ma\"Io\" dal diavolo.",
-    "group": 29
-   },
-   {
-    "type": "paragraph",
-    "text": "Ma è anche il fiorire pur sempre una malattia? Il bocciolo che si schiude, non prova anch'esso dolore? E non ci pensate al fatto che lo spermatozoo sia il più terribile dei microbi?",
-    "group": 29
-   },
-   {
-    "type": "paragraph",
-    "text": "L'uomo è come un romanzo: fino all'ultima pagina non sai come finisce. Altrimenti non varrebbe la pena di leggere...",
-    "group": 29
-   },
-   {
-    "type": "paragraph",
-    "text": "E le stelle sembrano essere delle gocce di geludo sudore argenteo... Ed ecco la sinistra notte, insoppor- tabilmente chiara, nera, stellare, solare. Come se foste diventati improvvisa- mente sordi: voi vedete le trombe suo- nare, ma le vedete soltanto, le trombe sono mute, silenziose. E così era il sole - muto.",
-    "group": 29
-   },
-   {
-    "type": "paragraph",
-    "text": "E lo stesso Dio cri- stiano, il più misericordioso, che lenta- mente brucia nel fuoco infernale tutti i ribelli, non è forse un carnefice?",
-    "group": 29
-   },
-   {
-    "type": "paragraph",
-    "text": "L'antico sogno del paradiso... Ri- cordate; nel paradiso non si conoscono i desideri, non si conoscono la pietà e l'amore, là sono tutti beati perché non hanno fantasia (e solo per questo sono beati) - angeli, servi di Dio...",
-    "group": 29
-   },
-   {
-    "type": "paragraph",
-    "text": "Ma nessuno sente, nessuno sente come grido io: \"Salva- temi, salvatemi!\" ecco, oh, se avessi una madre, come l'avevano gli antichi: ecco mia madre. Oh, se per lei io non fossi il Costruttore dell'Integrale, non fossi il numero D-503, non fossi una molecola dello Stato Unico, ma un semplice pezzetto umano, un pezzetto di lei pe- stato, schiacciato, buttato via... Oh, sicu- ramente lei, mentre io vengo inchiodato o inchiodo altri sulla croce - che forse poi è la stessa cosa! - lei sentirebbe cer- tamente quello che nessun altro sente e le sue labbra di vecchia, tutte solcate di rughe...",
-    "group": 29
-   },
-   {
-    "type": "paragraph",
-    "text": "nel selvaggio stato di completa libertà."
-   },
-   {
-    "type": "paragraph",
-    "text": "Lo scrivo — e sento: mi ardono le gote. Sì: integrare la grandiosa equazione universale. Sì: raddrizzare la selvaggia curva, raddrizzarla secondo la tangente — asintote — seguendo la linea retta."
-   },
-   {
-    "type": "paragraph",
-    "text": "ad aver vinto il vecchio Dio e la vecchia vita e ad aver creato tutto questo,"
-   },
-   {
-    "type": "paragraph",
-    "text": "la velocità della lingua calcolata a secondi deve essere sempre minore di almeno un secondo alla rapidità del pensiero, e non il contrario."
-   },
-   {
-    "type": "paragraph",
-    "text": "tutta la storia dell’umanità, per quanto la conosciamo, è la storia del passaggio dalle forme nomadi a quelle sempre più sedentarie."
-   },
-   {
-    "type": "paragraph",
-    "text": "Lo stato (per umanità) proibiva di uccidere il singolo individuo e non proibiva di uccidere mezzo milione di uomini."
-   },
-   {
-    "type": "paragraph",
-    "text": "Non è ridicolo conoscere l’arte del giardinaggio, della pollicoltura e della pescicoltura (abbiamo dati precisi che essi conoscevano tutto ciò) e di non saper arrivare all’ultimo gradino di questa scala logica: la puericultura."
-   },
-   {
-    "type": "paragraph",
-    "text": "eternamente lavati dalla luce."
-   },
-   {
-    "type": "paragraph",
-    "text": "“L’amore e la fame dominano il mondo”. Ergo: per dominare il mondo, l’uomo deve dominare i dominatori del mondo."
-   },
-   {
-    "type": "paragraph",
-    "text": "Non è forse ancora chiaro che la beatitudine e l’invidia sono il numeratore e il denominatore di quella frazione chiamata felicità?"
-   },
-   {
-    "type": "paragraph",
-    "text": "È naturale che, avendo sottomesso la Fame (algebricamente = la somma dei beni esterni), lo Stato Unico procedesse contro l’altro dominatore del mondo, contro l’Amore. Finalmente, anche questo elemento fu alla fine sconfitto, cioè organizzato, matematicamente, e oltre trecento anni fa fu proclamata la nostra storica “Lex sexualis”: “ognuno dei numeri ha diritto, come prodotto sessuale, a un altro numero a fini sessuali”."
-   },
-   {
-    "type": "paragraph",
-    "text": "Mi venne un’idea: e cioè che l’uomo è costruito così stupidamente come quegli assurdi “appartamenti”, che hanno teste umane opache con solo piccolissime finestre per veder dentro gli occhi. Lei sembrò indovinare — si voltò: “Allora, ecco i miei occhi. Che ne dite?” (Tutto questo, naturalmente, in silenzio)."
-   },
-   {
-    "type": "paragraph",
-    "text": "La libertà e la delinquenza sono così indissolubilmente legate tra loro come... mettiamo, il movimento dell’aereo e la sua velocità; la velocità dell’aereo — se la velocità dell’aereo = 0, l’aereo non si muove; se la libertà dell’uomo = 0, egli non commette delitti. È chiaro."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ma loro erano al servizio di un Dio assurdo, ignoto, noi serviamo un Dio sensato, noto nei minimi dettagli; il loro Dio non pretese niente da loro, ad eccezione di eterne, tormentose ricerche; il loro Dio non immaginò niente di più saggio che, chissà perché,"
-   },
-   {
-    "type": "paragraph",
-    "text": "chiedere loro di sacrificarsi — noi invece portiamo al nostro Dio, lo Stato Unico, un sacrificio sereno, meditato e ragionevole."
-   },
-   {
-    "type": "paragraph",
-    "text": "La conoscenza, convinta di essere assolutamente esatta, si chiama fede."
-   },
-   {
-    "type": "paragraph",
-    "text": "Tutto il mondo era una sola donna impossibile da abbracciare e noi eravamo ancora nel suo grembo, non eravamo ancora nati, maturavamo con gioia."
-   },
-   {
-    "type": "paragraph",
-    "text": "pesante carico di ineluttabile felicità che egli porterà lassù, a voi, sconosciuti, a voi che cercate continuamente senza mai trovare."
-   },
-   {
-    "type": "paragraph",
-    "text": "“Vanno male le vostre cose! A quanto pare, vi si è formata un’anima.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "e la matematica e la morte non si sbagliano mai."
-   },
-   {
-    "type": "paragraph",
-    "text": "Voi, uraniani — severi e neri come antichi spagnoli, che sapevano salire sui roghi con saggezza — voi state zitti, se non sbaglio, voi state dalla mia parte."
-   },
-   {
-    "type": "paragraph",
-    "text": "E che strana cosa, considerarmi soltanto come l’ombra di qualcuno. Forse, voi siete tutti mie ombre! Non vi ho forse reso proprio io abitanti di queste mie pagine, che solo poco tempo fa erano dei fogli bianchi vuoti?"
-   },
-   {
-    "type": "paragraph",
-    "text": "nel puro azzurro del mattino, sul quale non s’erano ancora asciugate le lacrime della notte, c’era una macchia quasi impercettibile, ora oscura, ora rivestita di raggi."
-   },
-   {
-    "type": "paragraph",
-    "text": "Non ci sarà mai un’ultima rivoluzione, le rivoluzioni sono senza fine."
-   },
-   {
-    "type": "paragraph",
-    "text": "E i filosofi coraggiosi sono bambini. Bisogna che sia sempre così: e poi?”"
-   },
-   {
-    "type": "paragraph",
-    "text": "le stelle sembrano essere delle gocce di gelido sudore argenteo..."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ed ecco la sinistra notte, insopportabilmente chiara, nera, stellare, solare. Come se foste diventati improvvisamente sordi: voi vedete le trombe suonare, ma le vedete soltanto, le trombe sono mute, silenziose. E così era il sole-muto."
-   },
-   {
-    "type": "paragraph",
-    "text": "E lo stesso Dio cristiano, il più misericordioso, che lentamente brucia nel fuoco infernale tutti i ribelli, non è forse un carnefice?"
-   },
-   {
-    "type": "paragraph",
-    "text": "L’antico sogno del paradiso... Ricordate; nel paradiso non si conoscono i desideri, non si conoscono la pietà e l’amore, là sono tutti beati perché non hanno fantasia (e solo per questo sono beati) — angeli, servi di Dio..."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ma nessuno sente, nessuno sente come grido io: “Salvatemi, salvatemi!” ecco, oh, se avessi una madre, come l’avevano gli antichi: ecco mia madre. Oh, se per lei io non fossi il Costruttore dell’Integrale, non fossi il numero D-503, non fossi una molecola dello Stato Unico, ma un semplice pezzetto umano, un pezzetto di lei — pestato, schiacciato, buttato via... Oh, sicuramente lei, mentre io vengo inchiodato o inchiodo altri sulla croce — che forse poi è la stessa cosa! — lei sentirebbe certamente quello che nessun altro sente e le sue labbra di vecchia, tutte solcate di rughe..."
-   },
-   {
-    "type": "paragraph",
-    "text": "(Non so quale. Forse tutto il sommario è questo: una sigaretta gettata via.)"
    }
   ]
  },
@@ -5180,372 +6086,6 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
-  "id": "quote-oltre-i-confini-del-tempo",
-  "title": "Oltre i confini del tempo",
-  "author": "Amabile Giusti",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Amabile Giusti · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Non c’è nulla di più imbarazzante dell’idea di essere derise per chi è abituato a deridere."
-   },
-   {
-    "type": "paragraph",
-    "text": "«C’è sempre un ma, in tutte le cose che ci uniscono e ci separano.»"
-   },
-   {
-    "type": "paragraph",
-    "text": "Poiché chi ha conosciuto il dolore non può certo ridere di chi soffre."
-   },
-   {
-    "type": "paragraph",
-    "text": "Aveva capito che non si può rimanere legati per sempre a un ricordo, che l’amore ha bisogno di nutrimento, che i sogni non resistono all’imperiosa luce dell’alba e che le promesse pronunciate da un bugiardo sanno di sangue e di sale."
-   },
-   {
-    "type": "paragraph",
-    "text": "«Mai scherzare con l’orgoglio di un uomo. Credo che molti presunti eroi del passato fossero solo miti personaggi offesi da una donna imprudente.»"
-   },
-   {
-    "type": "paragraph",
-    "text": "«A mio modo ti amo, Ody.» In un altro tempo, in un altro momento, l’altra Ody, con quelle parole, avrebbe imparato a volare. Si sarebbe fatta confondere e annebbiare, sarebbe morta e risorta e morta ancora. Col cuore aperto, palpitante come un orologio meccanico. Questa Ody aveva perso il disincanto. Questa Ody voleva di più, voleva l’Amore, non una specie di amore."
-   },
-   {
-    "type": "paragraph",
-    "text": "Era bello come qualcuno che è sempre stato bello, ma poi è partito, e quando torna ti pare più bello di prima. Era bello come ogni primo, e ultimo amore."
-   },
-   {
-    "type": "paragraph",
-    "text": "più piangeva più si sentiva viva, e più si sentiva viva più desiderava essere morta."
-   },
-   {
-    "type": "paragraph",
-    "text": "Le Megere erano un incrocio tra Sirene e Arpie. Per natura avevano un aspetto rivoltante, ma quando incontravano un incauto cavaliere, abbastanza sciocco da smarrirsi da quelle parti, erano abili a tramutarsi in donne bellissime, con l’intento di accoppiarsi per perpetuare la specie, e poi divorarlo. Non nascevano mai maschi, tra le Megere, ed era necessario per loro costringere i viandanti a contatti che quelli avrebbero volentieri evitato."
-   },
-   {
-    "type": "paragraph",
-    "text": "poiché, fondamentalmente, non erano di indole crudele e agivano in tal modo solo per garantirsi la sopravvivenza, al termine del loro pasto umano scoppiavano in lacrime di pentimento, e quelle lacrime, accumulatesi nei secoli dentro una conca, avevano originato l’omonimo acquitrino."
-   },
-   {
-    "type": "paragraph",
-    "text": "«Lascia perdere il cuore! È la testa che bisogna assecondare! Il ragionamento! Il cuore porta alla sconfitta, all’umiliazione, alla solitudine. Occorre riflettere sulle cose, far vincere l’orgoglio e la dignità!"
-   },
-   {
-    "type": "paragraph",
-    "text": "Non farlo rimanere, non farlo rimanere. Se glielo permetterai, non tornerai mai più indietro. Lo amerai fino alla fine dei tuoi giorni."
-   },
-   {
-    "type": "paragraph",
-    "text": "Lo amo già fino alla fine dei miei giorni."
-   },
-   {
-    "type": "paragraph",
-    "text": "«Ti amo. Senza finzioni. Senza dannati misteri. Ti amo e basta»."
-   },
-   {
-    "type": "paragraph",
-    "text": "E io cosa farò? Non ne aveva idea, sentiva solo il cuore pesante come un blocco di marmo. Anche il suo corpo si rifiutava di collaborare. Non aveva fame e non aveva sete. Il suo corpo voleva morire. Si girò ancora su se stessa, chiuse gli occhi, e aspettò che il destino dei vinti facesse il suo corso."
-   },
-   {
-    "type": "paragraph",
-    "text": "Era questo, crescere?"
-   },
-   {
-    "type": "paragraph",
-    "text": "per il passato, aggrapparsi disperatamente al presente per paura che il futuro, con le sue incognite, irrompesse troppo in fretta? Era questo?"
-   }
-  ]
- },
- {
-  "id": "quote-oltre-il-coraggio-del-sacrificio",
-  "title": "Oltre il coraggio del sacrificio",
-  "author": "Amabile Giusti",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Amabile Giusti · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Non ci sono posti meravigliosi o orridi in assoluto, ma dipende da quello che accade, dalla gente, dai ricordi che mettiamo insieme."
-   },
-   {
-    "type": "paragraph",
-    "text": "Sono vigliacca, ma, quando si ha una ferita che non guarisce, occorre evitare i coltelli."
-   },
-   {
-    "type": "paragraph",
-    "text": "La vera se stessa voleva risponderle un fulmineo sì, lo amo, e non soltanto ancora, lo amo sempre, lo amerò sempre, fino a quando sarò viva su questa terra di lacrime e sogni assassinati. Lo amo e mi manca e ho paura per lui, e anche se respiro e faccio cose e sembro imparentata col sorriso, sono soltanto una che sa fingere bene, benino, male, ma ci prova."
-   },
-   {
-    "type": "paragraph",
-    "text": "Un affetto senza altruismo è un falso affetto"
-   },
-   {
-    "type": "paragraph",
-    "text": "Le parve di diventare fluida e flessuosa, creta calda, vetro plasmato a forma di calice che desidera traboccare, cuore diviso a metà che cerca la sua parte mancante, inverno senza la neve, estate senza la luce."
-   },
-   {
-    "type": "paragraph",
-    "text": "In fondo l’amore non esiste. È un’idiozia per ubriaconi che guardano la luna e per dementi che perdono la bussola."
-   },
-   {
-    "type": "paragraph",
-    "text": "Le menzogne sulle labbra delle ragazzine erano bugie mezze bianche. Facevano parte della libertà. Nessuna delle due mentiva per svago. Era solo un modo per crescere lasciando alle madri l’illusione di non crescere affatto. Un giorno o l’altro l’arcano sarebbe stato svelato, e le madri avrebbero avuto paura."
-   },
-   {
-    "type": "paragraph",
-    "text": "Lei stessa si sentiva persa in uno spazio infinito, come una stella vecchia implosa, abbandonata in mezzo a una galassia piena di un infinito niente."
-   },
-   {
-    "type": "paragraph",
-    "text": "La solitudine era parte di lei, carne e sangue del medesimo cuore. La solitudine era una cellula, nel suo corpo di ragazzina contusa."
-   },
-   {
-    "type": "paragraph",
-    "text": "Durante il viaggio pensò a se stessa, alla bambina imbranata di quattro anni prima, e ringraziò e maledì il destino, la vita, amò e odiò ciò che l’aveva resa più matura, più sicura, più grande, tutto il bene e il male che l’avevano costretta a trovare le parole, a non incespicare con le emozioni, a non lasciarsi seppellire dalle piene, ad accantonare il guscio, per diventare quasi donna."
-   },
-   {
-    "type": "paragraph",
-    "text": "quando rideva smettere di amarlo era un’impresa eroica."
-   },
-   {
-    "type": "paragraph",
-    "text": "Hai un cuore troppo grande per metterci dei paletti,"
-   },
-   {
-    "type": "paragraph",
-    "text": "quando si sta male si tende a leggere con difficoltà nel proprio cuore, a pensare al passato e idealizzarlo. È facile quando il presente pesa: ieri diventa magico quando oggi è difficile."
-   },
-   {
-    "type": "paragraph",
-    "text": "Si abbracciò a Jacko come se fosse la sua vita, la sua zattera, ancora e per sempre il suo Nord, il suo Sud, il suo Est e il suo Ovest."
-   }
-  ]
- },
- {
-  "id": "quote-oltre-le-catene-dell-orgoglio",
-  "title": "Oltre le catene dell'orgoglio",
-  "author": "Amabile Giusti",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Amabile Giusti · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Mia madre dice sempre che una brava ragazza non fa morbose domande, ma una ragazza ancora più brava non si mette nelle condizioni che le vengano fatte."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ciò che non seppe, fu che lui attese fuori dalla sua finestra per quasi un’ora. Udì il suo pianto e le frasi consolanti di sua madre. Immobile, col freddo della notte che gli artigliava il viso, le spalle appoggiate alla facciata della casa, furioso con se stesso, andò via solo quando la pioggia cominciò ad abbattersi sugli alberi, solo dopo che i suoi capelli furono completamente bagnati, e solo dopo aver avuto la sconcertante certezza di avere commesso uno degli errori più gravi di tutta la sua vita."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ma i vivi sono spesso egoisti e banali, credono che quando muore una persona malata, brutta o solitaria debba essersi uccisa, perché per voler vivere si deve essere per forza sani, attraenti e simpatici!"
-   },
-   {
-    "type": "paragraph",
-    "text": "rivelargli che l’amore che provava era troppo forte per permettere a una timida rabbia o una parvenza di odio di durare più di un tramonto."
-   },
-   {
-    "type": "paragraph",
-    "text": "Era come dover rinunciare alla cioccolata quando tutto il mondo profumava di cacao."
-   },
-   {
-    "type": "paragraph",
-    "text": "«Ti piace?» Cosa avrebbe potuto risponderle? Sì, è un discreto fusto, e mi fa il filo come un tessitore, ma io sono così scema da sbavare per quel cafone di tuo fratello?"
-   },
-   {
-    "type": "paragraph",
-    "text": "scorda chi potrai amare scorda adesso chi già ami."
-   },
-   {
-    "type": "paragraph",
-    "text": "per poter usare il suo petto come giaciglio, il suo braccio come recinto e il suo profumo come cuscino."
-   },
-   {
-    "type": "paragraph",
-    "text": "«L’amore, perché è questo, anche se ho provato a chiamarlo con altri nomi, è questo. L’amore, questo mostro affamato, mi sta indebolendo, mi sta uccidendo."
-   },
-   {
-    "type": "paragraph",
-    "text": "Cosa pensi di fare? Chiuderti in una scatola e attendere che la vita passi? Poi potrai dire d’essere stato un uomo tutto d’un pezzo, forte, formidabile ma senza sentimenti."
-   },
-   {
-    "type": "paragraph",
-    "text": "finché potrò scapperò, ma dalla morte, non dalla vita!»"
-   },
-   {
-    "type": "paragraph",
-    "text": "Di sicuro aveva capito male, per colpa di quel maledetto mal di testa. Chissà cosa aveva detto davvero. Certamente non ciò che credeva di aver sentito. Certamente non le aveva sussurrato: «Morirei per te»."
-   },
-   {
-    "type": "paragraph",
-    "text": "La facilità ad innamorarsi, che è propria delle donne, non può significare che voi sapete amare di più. Voi siete prede di molti piccoli fuochi, mentre un uomo si innamora veramente con maggiore difficoltà, ma quando è preso, nessun sentimento femminile potrà eguagliarlo.»"
-   },
-   {
-    "type": "paragraph",
-    "text": "Ogni volta, quando si ripeteva la storia, lei era destinata a morire e c’era sempre una pagina in cui avrebbe supplicato un pugnale di riposare nel suo petto."
-   },
-   {
-    "type": "paragraph",
-    "text": "viene per tutti un momento in cui la vita si spacca, e le scelte possono essere giuste o sbagliate ma provocare comunque un male indicibile."
-   },
-   {
-    "type": "paragraph",
-    "text": "Emily Dickinson. Declamando: L’altro giorno ho perso un mondo, qualcuno lo ha trovato? Lo si riconosce dal diadema di stelle che gli incornicia la fronte..."
-   },
-   {
-    "type": "paragraph",
-    "text": "La loro amicizia era morta, e non è d’uso che i morti muoiano più di una volta."
-   },
-   {
-    "type": "paragraph",
-    "text": "Avrebbe voluto che qualcuno le giurasse che esistevano cose buone e durevoli, sentimenti ispirati e sinceri, capaci di andare oltre le sue debolezze e la sua incapacità evidente di suscitarli."
-   },
-   {
-    "type": "paragraph",
-    "text": "Avrebbe voluto crescere presto, subito, imparare un milione di cose a velocità accelerata, smetterla di essere inerme per colpa di quella disperata e inconcludente giovinezza."
-   },
-   {
-    "type": "paragraph",
-    "text": "E allo stesso tempo tornare bambina, un’altra bambina, non più una cosina piccola e magra che correva nel temporale aggrappata a sua madre, ma una bambina serena sotto il sole, i..."
-   },
-   {
-    "type": "paragraph",
-    "text": "Era come stare sul ciglio di un pozzo, dentro il quale poteva esserci di tutto, fiori e fiamme, erba e spine, cuscini di seta e un tappeto di lame, era come avere paura e allo stesso tempo volersi tuffare in quel buio, per capire, per scoprire."
-   },
-   {
-    "type": "paragraph",
-    "text": "Vorrei che mi amassi, ma se non puoi, almeno trattami come se fossi una donna e non una reliquia. Smettila di crocifiggerti ogni volta che mi baci e ti piace baciarmi."
-   },
-   {
-    "type": "paragraph",
-    "text": "Sei una ragazzina, la tua innocenza mi abbaglia e mi spaventa, non voglio contaminarla, non voglio distruggerla. Mi attrai, come negarlo? Mi piaci, mi sorprendi, mi sconvolgi. Ero dannatamente geloso quando stavi con Jordy e lo sono anche adesso, al pensiero che starai con qualcun altro, qualcuno che non sono io. Vorrei farlo a pezzi questo qualcuno e, allo stesso tempo, spero che arrivi, che ti porti via, che ti salvi da me."
-   },
-   {
-    "type": "paragraph",
-    "text": "L’amore la invadeva come un nemico, scavava trincee nel suo petto, accendeva falò nel suo grembo, faceva esplodere ordigni tra i suoi pensieri."
-   },
-   {
-    "type": "paragraph",
-    "text": "«Stai attenta. Ma non crescere troppo, ti prego.»"
-   },
-   {
-    "type": "paragraph",
-    "text": "Piango perché so che ce la farò."
-   },
-   {
-    "type": "paragraph",
-    "text": "Perché io, pur sapendo che il tuo è l’atteggiamento giusto, voglio che mi aspetti e che ti comporti bene e che non guardi nessuno e che non ami nessuno e che pensi a me in ogni istante senza trovare sollievo. Voglio rivelarti ciò che non sai sul mio conto, e voglio che mi accetti senza battere ciglio, voglio che tu mi dica che non ti importa, che non sono un mostro. Voglio tutto questo."
-   }
-  ]
- },
- {
-  "id": "quote-poison-s-kiss",
-  "title": "Poison's Kiss",
-  "author": "Breeana Shields",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Breeana Shields · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "I press my thumb against the fruit and it yields slightly."
-   },
-   {
-    "type": "paragraph",
-    "text": "know something is ready to be devoured, when it gives just a little under pressure. It’s the same with people."
-   }
-  ]
- },
- {
-  "id": "quote-principe-crudele",
-  "title": "Il principe crudele",
-  "author": "Holly Black",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Holly Black · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Ora che mi sono spinta fino all'orlo, voglio solo cadere.",
-    "group": 31
-   },
-   {
-    "type": "paragraph",
-    "text": "Se non potrò essere migliore di loro, diventerò molto peggio di loro.\nIf I cannot be better than them, I will become so much worse.",
-    "group": 31
-   },
-   {
-    "type": "paragraph",
-    "text": "In fondo, essere nati mortali è come essere nati già morti.",
-    "group": 31
-   },
-   {
-    "type": "paragraph",
-    "text": "Prina non sapevo fino a dove avrei potuto spingermi. Adesso credo di avere la risposta. Andrò più lontano che posso. Andrò oltre.",
-    "group": 31
-   },
-   {
-    "type": "paragraph",
-    "text": "Penso a cosa significhi essere la cattiva della storia.",
-    "group": 31
-   },
-   {
-    "type": "paragraph",
-    "text": "Adesso credo di avere la risposta. Andrò più lontano che posso. Andrò oltre."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ma tutti vogliamo cose stupide. E non significa che dobbiamo per forza ottenerle."
-   },
-   {
-    "type": "paragraph",
-    "text": "«Perché la tua fortuna è terribile e la mia è grande. Fai quello che ti dico e ritarderò il piacere di farti del male.»"
-   },
-   {
-    "type": "paragraph",
-    "text": "Invece di aver paura, saranno loro a temermi."
-   },
-   {
-    "type": "paragraph",
-    "text": "Sappiamo entrambi in cosa sono brava, ho appena inseguito mia sorella con una spada al piano di sotto. Ma farlo con talento, è un’altra cosa."
-   },
-   {
-    "type": "paragraph",
-    "text": "Nessuno sospetta della sfortuna."
-   },
-   {
-    "type": "paragraph",
-    "text": "L’aspetto strano dell’ambizione è questo: puoi prenderla come una febbre, ma poi non è facile liberarsene."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ma soprattutto ti odio perché ti penso. Spesso. È disgustoso e non riesco a evitarlo.»"
-   },
-   {
-    "type": "paragraph",
-    "text": "«Mi vuoi veramente» gli dico, così vicina da sentire il calore del suo respiro. «E odi volerlo.»"
-   },
-   {
-    "type": "paragraph",
-    "text": "Rabbrividisco come immagino succeda quando qualcuno ti cammina sulla tomba."
-   },
-   {
-    "type": "paragraph",
-    "text": "Le sue mani si muovono lentamente perché vorrebbe fermarsi. Però non vuole. Non vuole volerlo."
-   },
-   {
-    "type": "paragraph",
-    "text": "Mi piace tutto nel baciarlo. Quella sensazione familiare di paura, la consapevolezza che lo sto punendo, la prova che lui vuole me."
-   },
-   {
-    "type": "paragraph",
-    "text": "E capisco che una volta che hai baciato qualcuno, ti prende una voglia irresistibile di baciarlo ancora, per quanto l’idea sembrasse terribile la prima volta."
-   },
-   {
-    "type": "paragraph",
-    "text": "La parte arrotondata. Rabbrividisco e chiudo gli occhi nonostante il bruciante senso di vergogna. Cardan continua a parlare, ma poi si rende conto di quello che sta facendo e ritrae la mano. Adesso ci vergogniamo entrambi."
-   }
-  ]
- },
- {
   "id": "quote-queen-of-nothing",
   "title": "The Queen of Nothing",
   "author": "Holly Black",
@@ -5625,214 +6165,6 @@ window.FN_QUOTE_BOOKS = [
    {
     "type": "paragraph",
     "text": "There’s no room for regrets when you’re busy trying to win. Or at least not to die."
-   }
-  ]
- },
- {
-  "id": "quote-il-re-malvagio",
-  "title": "Il re malvagio",
-  "author": "Holly Black",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Holly Black · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Sono belli e terribili e, per quanto possano disprezzare la mia mortalità o sbeffeggiarla, io sono quassù e loro invece no."
-   },
-   {
-    "type": "paragraph",
-    "text": "«Ho sentito dire che per i mortali la sensazione di innamorarsi è molto simile alla sensazione che si prova davanti alla paura."
-   },
-   {
-    "type": "paragraph",
-    "text": "Il cuore batte forte, i sensi sono allertati, ti prende"
-   },
-   {
-    "type": "paragraph",
-    "text": "uno stordimento, ti vengono le..."
-   },
-   {
-    "type": "paragraph",
-    "text": "«Chi mi guarda le spalle può sempre infilzarmi con un coltello» gli ricordo."
-   },
-   {
-    "type": "paragraph",
-    "text": "Osservare la sua paura mi riempie di una soddisfazione quasi voluttuosa. Io, che ho avuto poco potere nella vita, devo guardarmi da quella sensazione. Il potere mi dà alla testa troppo in fretta, come il vino del mondo magico."
-   },
-   {
-    "type": "paragraph",
-    "text": "Il potere è di chi se lo prende."
-   },
-   {
-    "type": "paragraph",
-    "text": "«Ti stai srotolando come un rocchetto. Che succede quando non c’è più filo?» «Ne filerò dell’altro» replico io restando sulla sua metafora."
-   },
-   {
-    "type": "paragraph",
-    "text": "Appena se n’è andata, prendo i miei animali di peluche e me li metto vicino, sul tappeto."
-   },
-   {
-    "type": "paragraph",
-    "text": "Lancio loro un’ultima, lunga occhiata e poi, uno dopo l’altro, li getto nel fuoco. Non sono più una bambina e non ho più bisogno di conforto."
-   },
-   {
-    "type": "paragraph",
-    "text": "Il mio corpo si è abituato e adesso reclama quello che dovrebbe rigettare."
-   },
-   {
-    "type": "paragraph",
-    "text": "«Per un attimo» dice «mi sono chiesto se non fossi stata tu a tirarmi quelle frecce.» Io lo guardo male. «E cosa ti ha fatto pensare che non fossi stata io?» «Il fatto che non mi abbiano colpito» replica guardandomi."
-   },
-   {
-    "type": "paragraph",
-    "text": "«Baciami ancora» dice ubriaco e folle. «Baciami finché non ne potrò più.»"
-   },
-   {
-    "type": "paragraph",
-    "text": "Lui ti odia. Anche se ti desidera, lui ti odia. Forse ti odia proprio per quello."
-   },
-   {
-    "type": "paragraph",
-    "text": "«Se sei la malattia, immagino che tu non possa essere anche la cura.»"
-   },
-   {
-    "type": "paragraph",
-    "text": "«Vuoi sapere cosa ho fatto per diventare il suo braccio destro?» le chiedo piegandomi verso di lei, così vicino da farle sentire il calore del mio alito. «L’ho baciato sulla bocca e poi l’ho minacciato di baciarlo di nuovo se non avesse fatto esattamente quello che volevo.»"
-   },
-   {
-    "type": "paragraph",
-    "text": "Il potere è contagioso. Il potere divora."
-   },
-   {
-    "type": "paragraph",
-    "text": "«Non c’è niente di più dolce» dice baciandola sul dorso «di quel che manca.»"
-   },
-   {
-    "type": "paragraph",
-    "text": "di tutto ciò che mi ha fatto, farmi innamorare così di lui è in assoluto la peggiore."
-   },
-   {
-    "type": "paragraph",
-    "text": "«La tua ridicola famiglia potrebbe stupirsi di scoprire che non tutto si risolve uccidendo» mi grida Locke. «Ne saremmo stupiti anche noi» gli grido andandomene."
-   },
-   {
-    "type": "paragraph",
-    "text": "Penso che forse non bisognerebbe esagerare con il desiderio. Forse è come il mitridatismo. Forse ho assunto una dose letale quando avrei dovuto avvelenarmi lentamente, un bacio alla volta."
-   },
-   {
-    "type": "paragraph",
-    "text": "“Uccidilo” mi dice una parte di me, una parte che mi ricordo dalla sera in cui l’ho fatto prigioniero. “Uccidilo prima che ti faccia innamorare di lui.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "«È quello l’amore?» gli chiedo. «Se non è amore» mi dice «è qualcosa di molto simile.»"
-   },
-   {
-    "type": "paragraph",
-    "text": "Se non potevo avere la sua benevolenza, avrei avuto la sua collera."
-   },
-   {
-    "type": "paragraph",
-    "text": "Non sapevo se ti desideravo o se volevo che sparissi dalla mia vista per smettere di sentirmi come mi sentivo, e questo mi rendeva ancora più odioso. Ma quando sei sparita, sparita veramente sotto le onde, mi sono detestato come mai prima.»"
-   },
-   {
-    "type": "paragraph",
-    "text": "Lei pensa che io sia giovane e incapace e vuole prendermi le misure.»"
-   },
-   {
-    "type": "paragraph",
-    "text": "«Facciamole vedere che non sono un Sommo Re incapace.» «E come?» «Bella domanda» mi risponde. «Perché temo che abbia ragione.»"
-   },
-   {
-    "type": "paragraph",
-    "text": "In un duello il punto non è combattere bene, ma vincere."
-   },
-   {
-    "type": "paragraph",
-    "text": "Dalla sua arteria parte uno schizzo di sangue che finisce sul mio braccio e sull’erba. Brilla sul pugnale. Balekin si accascia a terra scomposto. Accade tutto così in fretta. Troppo in fretta. Voglio avere qualche reazione. Voglio tremare o sentirmi nauseata. Voglio essere il tipo di persona che comincia a piangere. Voglio essere chiunque tranne la persona che sono, che si guarda in giro per essere sicura che nessuna la veda, che pulisce il pugnale nella terra, che si pulisce le mani sui vestiti e scappa prima che accorrano le guardie."
-   },
-   {
-    "type": "paragraph",
-    "text": "Devi essere abbastanza forte da colpire e colpire e colpire ancora senza stancarti. La prima lezione è acquisire quella forza."
-   }
-  ]
- },
- {
-  "id": "quote-realm-breaker",
-  "title": "Realm Breaker",
-  "author": "Victoria Aveyard",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Victoria Aveyard · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "“Today, we fight for tomorrow.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "picked"
-   }
-  ]
- },
- {
-  "id": "quote-reaper-at-the-gates",
-  "title": "A Reaper at the Gates",
-  "author": "Sabaa Tahir",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Sabaa Tahir · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "The permanence of death will always feel like a betrayal."
-   },
-   {
-    "type": "paragraph",
-    "text": "flocculent"
-   },
-   {
-    "type": "paragraph",
-    "text": "belie"
-   },
-   {
-    "type": "paragraph",
-    "text": "pinion"
-   },
-   {
-    "type": "paragraph",
-    "text": "balefully,"
-   },
-   {
-    "type": "paragraph",
-    "text": "yip,"
-   },
-   {
-    "type": "paragraph",
-    "text": "knoll"
-   },
-   {
-    "type": "paragraph",
-    "text": "marauded."
-   },
-   {
-    "type": "paragraph",
-    "text": "“There is success,” I say. “And there is failure. The land in between is for those too weak to live."
-   }
-  ]
- },
- {
-  "id": "quote-il-regno-corrotto",
-  "title": "Il regno corrotto",
-  "author": "Leigh Bardugo",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Leigh Bardugo · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "“Noi affrontiamo la paura” le aveva detto. “Noi salutiamo la visitatrice inaspettata e ascoltiamo quello che ha da dirci."
-   },
-   {
-    "type": "paragraph",
-    "text": "arriva, qualcosa sta per succedere.”"
    }
   ]
  },
@@ -5919,139 +6251,6 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
-  "id": "quote-rule-of-wolves",
-  "title": "Rule of Wolves",
-  "author": "Leigh Bardugo",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Leigh Bardugo · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "“Men who see too much have a way of losing their eyes.” “And queens who trust too little have a way of losing their thrones.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "His groom had suggested it wasn’t appropriate for a king to ride out on a horse named Punchline,"
-   },
-   {
-    "type": "paragraph",
-    "text": "But kings did what they wished; bastards did what they must."
-   },
-   {
-    "type": "paragraph",
-    "text": "“You will invite me to a fine dinner. We’ll both drink too much wine. You’ll get me to talk about myself, the pressures of my position, the sadness of my past. Perhaps I’ll shed a tear or two. You’ll listen sensitively and astutely and somehow discover my secret self. Something like that?” “Well, not precisely. But … yes!” He leaned forward. “I want to know the true you, Zoya.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "If Ravka needed her to be gracious, she would damn well be gracious."
-   },
-   {
-    "type": "paragraph",
-    "text": "“People only say that when they know it won’t last.” “Of course it won’t last,” said Zoya. “What does?” “True love?” suggested Tamar. “Great art?” said Tolya. “A proper grudge,” replied Zoya."
-   },
-   {
-    "type": "paragraph",
-    "text": "The dragon knows how small human lives are, how wearying. They are fireflies. Sparks that dwindle in the night, while we burn on and on.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Death is my gift, Nina thought, and I do not fear the lost."
-   },
-   {
-    "type": "paragraph",
-    "text": "“I can keep hope in my heart and a blade in my hand.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "No one takes care to guard against a dull blade."
-   },
-   {
-    "type": "paragraph",
-    "text": "I will forever be the weapon in your hand, the fighter at your side, the friend who awaits your return.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“I have no queen, no king, and no country,” said Tolya. “I have only ever had what I believe.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Let the hounds give chase. I do not fear death, because I command it.’”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Not my brave girl. There are some hearts that beat stronger than others."
-   },
-   {
-    "type": "paragraph",
-    "text": "We are the dragon. We do not lie down to die."
-   },
-   {
-    "type": "paragraph",
-    "text": "When the larder was bare, when her husband couldn’t find work, when her hands cracked from taking in the neighbors’ washing. This is what love does."
-   },
-   {
-    "type": "paragraph",
-    "text": "Grief was the shadow love left when it was gone."
-   },
-   {
-    "type": "paragraph",
-    "text": "Real power frightens them.” She’d waved at the painted altarpiece. “They want the illusion of it. An image on a wall, silent and safe.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "He would teach the world awe."
-   },
-   {
-    "type": "paragraph",
-    "text": "Because I find I don’t want to fight for a future if I can’t find a way to make a future with you."
-   },
-   {
-    "type": "paragraph",
-    "text": "You chose your path. You walked it. You hoped to find a way home again."
-   },
-   {
-    "type": "paragraph",
-    "text": "I will give you a conflagration. I will give you a new name for fire."
-   },
-   {
-    "type": "paragraph",
-    "text": "“Why does it matter?” asked Nikolai. “Because unlike Kaz, I have a conscience.” “I have a conscience,” said Kaz. “It just knows when to keep its mouth shut.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“You take your time or you take your chances,”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“I’m not susceptible to flattery, only stacks of cash."
-   },
-   {
-    "type": "paragraph",
-    "text": "“A word of advice, from one bastard to another: Sometimes it’s best to let the demon have its day.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“Ask me to be brave, not safe,”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Love was on the other side and it was terrifying. Open the door."
-   },
-   {
-    "type": "paragraph",
-    "text": "“Everyone mourns the first blossom,” Mayu said softly. “Who will weep for the rest that fall?” “I will remain to sing for you,” Tamar continued the poem. Tolya placed a hand to his heart. “Long after the spring has gone.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Why think of the next world when she was in this one?"
-   },
-   {
-    "type": "paragraph",
-    "text": "“My name is Aleksander Morozova,” he said, his voice echoing through the clearing. “But I have had a hundred names and I have committed a thousand crimes.” The monks placed their hands upon the roots of the tree, the trunk, the hanging boughs. The Darkling spread his arms wide, his lean body pale in the winter light. “I am not sorry.” The great tree’s bark began to move and shift. They’re Fabrikators, Nikolai realized, watching the monks concentrate. All of them. “I do not repent!” said the Darkling."
-   }
-  ]
- },
- {
   "id": "quote-the-school-for-good-and-evil",
   "title": "The School for Good and Evil",
   "author": "Soman Chainani",
@@ -6069,111 +6268,6 @@ window.FN_QUOTE_BOOKS = [
    {
     "type": "paragraph",
     "text": "“You see, it doesn’t matter what we are, Sophie.” Lady Lesso leaned so close she just had to whisper. “It’s what we do.”"
-   }
-  ]
- },
- {
-  "id": "quote-serpent-dove",
-  "title": "Serpent & Dove",
-  "author": "Shelby Mahurin",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Shelby Mahurin · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "“My mistress hired them as security.” “Security?” Coco scoffed, reaching into her coat for her own knife. Andre bared his teeth. “Since when is voyeurism considered security?”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Death is the kindest of their torments—a gift bestowed only to those who have earned it."
-   },
-   {
-    "type": "paragraph",
-    "text": "“Why are you dressed like a man?” “Have you ever worn a corset?” I spun around to face him, reattaching my mustache with as much dignity as I could muster. “I doubt you’d ask such a question if you had. Trousers are infinitely more freeing.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Ah. Chasseurs were holy men. He probably thought me the devil. He wouldn’t have been wrong."
-   },
-   {
-    "type": "paragraph",
-    "text": "“Are you a courtesan, then?”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“Alas, no, and hearts all over Cesarine are breaking for it.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“As if God could be a woman.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "for it is better to marry than to burn with passion.’"
-   }
-  ]
- },
- {
-  "id": "quote-shades-of-magic",
-  "title": "Shades of Magic",
-  "author": "V. E. Schwab",
-  "genre": "Fantasy & science fiction",
-  "kicker": "V. E. Schwab · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "There has to be more. I have to be more.",
-    "group": 39
-   },
-   {
-    "type": "paragraph",
-    "text": "A life worth having is a life worth taking.",
-    "group": 39
-   },
-   {
-    "type": "paragraph",
-    "text": "I'd rather die on an adventure than living standing still.",
-    "group": 39
-   },
-   {
-    "type": "paragraph",
-    "text": "\"I'm not going to die\", she said \"not till I've seen it\".\n\"Seen what?\"\nHer smile widened. \"Everything.\"",
-    "group": 39
-   },
-   {
-    "type": "paragraph",
-    "text": "For the ones who fight their way forward.",
-    "group": 39
-   },
-   {
-    "type": "paragraph",
-    "text": "Whatever I am, she tought, pressing her hand to the wall, let it be enough.",
-    "group": 39
-   },
-   {
-    "type": "paragraph",
-    "text": "No one suffers as beautifully as you.",
-    "group": 39
-   },
-   {
-    "type": "paragraph",
-    "text": "Power required corruption, and corruption rewarded power.",
-    "group": 39
-   },
-   {
-    "type": "paragraph",
-    "text": "Better safe than sorry.",
-    "group": 39
-   },
-   {
-    "type": "paragraph",
-    "text": "We don't choose who we are, but we choose what we do.",
-    "group": 39
-   },
-   {
-    "type": "paragraph",
-    "text": "I will wear your body through the streets until it burns.",
-    "group": 39
    }
   ]
  },
@@ -6292,55 +6386,6 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
-  "id": "quote-sky-beyond-the-storm",
-  "title": "A Sky Beyond the Storm",
-  "author": "Sabaa Tahir",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Sabaa Tahir · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "fractals"
-   },
-   {
-    "type": "paragraph",
-    "text": "glaive"
-   },
-   {
-    "type": "paragraph",
-    "text": "sluices"
-   },
-   {
-    "type": "paragraph",
-    "text": "cowl"
-   },
-   {
-    "type": "paragraph",
-    "text": "perspicuity,”"
-   },
-   {
-    "type": "paragraph",
-    "text": "panoply"
-   },
-   {
-    "type": "paragraph",
-    "text": "Would that we all knew the cracked terrain of each other’s broken hearts. Perhaps then, we would not be so cruel to those who walk this lonely world with us."
-   },
-   {
-    "type": "paragraph",
-    "text": "And frightened people make poor foot soldiers. “Why?” Mamie Rila says softly, her tea forgotten in her hands."
-   },
-   {
-    "type": "paragraph",
-    "text": "“There’s always a reason that something isn’t our fault.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“I wish I could live a thousand lives so I could fall in love with you a thousand times,” he says."
-   }
-  ]
- },
- {
   "id": "quote-the-stolen-heir",
   "title": "The Stolen Heir",
   "author": "Holly Black",
@@ -6366,6 +6411,67 @@ window.FN_QUOTE_BOOKS = [
    {
     "type": "paragraph",
     "text": "“That you never stopped being angry,” he tells me. “It can be brave to hate. Sometimes it’s like hope.”"
+   }
+  ]
+ },
+ {
+  "id": "quote-wise-mans-fear",
+  "title": "The Wise Man’s Fear",
+  "author": "Patrick Rothfuss",
+  "genre": "Fantasy & science fiction",
+  "kicker": "Patrick Rothfuss · Fantasy & science fiction",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "In many ways, unwise love is the truest love. Anyone can love a thing because. That’s as easy as putting a penny in your pocket. But to love something despite."
+   },
+   {
+    "type": "paragraph",
+    "text": "That is rare and pure and perfect."
+   },
+   {
+    "type": "paragraph",
+    "text": "Books are a poor substitute for female companionship, but they are easier to find."
+   },
+   {
+    "type": "paragraph",
+    "text": "“Remember: There are three things all wise men fear: the sea in storm, a night with no moon, and the anger of a gentle man.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "I decided lounging was probably similar to relaxing, but with more money in your pocket."
+   },
+   {
+    "type": "paragraph",
+    "text": "They come and go with little gain or loss. You are the gold behind the windblown dross."
+   },
+   {
+    "type": "paragraph",
+    "text": "nothing in the world is harder than convincing someone of an unfamiliar truth."
+   },
+   {
+    "type": "paragraph",
+    "text": "“It’s the questions we can’t answer that teach us the most. They teach us how to think. If you give a man an answer, all he gains is a little fact."
+   },
+   {
+    "type": "paragraph",
+    "text": "Looters become looted, while time and tide make us mercenaries all."
+   },
+   {
+    "type": "paragraph",
+    "text": "“A story is like a nut,” Vashet said. “A fool will swallow it whole and choke. A fool will throw it away, thinking it of little worth.” She smiled. “But a wise woman finds a way to crack the shell and eat the meat inside.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "My poet king was the same way. It took him a long, miserable time before he realized the truth of things: There is a great deal of difference between a penis and a heart.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“Anger is what makes the grass press up through the ground to reach the sun,” she said. “All things that live have anger. It is the fire in them that makes them want to move and grow and do and make.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "No man is brave that has never walked a hundred miles. If you want to know the truth of who you are, walk until not a person knows your name. Travel is the great leveler, the great teacher, bitter as medicine, crueler than mirror-glass. A long stretch of road will teach you more about yourself than a hundred years of quiet introspection.”"
    }
   ]
  },
@@ -6794,51 +6900,6 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
-  "id": "quote-viaggio-di-halla",
-  "title": "Il viaggio di Halla",
-  "author": "Naomi Mitchison",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Naomi Mitchison · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "«E le pettinerete i capelli ogni sera, sire?». «Li pettinerò con i miei stessi artigli», disse il drago. «Perché vedo che la bimba ha i capelli color dell’oro, che è l’unico colore giusto per i capelli»."
-   },
-   {
-    "type": "paragraph",
-    "text": "Gli uccelli non hanno affatto ricordi, ma è il ricordo ad avere loro, costringendoli a compiere, ciecamente e di buon grado, delle azioni bizzarre, facendogli intraprendere viaggi di migliaia di chilometri in mezzo a ogni genere di pericolo, oppure fissando rotte aeree verso e dai propri nidi in modo che, se i nidi fossero stati spostati soltanto di poco, la memoria avrebbe incessantemente impedito loro anche il più piccolo cambiamento capace di salvare le uova e i pulcini esposti al gelo."
-   },
-   {
-    "type": "paragraph",
-    "text": "I bracciali oscillavano pesantemente e davano alle braccia la consapevolezza dell’oro."
-   },
-   {
-    "type": "paragraph",
-    "text": "«Coloro che vivono nelle caverne, muoiono nelle caverne», rispose il dio, «e l’amore del Vagabondo è per i vagabondi»."
-   },
-   {
-    "type": "paragraph",
-    "text": "«Viaggia leggera, piccola mia, come viaggia leggero il Vagabondo, e il suo amore sarà con te»."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ma lui la lasciò andare delicatamente e Halla capì che era soltanto la sua ferita che parlava alle cicatrici che lei stessa portava su di sé."
-   },
-   {
-    "type": "paragraph",
-    "text": "«La prima cosa», disse amaramente Tarkan Der, «è ricordare tutto quello che ci ha detto Padre John sull’inchinarci, baciare il pavimento e comportarci come animali». «Nessun animale bacia il pavimento», disse Halla, «soltanto gli uomini»."
-   },
-   {
-    "type": "paragraph",
-    "text": "Era come se non volesse che lei fosse il tipo di donna che si ferma a parlare con i basilischi."
-   },
-   {
-    "type": "paragraph",
-    "text": "Nessuno può viaggiare leggero con una casa sulle spalle, nemmeno una chiocciola."
-   }
-  ]
- },
- {
   "id": "quote-vicious",
   "title": "Vicious",
   "author": "V.E. Schwab",
@@ -6925,344 +6986,6 @@ window.FN_QUOTE_BOOKS = [
    {
     "type": "paragraph",
     "text": "This world kept wanting to be bigger than she was letting it. Why did she keep trapping herself inside small things?"
-   }
-  ]
- },
- {
-  "id": "quote-wise-mans-fear",
-  "title": "The Wise Man’s Fear",
-  "author": "Patrick Rothfuss",
-  "genre": "Fantasy & science fiction",
-  "kicker": "Patrick Rothfuss · Fantasy & science fiction",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "In many ways, unwise love is the truest love. Anyone can love a thing because. That’s as easy as putting a penny in your pocket. But to love something despite."
-   },
-   {
-    "type": "paragraph",
-    "text": "That is rare and pure and perfect."
-   },
-   {
-    "type": "paragraph",
-    "text": "Books are a poor substitute for female companionship, but they are easier to find."
-   },
-   {
-    "type": "paragraph",
-    "text": "“Remember: There are three things all wise men fear: the sea in storm, a night with no moon, and the anger of a gentle man.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "I decided lounging was probably similar to relaxing, but with more money in your pocket."
-   },
-   {
-    "type": "paragraph",
-    "text": "They come and go with little gain or loss. You are the gold behind the windblown dross."
-   },
-   {
-    "type": "paragraph",
-    "text": "nothing in the world is harder than convincing someone of an unfamiliar truth."
-   },
-   {
-    "type": "paragraph",
-    "text": "“It’s the questions we can’t answer that teach us the most. They teach us how to think. If you give a man an answer, all he gains is a little fact."
-   },
-   {
-    "type": "paragraph",
-    "text": "Looters become looted, while time and tide make us mercenaries all."
-   },
-   {
-    "type": "paragraph",
-    "text": "“A story is like a nut,” Vashet said. “A fool will swallow it whole and choke. A fool will throw it away, thinking it of little worth.” She smiled. “But a wise woman finds a way to crack the shell and eat the meat inside.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "My poet king was the same way. It took him a long, miserable time before he realized the truth of things: There is a great deal of difference between a penis and a heart.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“Anger is what makes the grass press up through the ground to reach the sun,” she said. “All things that live have anger. It is the fire in them that makes them want to move and grow and do and make.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "No man is brave that has never walked a hundred miles. If you want to know the truth of who you are, walk until not a person knows your name. Travel is the great leveler, the great teacher, bitter as medicine, crueler than mirror-glass. A long stretch of road will teach you more about yourself than a hundred years of quiet introspection.”"
-   }
-  ]
- },
- {
-  "id": "quote-apocalisse",
-  "title": "The Bible",
-  "author": "",
-  "genre": "Poetry",
-  "kicker": "Poetry",
-  "blocks": [
-   {
-    "type": "heading",
-    "text": "Apocalisse"
-   },
-   {
-    "type": "paragraph",
-    "text": "Le stelle del cielo si abbatterono sopra la terra, come un albero di fichi, sbattuto dalla bufera, lascia cadere i frutti non ancora maturi.",
-    "group": 5,
-    "ref": "Apocalisse 6:13",
-    "about": "Revelation (the Apocalypse) is the visions of a man called John, written on the island of Patmos near the end of the first century. Here the Lamb opens the sixth of seven seals on a scroll: a great earthquake shakes the world, the sun turns black as sackcloth, the moon becomes like blood, and the stars drop like unripe figs from a tree shaken by the wind. The whole old order of heaven is coming apart.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Revelation+6&version=KJV"
-   },
-   {
-    "type": "paragraph",
-    "text": "In quei giorni gli uomini cercheranno la morte, ma non la troveranno; brameranno morire, ma la morte fuggirà da loro.",
-    "group": 5,
-    "ref": "Apocalisse 9:6",
-    "about": "At the fifth trumpet a star falls from heaven and opens the bottomless pit. Out of its smoke come locusts with the faces of men, the hair of women and the teeth of lions, who may not kill anyone, only torment for five months those who lack God’s seal. The worst of it is this verse: death itself runs away from the people who long for it.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Revelation+9&version=KJV"
-   },
-   {
-    "type": "paragraph",
-    "text": "E vidi quella donna, ubriaca del sangue dei santi e del sangue dei martiri di Gesù.",
-    "group": 5,
-    "ref": "Apocalisse 17:6",
-    "about": "John is shown the great whore, “Babylon the great, the mother of harlots”, dressed in purple and scarlet and riding a scarlet beast with seven heads and ten horns. She is drunk on the blood of the martyrs, and John says he wondered at her “with great admiration”. Her seven heads are seven hills, so she is usually read as imperial Rome, which was then persecuting the Christians.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Revelation+17&version=KJV"
-   },
-   {
-    "type": "heading",
-    "text": "On darkness and human nature"
-   },
-   {
-    "type": "paragraph",
-    "text": "And this is the condemnation, that light is come into the world, and men loved darkness rather than light, because their deeds were evil.",
-    "ref": "John 3:19",
-    "about": "Jesus is talking at night with Nicodemus, a Pharisee who came to him in the dark so as not to be seen. This comes three verses after “For God so loved the world”: God sent his Son to save the world, not to judge it, so the judgement is people’s own choice. The light came, and they preferred the dark, which hides what they do. Light against darkness runs through the whole Gospel of John, written in Greek around 90 to 100 AD.",
-    "chapter": "https://www.biblegateway.com/passage/?search=John+3&version=KJV"
-   },
-   {
-    "type": "paragraph",
-    "text": "The heart is deceitful above all things, and desperately wicked: who can know it?",
-    "ref": "Jeremiah 17:9",
-    "about": "Jeremiah preached in Jerusalem in the decades before the Babylonians destroyed it in 586 BC, mostly to people who did not want to hear him. Chapter 17 sets the man who trusts in man, “like the heath in the desert”, against the one who trusts in God, a tree by the water. Then this verse, and God’s answer to its question in the next: “I the LORD search the heart.” In Hebrew the heart is the seat of thought and will, not only of feeling.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Jeremiah+17&version=KJV"
-   },
-   {
-    "type": "paragraph",
-    "text": "If therefore the light that is in thee be darkness, how great is that darkness!",
-    "ref": "Matthew 6:23",
-    "about": "From the Sermon on the Mount. Jesus has just said “Lay not up for yourselves treasures upon earth”, and next comes “No man can serve two masters”. The verse before says “The light of the body is the eye”: a clear, generous eye fills you with light, an evil (in Hebrew idiom, a greedy) eye fills you with darkness. If the very thing that should light you is dark, nothing can light you at all.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Matthew+6&version=KJV"
-   },
-   {
-    "type": "paragraph",
-    "text": "For what shall it profit a man, if he shall gain the whole world, and lose his own soul?",
-    "ref": "Mark 8:36",
-    "about": "Peter has just called Jesus the Christ, and Jesus has told the disciples for the first time that he must suffer and be killed. Peter objects and is told “Get thee behind me, Satan”. Then Jesus calls the crowd: whoever would follow him must take up his cross, and whoever saves his life will lose it. The Greek word, psyche, means both life and soul, and the verse plays on both.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Mark+8&version=KJV"
-   },
-   {
-    "type": "heading",
-    "text": "On mortality and the futility of existence"
-   },
-   {
-    "type": "paragraph",
-    "text": "Vanity of vanities, saith the Preacher, vanity of vanities; all is vanity.",
-    "ref": "Ecclesiastes 1:2",
-    "about": "The first words of Ecclesiastes, whose speaker calls himself Qoheleth, “the one who gathers” (the Preacher), a son of David who was king in Jerusalem. Tradition made him Solomon, but the book was probably written around the third century BC. “Vanity” is the Hebrew hebel, a breath or vapour: everything is fleeting, weightless, gone as soon as it appears. The Latin vanitas vanitatum gave the word to centuries of still lifes with skulls.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Ecclesiastes+1&version=KJV"
-   },
-   {
-    "type": "paragraph",
-    "text": "For in much wisdom is much grief: and he that increaseth knowledge increaseth sorrow.",
-    "ref": "Ecclesiastes 1:18",
-    "about": "The last verse of the first chapter. The Preacher says he set his heart to know wisdom, and madness and folly too, and found that it was all “vexation of spirit”, a chasing after wind. The more you understand the world, the more clearly you see what is crooked in it and cannot be made straight. It is the closest the Bible comes to Leopardi.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Ecclesiastes+1&version=KJV"
-   },
-   {
-    "type": "paragraph",
-    "text": "For dust thou art, and unto dust shalt thou return.",
-    "ref": "Genesis 3:19",
-    "about": "God’s sentence on Adam after he and Eve eat from the tree of knowledge. The verse opens “In the sweat of thy face shalt thou eat bread, till thou return unto the ground; for out of it wast thou taken”. Adam’s name is a play on adamah, the ground he was made from. The Latin, Memento, homo, quia pulvis es, is said to every Catholic on Ash Wednesday as the ashes are put on their forehead.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Genesis+3&version=KJV"
-   },
-   {
-    "type": "paragraph",
-    "text": "All go unto one place; all are of the dust, and all turn to dust again.",
-    "ref": "Ecclesiastes 3:20",
-    "about": "The Preacher has been looking at injustice under the sun and decides that God is testing people to show them they are beasts. “That which befalleth the sons of men befalleth beasts”: as one dies, so dies the other, and man has no advantage. He then asks, sceptically, who knows whether the spirit of man goes upward and the spirit of the beast down into the earth.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Ecclesiastes+3&version=KJV"
-   },
-   {
-    "type": "paragraph",
-    "text": "He cometh forth like a flower, and is cut down: he fleeth also as a shadow, and continueth not.",
-    "ref": "Job 14:2",
-    "about": "Job has lost his children, his wealth and his health, and argues with his friends and with God. Chapter 14 begins “Man that is born of a woman is of few days, and full of trouble”, words that later opened the Anglican burial service. Even a tree cut down has hope, Job says, since its stump can sprout again at the scent of water; but man lies down and does not rise.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Job+14&version=KJV"
-   },
-   {
-    "type": "heading",
-    "text": "On love and longing"
-   },
-   {
-    "type": "paragraph",
-    "text": "Set me as a seal upon thine heart, as a seal upon thine arm: for love is strong as death; jealousy is cruel as the grave.",
-    "ref": "Song of Solomon 8:6",
-    "about": "Near the end of the Song of Songs, a collection of love poems between a woman and her lover, with no mention of God at all. She is speaking. A seal was a carved stone worn on a cord over the heart or as a ring, the owner’s signature: she wants to be part of him. “Jealousy” is ardent passion, and the verse goes on: “the coals thereof are coals of fire, which hath a most vehement flame”, in Hebrew perhaps “the very flame of the LORD”.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Song+of+Solomon+8&version=KJV"
-   },
-   {
-    "type": "paragraph",
-    "text": "Many waters cannot quench love, neither can the floods drown it.",
-    "ref": "Song of Solomon 8:7",
-    "about": "It follows straight on from “love is strong as death”. The many waters are the floods of chaos that only God could hold back in the old Hebrew stories, and still they cannot put out this fire. The verse ends: “if a man would give all the substance of his house for love, it would utterly be contemned”. Love cannot be bought, only given.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Song+of+Solomon+8&version=KJV"
-   },
-   {
-    "type": "paragraph",
-    "text": "For now we see through a glass, darkly; but then face to face.",
-    "ref": "1 Corinthians 13:12",
-    "about": "From Paul’s hymn to love (“charity” in the King James) in his letter to the church at Corinth, around 54 AD. Mirrors then were polished bronze, and Corinth was famous for its bronze: even the best showed a dim, blurred image. Now we know “in part”, Paul says, and the verse goes on: “now I know in part; but then shall I know even as also I am known”. Bergman took the title of his film Through a Glass Darkly from it.",
-    "chapter": "https://www.biblegateway.com/passage/?search=1+Corinthians+13&version=KJV"
-   },
-   {
-    "type": "paragraph",
-    "text": "I found him whom my soul loveth: I held him, and would not let him go.",
-    "ref": "Song of Solomon 3:4",
-    "about": "At night on her bed the woman longs for her lover and cannot find him. She gets up and goes about the city through the streets and squares, asking the watchmen if they have seen him whom her soul loves. Just past them she finds him, holds him, and will not let him go until she has brought him into her mother’s house.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Song+of+Solomon+3&version=KJV"
-   },
-   {
-    "type": "heading",
-    "text": "On suffering and solitude"
-   },
-   {
-    "type": "paragraph",
-    "text": "Deep calleth unto deep at the noise of thy waterspouts: all thy waves and thy billows are gone over me.",
-    "ref": "Psalm 42:7",
-    "about": "A psalm of the sons of Korah, temple singers. It opens “As the hart panteth after the water brooks, so panteth my soul after thee, O God”. The singer is far from Jerusalem, in the north by the Jordan’s springs and Mount Hermon, where the waters roar down. The torrents become his despair: one abyss calling to another, every wave of God’s breaking over him.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Psalm+42&version=KJV"
-   },
-   {
-    "type": "paragraph",
-    "text": "I was not in safety, neither had I rest, neither was I quiet; yet trouble came.",
-    "ref": "Job 3:26",
-    "about": "The last verse of Job’s first speech. After seven days of silence with his friends, he opens his mouth and curses the day he was born: “Let the day perish wherein I was born”. Why is light given to the miserable, who long for death and dig for it more than for hidden treasure? Just before this: “the thing which I greatly feared is come upon me”.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Job+3&version=KJV"
-   },
-   {
-    "type": "paragraph",
-    "text": "Out of the depths have I cried unto thee, O LORD.",
-    "ref": "Psalm 130:1",
-    "about": "A “Song of degrees”, one of the songs sung by pilgrims going up to Jerusalem, and one of the seven penitential psalms. In Latin it begins De profundis, and was sung for the dead. A cry from the bottom of guilt and despair that still waits for the Lord “more than they that watch for the morning”. Oscar Wilde took the Latin as the title of his letter from Reading Gaol.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Psalm+130&version=KJV"
-   },
-   {
-    "type": "paragraph",
-    "text": "My God, my God, why hast thou forsaken me?",
-    "ref": "Matthew 27:46",
-    "about": "Jesus on the cross. From noon there has been darkness over all the land, and at the ninth hour, about three in the afternoon, he cries in Aramaic “Eli, Eli, lama sabachthani?”. It is the first line of Psalm 22. Some of the bystanders think he is calling Elijah. A little later he cries out again and dies.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Matthew+27&version=KJV"
-   },
-   {
-    "type": "heading",
-    "text": "On eternity and mystery"
-   },
-   {
-    "type": "paragraph",
-    "text": "And I saw a new heaven and a new earth: for the first heaven and the first earth were passed away; and there was no more sea.",
-    "ref": "Revelation 21:1",
-    "about": "The last vision of Revelation, the same book as your Apocalisse lines. After the final judgement, the old world is gone, and next John sees the holy city, the new Jerusalem, coming down from heaven “as a bride adorned for her husband”. The sea had been the home of chaos, where the beast rose from; and for John, exiled on Patmos, it was also what cut him off.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Revelation+21&version=KJV"
-   },
-   {
-    "type": "paragraph",
-    "text": "And the light shineth in darkness; and the darkness comprehended it not.",
-    "ref": "John 1:5",
-    "about": "From the prologue to John’s Gospel, which begins like Genesis: “In the beginning was the Word”. The Word, Christ, is the life, and the life is the light of men. The Greek verb behind “comprehended” means both to grasp and to overcome, so the darkness neither understood the light nor put it out; modern Bibles often say “the darkness has not overcome it”.",
-    "chapter": "https://www.biblegateway.com/passage/?search=John+1&version=KJV"
-   },
-   {
-    "type": "paragraph",
-    "text": "He hath made every thing beautiful in his time: also he hath set the world in their heart, so that no man can find out the work that God maketh from the beginning to the end.",
-    "ref": "Ecclesiastes 3:11",
-    "about": "Right after “To every thing there is a season, and a time to every purpose under the heaven”: a time to be born and a time to die, a time to mourn and a time to dance. The Hebrew for “the world” is olam, more often read as eternity: God has put a sense of eternity in our hearts, yet we can never see the whole of what he does.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Ecclesiastes+3&version=KJV"
-   },
-   {
-    "type": "paragraph",
-    "text": "I am Alpha and Omega, the beginning and the end, the first and the last.",
-    "ref": "Revelation 22:13",
-    "about": "Christ speaking in the last chapter of the Bible: “Behold, I come quickly”. Alpha and omega are the first and last letters of the Greek alphabet, so he is everything from start to finish. It echoes God in Isaiah 44:6: “I am the first, and I am the last; and beside me there is no God”.",
-    "chapter": "https://www.biblegateway.com/passage/?search=Revelation+22&version=KJV"
-   },
-   {
-    "type": "heading",
-    "text": "Read the whole books (King James Version)"
-   },
-   {
-    "type": "note",
-    "text": "Each opens at chapter 1; the arrows at the end of every chapter lead to the next."
-   },
-   {
-    "type": "link",
-    "text": "The whole King James Bible, book by book (Bible Gateway)",
-    "href": "https://www.biblegateway.com/versions/King-James-Version-KJV-Bible/#booklist"
-   },
-   {
-    "type": "link",
-    "text": "The whole King James Bible as one book (Project Gutenberg)",
-    "href": "https://www.gutenberg.org/ebooks/10"
-   },
-   {
-    "type": "link",
-    "text": "Genesis, from chapter 1",
-    "href": "https://www.biblegateway.com/passage/?search=Genesis+1&version=KJV"
-   },
-   {
-    "type": "link",
-    "text": "Job, from chapter 1",
-    "href": "https://www.biblegateway.com/passage/?search=Job+1&version=KJV"
-   },
-   {
-    "type": "link",
-    "text": "Psalms, from chapter 1",
-    "href": "https://www.biblegateway.com/passage/?search=Psalms+1&version=KJV"
-   },
-   {
-    "type": "link",
-    "text": "Ecclesiastes, from chapter 1",
-    "href": "https://www.biblegateway.com/passage/?search=Ecclesiastes+1&version=KJV"
-   },
-   {
-    "type": "link",
-    "text": "Song of Solomon, from chapter 1",
-    "href": "https://www.biblegateway.com/passage/?search=Song+of+Solomon+1&version=KJV"
-   },
-   {
-    "type": "link",
-    "text": "Jeremiah, from chapter 1",
-    "href": "https://www.biblegateway.com/passage/?search=Jeremiah+1&version=KJV"
-   },
-   {
-    "type": "link",
-    "text": "Matthew, from chapter 1",
-    "href": "https://www.biblegateway.com/passage/?search=Matthew+1&version=KJV"
-   },
-   {
-    "type": "link",
-    "text": "Mark, from chapter 1",
-    "href": "https://www.biblegateway.com/passage/?search=Mark+1&version=KJV"
-   },
-   {
-    "type": "link",
-    "text": "John, from chapter 1",
-    "href": "https://www.biblegateway.com/passage/?search=John+1&version=KJV"
-   },
-   {
-    "type": "link",
-    "text": "1 Corinthians, from chapter 1",
-    "href": "https://www.biblegateway.com/passage/?search=1+Corinthians+1&version=KJV"
-   },
-   {
-    "type": "link",
-    "text": "Revelation, from chapter 1",
-    "href": "https://www.biblegateway.com/passage/?search=Revelation+1&version=KJV"
    }
   ]
  },
@@ -8793,6 +8516,320 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
+  "id": "quote-rumi",
+  "title": "Rumi",
+  "author": "",
+  "genre": "Poetry",
+  "kicker": "Poetry",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Out beyond ideas of wrongdoing and rightdoing,"
+   },
+   {
+    "type": "paragraph",
+    "text": "There is a field. I'll meet you there."
+   },
+   {
+    "type": "paragraph",
+    "text": "When the soul lies down in that grass,"
+   },
+   {
+    "type": "paragraph",
+    "text": "The world is too full to talk about."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ideas, language, even the phrase"
+   },
+   {
+    "type": "paragraph",
+    "text": "each other"
+   },
+   {
+    "type": "paragraph",
+    "text": "Doesn't make any sense."
+   }
+  ]
+ },
+ {
+  "id": "quote-apocalisse",
+  "title": "The Bible",
+  "author": "",
+  "genre": "Poetry",
+  "kicker": "Poetry",
+  "blocks": [
+   {
+    "type": "heading",
+    "text": "Apocalisse"
+   },
+   {
+    "type": "paragraph",
+    "text": "Le stelle del cielo si abbatterono sopra la terra, come un albero di fichi, sbattuto dalla bufera, lascia cadere i frutti non ancora maturi.",
+    "group": 5,
+    "ref": "Apocalisse 6:13",
+    "about": "Revelation (the Apocalypse) is the visions of a man called John, written on the island of Patmos near the end of the first century. Here the Lamb opens the sixth of seven seals on a scroll: a great earthquake shakes the world, the sun turns black as sackcloth, the moon becomes like blood, and the stars drop like unripe figs from a tree shaken by the wind. The whole old order of heaven is coming apart.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Revelation+6&version=KJV"
+   },
+   {
+    "type": "paragraph",
+    "text": "In quei giorni gli uomini cercheranno la morte, ma non la troveranno; brameranno morire, ma la morte fuggirà da loro.",
+    "group": 5,
+    "ref": "Apocalisse 9:6",
+    "about": "At the fifth trumpet a star falls from heaven and opens the bottomless pit. Out of its smoke come locusts with the faces of men, the hair of women and the teeth of lions, who may not kill anyone, only torment for five months those who lack God’s seal. The worst of it is this verse: death itself runs away from the people who long for it.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Revelation+9&version=KJV"
+   },
+   {
+    "type": "paragraph",
+    "text": "E vidi quella donna, ubriaca del sangue dei santi e del sangue dei martiri di Gesù.",
+    "group": 5,
+    "ref": "Apocalisse 17:6",
+    "about": "John is shown the great whore, “Babylon the great, the mother of harlots”, dressed in purple and scarlet and riding a scarlet beast with seven heads and ten horns. She is drunk on the blood of the martyrs, and John says he wondered at her “with great admiration”. Her seven heads are seven hills, so she is usually read as imperial Rome, which was then persecuting the Christians.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Revelation+17&version=KJV"
+   },
+   {
+    "type": "heading",
+    "text": "On darkness and human nature"
+   },
+   {
+    "type": "paragraph",
+    "text": "And this is the condemnation, that light is come into the world, and men loved darkness rather than light, because their deeds were evil.",
+    "ref": "John 3:19",
+    "about": "Jesus is talking at night with Nicodemus, a Pharisee who came to him in the dark so as not to be seen. This comes three verses after “For God so loved the world”: God sent his Son to save the world, not to judge it, so the judgement is people’s own choice. The light came, and they preferred the dark, which hides what they do. Light against darkness runs through the whole Gospel of John, written in Greek around 90 to 100 AD.",
+    "chapter": "https://www.biblegateway.com/passage/?search=John+3&version=KJV"
+   },
+   {
+    "type": "paragraph",
+    "text": "The heart is deceitful above all things, and desperately wicked: who can know it?",
+    "ref": "Jeremiah 17:9",
+    "about": "Jeremiah preached in Jerusalem in the decades before the Babylonians destroyed it in 586 BC, mostly to people who did not want to hear him. Chapter 17 sets the man who trusts in man, “like the heath in the desert”, against the one who trusts in God, a tree by the water. Then this verse, and God’s answer to its question in the next: “I the LORD search the heart.” In Hebrew the heart is the seat of thought and will, not only of feeling.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Jeremiah+17&version=KJV"
+   },
+   {
+    "type": "paragraph",
+    "text": "If therefore the light that is in thee be darkness, how great is that darkness!",
+    "ref": "Matthew 6:23",
+    "about": "From the Sermon on the Mount. Jesus has just said “Lay not up for yourselves treasures upon earth”, and next comes “No man can serve two masters”. The verse before says “The light of the body is the eye”: a clear, generous eye fills you with light, an evil (in Hebrew idiom, a greedy) eye fills you with darkness. If the very thing that should light you is dark, nothing can light you at all.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Matthew+6&version=KJV"
+   },
+   {
+    "type": "paragraph",
+    "text": "For what shall it profit a man, if he shall gain the whole world, and lose his own soul?",
+    "ref": "Mark 8:36",
+    "about": "Peter has just called Jesus the Christ, and Jesus has told the disciples for the first time that he must suffer and be killed. Peter objects and is told “Get thee behind me, Satan”. Then Jesus calls the crowd: whoever would follow him must take up his cross, and whoever saves his life will lose it. The Greek word, psyche, means both life and soul, and the verse plays on both.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Mark+8&version=KJV"
+   },
+   {
+    "type": "heading",
+    "text": "On mortality and the futility of existence"
+   },
+   {
+    "type": "paragraph",
+    "text": "Vanity of vanities, saith the Preacher, vanity of vanities; all is vanity.",
+    "ref": "Ecclesiastes 1:2",
+    "about": "The first words of Ecclesiastes, whose speaker calls himself Qoheleth, “the one who gathers” (the Preacher), a son of David who was king in Jerusalem. Tradition made him Solomon, but the book was probably written around the third century BC. “Vanity” is the Hebrew hebel, a breath or vapour: everything is fleeting, weightless, gone as soon as it appears. The Latin vanitas vanitatum gave the word to centuries of still lifes with skulls.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Ecclesiastes+1&version=KJV"
+   },
+   {
+    "type": "paragraph",
+    "text": "For in much wisdom is much grief: and he that increaseth knowledge increaseth sorrow.",
+    "ref": "Ecclesiastes 1:18",
+    "about": "The last verse of the first chapter. The Preacher says he set his heart to know wisdom, and madness and folly too, and found that it was all “vexation of spirit”, a chasing after wind. The more you understand the world, the more clearly you see what is crooked in it and cannot be made straight. It is the closest the Bible comes to Leopardi.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Ecclesiastes+1&version=KJV"
+   },
+   {
+    "type": "paragraph",
+    "text": "For dust thou art, and unto dust shalt thou return.",
+    "ref": "Genesis 3:19",
+    "about": "God’s sentence on Adam after he and Eve eat from the tree of knowledge. The verse opens “In the sweat of thy face shalt thou eat bread, till thou return unto the ground; for out of it wast thou taken”. Adam’s name is a play on adamah, the ground he was made from. The Latin, Memento, homo, quia pulvis es, is said to every Catholic on Ash Wednesday as the ashes are put on their forehead.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Genesis+3&version=KJV"
+   },
+   {
+    "type": "paragraph",
+    "text": "All go unto one place; all are of the dust, and all turn to dust again.",
+    "ref": "Ecclesiastes 3:20",
+    "about": "The Preacher has been looking at injustice under the sun and decides that God is testing people to show them they are beasts. “That which befalleth the sons of men befalleth beasts”: as one dies, so dies the other, and man has no advantage. He then asks, sceptically, who knows whether the spirit of man goes upward and the spirit of the beast down into the earth.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Ecclesiastes+3&version=KJV"
+   },
+   {
+    "type": "paragraph",
+    "text": "He cometh forth like a flower, and is cut down: he fleeth also as a shadow, and continueth not.",
+    "ref": "Job 14:2",
+    "about": "Job has lost his children, his wealth and his health, and argues with his friends and with God. Chapter 14 begins “Man that is born of a woman is of few days, and full of trouble”, words that later opened the Anglican burial service. Even a tree cut down has hope, Job says, since its stump can sprout again at the scent of water; but man lies down and does not rise.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Job+14&version=KJV"
+   },
+   {
+    "type": "heading",
+    "text": "On love and longing"
+   },
+   {
+    "type": "paragraph",
+    "text": "Set me as a seal upon thine heart, as a seal upon thine arm: for love is strong as death; jealousy is cruel as the grave.",
+    "ref": "Song of Solomon 8:6",
+    "about": "Near the end of the Song of Songs, a collection of love poems between a woman and her lover, with no mention of God at all. She is speaking. A seal was a carved stone worn on a cord over the heart or as a ring, the owner’s signature: she wants to be part of him. “Jealousy” is ardent passion, and the verse goes on: “the coals thereof are coals of fire, which hath a most vehement flame”, in Hebrew perhaps “the very flame of the LORD”.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Song+of+Solomon+8&version=KJV"
+   },
+   {
+    "type": "paragraph",
+    "text": "Many waters cannot quench love, neither can the floods drown it.",
+    "ref": "Song of Solomon 8:7",
+    "about": "It follows straight on from “love is strong as death”. The many waters are the floods of chaos that only God could hold back in the old Hebrew stories, and still they cannot put out this fire. The verse ends: “if a man would give all the substance of his house for love, it would utterly be contemned”. Love cannot be bought, only given.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Song+of+Solomon+8&version=KJV"
+   },
+   {
+    "type": "paragraph",
+    "text": "For now we see through a glass, darkly; but then face to face.",
+    "ref": "1 Corinthians 13:12",
+    "about": "From Paul’s hymn to love (“charity” in the King James) in his letter to the church at Corinth, around 54 AD. Mirrors then were polished bronze, and Corinth was famous for its bronze: even the best showed a dim, blurred image. Now we know “in part”, Paul says, and the verse goes on: “now I know in part; but then shall I know even as also I am known”. Bergman took the title of his film Through a Glass Darkly from it.",
+    "chapter": "https://www.biblegateway.com/passage/?search=1+Corinthians+13&version=KJV"
+   },
+   {
+    "type": "paragraph",
+    "text": "I found him whom my soul loveth: I held him, and would not let him go.",
+    "ref": "Song of Solomon 3:4",
+    "about": "At night on her bed the woman longs for her lover and cannot find him. She gets up and goes about the city through the streets and squares, asking the watchmen if they have seen him whom her soul loves. Just past them she finds him, holds him, and will not let him go until she has brought him into her mother’s house.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Song+of+Solomon+3&version=KJV"
+   },
+   {
+    "type": "heading",
+    "text": "On suffering and solitude"
+   },
+   {
+    "type": "paragraph",
+    "text": "Deep calleth unto deep at the noise of thy waterspouts: all thy waves and thy billows are gone over me.",
+    "ref": "Psalm 42:7",
+    "about": "A psalm of the sons of Korah, temple singers. It opens “As the hart panteth after the water brooks, so panteth my soul after thee, O God”. The singer is far from Jerusalem, in the north by the Jordan’s springs and Mount Hermon, where the waters roar down. The torrents become his despair: one abyss calling to another, every wave of God’s breaking over him.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Psalm+42&version=KJV"
+   },
+   {
+    "type": "paragraph",
+    "text": "I was not in safety, neither had I rest, neither was I quiet; yet trouble came.",
+    "ref": "Job 3:26",
+    "about": "The last verse of Job’s first speech. After seven days of silence with his friends, he opens his mouth and curses the day he was born: “Let the day perish wherein I was born”. Why is light given to the miserable, who long for death and dig for it more than for hidden treasure? Just before this: “the thing which I greatly feared is come upon me”.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Job+3&version=KJV"
+   },
+   {
+    "type": "paragraph",
+    "text": "Out of the depths have I cried unto thee, O LORD.",
+    "ref": "Psalm 130:1",
+    "about": "A “Song of degrees”, one of the songs sung by pilgrims going up to Jerusalem, and one of the seven penitential psalms. In Latin it begins De profundis, and was sung for the dead. A cry from the bottom of guilt and despair that still waits for the Lord “more than they that watch for the morning”. Oscar Wilde took the Latin as the title of his letter from Reading Gaol.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Psalm+130&version=KJV"
+   },
+   {
+    "type": "paragraph",
+    "text": "My God, my God, why hast thou forsaken me?",
+    "ref": "Matthew 27:46",
+    "about": "Jesus on the cross. From noon there has been darkness over all the land, and at the ninth hour, about three in the afternoon, he cries in Aramaic “Eli, Eli, lama sabachthani?”. It is the first line of Psalm 22. Some of the bystanders think he is calling Elijah. A little later he cries out again and dies.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Matthew+27&version=KJV"
+   },
+   {
+    "type": "heading",
+    "text": "On eternity and mystery"
+   },
+   {
+    "type": "paragraph",
+    "text": "And I saw a new heaven and a new earth: for the first heaven and the first earth were passed away; and there was no more sea.",
+    "ref": "Revelation 21:1",
+    "about": "The last vision of Revelation, the same book as your Apocalisse lines. After the final judgement, the old world is gone, and next John sees the holy city, the new Jerusalem, coming down from heaven “as a bride adorned for her husband”. The sea had been the home of chaos, where the beast rose from; and for John, exiled on Patmos, it was also what cut him off.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Revelation+21&version=KJV"
+   },
+   {
+    "type": "paragraph",
+    "text": "And the light shineth in darkness; and the darkness comprehended it not.",
+    "ref": "John 1:5",
+    "about": "From the prologue to John’s Gospel, which begins like Genesis: “In the beginning was the Word”. The Word, Christ, is the life, and the life is the light of men. The Greek verb behind “comprehended” means both to grasp and to overcome, so the darkness neither understood the light nor put it out; modern Bibles often say “the darkness has not overcome it”.",
+    "chapter": "https://www.biblegateway.com/passage/?search=John+1&version=KJV"
+   },
+   {
+    "type": "paragraph",
+    "text": "He hath made every thing beautiful in his time: also he hath set the world in their heart, so that no man can find out the work that God maketh from the beginning to the end.",
+    "ref": "Ecclesiastes 3:11",
+    "about": "Right after “To every thing there is a season, and a time to every purpose under the heaven”: a time to be born and a time to die, a time to mourn and a time to dance. The Hebrew for “the world” is olam, more often read as eternity: God has put a sense of eternity in our hearts, yet we can never see the whole of what he does.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Ecclesiastes+3&version=KJV"
+   },
+   {
+    "type": "paragraph",
+    "text": "I am Alpha and Omega, the beginning and the end, the first and the last.",
+    "ref": "Revelation 22:13",
+    "about": "Christ speaking in the last chapter of the Bible: “Behold, I come quickly”. Alpha and omega are the first and last letters of the Greek alphabet, so he is everything from start to finish. It echoes God in Isaiah 44:6: “I am the first, and I am the last; and beside me there is no God”.",
+    "chapter": "https://www.biblegateway.com/passage/?search=Revelation+22&version=KJV"
+   },
+   {
+    "type": "heading",
+    "text": "Read the whole books (King James Version)"
+   },
+   {
+    "type": "note",
+    "text": "Each opens at chapter 1; the arrows at the end of every chapter lead to the next."
+   },
+   {
+    "type": "link",
+    "text": "The whole King James Bible, book by book (Bible Gateway)",
+    "href": "https://www.biblegateway.com/versions/King-James-Version-KJV-Bible/#booklist"
+   },
+   {
+    "type": "link",
+    "text": "The whole King James Bible as one book (Project Gutenberg)",
+    "href": "https://www.gutenberg.org/ebooks/10"
+   },
+   {
+    "type": "link",
+    "text": "Genesis, from chapter 1",
+    "href": "https://www.biblegateway.com/passage/?search=Genesis+1&version=KJV"
+   },
+   {
+    "type": "link",
+    "text": "Job, from chapter 1",
+    "href": "https://www.biblegateway.com/passage/?search=Job+1&version=KJV"
+   },
+   {
+    "type": "link",
+    "text": "Psalms, from chapter 1",
+    "href": "https://www.biblegateway.com/passage/?search=Psalms+1&version=KJV"
+   },
+   {
+    "type": "link",
+    "text": "Ecclesiastes, from chapter 1",
+    "href": "https://www.biblegateway.com/passage/?search=Ecclesiastes+1&version=KJV"
+   },
+   {
+    "type": "link",
+    "text": "Song of Solomon, from chapter 1",
+    "href": "https://www.biblegateway.com/passage/?search=Song+of+Solomon+1&version=KJV"
+   },
+   {
+    "type": "link",
+    "text": "Jeremiah, from chapter 1",
+    "href": "https://www.biblegateway.com/passage/?search=Jeremiah+1&version=KJV"
+   },
+   {
+    "type": "link",
+    "text": "Matthew, from chapter 1",
+    "href": "https://www.biblegateway.com/passage/?search=Matthew+1&version=KJV"
+   },
+   {
+    "type": "link",
+    "text": "Mark, from chapter 1",
+    "href": "https://www.biblegateway.com/passage/?search=Mark+1&version=KJV"
+   },
+   {
+    "type": "link",
+    "text": "John, from chapter 1",
+    "href": "https://www.biblegateway.com/passage/?search=John+1&version=KJV"
+   },
+   {
+    "type": "link",
+    "text": "1 Corinthians, from chapter 1",
+    "href": "https://www.biblegateway.com/passage/?search=1+Corinthians+1&version=KJV"
+   },
+   {
+    "type": "link",
+    "text": "Revelation, from chapter 1",
+    "href": "https://www.biblegateway.com/passage/?search=Revelation+1&version=KJV"
+   }
+  ]
+ },
+ {
   "id": "quote-prophet",
   "title": "The Prophet",
   "author": "Kahlil Gibran",
@@ -8947,43 +8984,6 @@ window.FN_QUOTE_BOOKS = [
     "type": "paragraph",
     "text": "I shall be telling this with a sigh\nSomewhere ages and ages hence:\nTwo roads diverged in a wood, and I—\nI took the one less traveled by,\nAnd that has made all the difference.",
     "group": 49
-   }
-  ]
- },
- {
-  "id": "quote-rumi",
-  "title": "Rumi",
-  "author": "",
-  "genre": "Poetry",
-  "kicker": "Poetry",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Out beyond ideas of wrongdoing and rightdoing,"
-   },
-   {
-    "type": "paragraph",
-    "text": "There is a field. I'll meet you there."
-   },
-   {
-    "type": "paragraph",
-    "text": "When the soul lies down in that grass,"
-   },
-   {
-    "type": "paragraph",
-    "text": "The world is too full to talk about."
-   },
-   {
-    "type": "paragraph",
-    "text": "Ideas, language, even the phrase"
-   },
-   {
-    "type": "paragraph",
-    "text": "each other"
-   },
-   {
-    "type": "paragraph",
-    "text": "Doesn't make any sense."
    }
   ]
  },
@@ -9448,25 +9448,6 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
-  "id": "quote-foucault",
-  "title": "Michel Foucault",
-  "author": "",
-  "genre": "Philosophy & faith",
-  "kicker": "Philosophy & faith",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Power is poor in resources, sparing of its methods, monotonous in the tactics it utilizes, incapable of invention, and seemingly doomed always to repeat itself.",
-    "group": 27
-   },
-   {
-    "type": "paragraph",
-    "text": "This is the paradox of its effectiveness: it is incapable of doing anything, except to render what it dominates incapable of doing anything either, except for what this power allows it to do.",
-    "group": 27
-   }
-  ]
- },
- {
   "id": "quote-weil",
   "title": "L’ombra e la grazia",
   "author": "Simone Weil",
@@ -9576,6 +9557,25 @@ window.FN_QUOTE_BOOKS = [
    {
     "type": "paragraph",
     "text": "Human nature is arranged in such a way that a desire of the soul that has not passed through the flesh by meams of actions, movements or attitudes that correspond to it naturally, has no reality in the soul.\n— Simone Weil"
+   }
+  ]
+ },
+ {
+  "id": "quote-foucault",
+  "title": "Michel Foucault",
+  "author": "",
+  "genre": "Philosophy & faith",
+  "kicker": "Philosophy & faith",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Power is poor in resources, sparing of its methods, monotonous in the tactics it utilizes, incapable of invention, and seemingly doomed always to repeat itself.",
+    "group": 27
+   },
+   {
+    "type": "paragraph",
+    "text": "This is the paradox of its effectiveness: it is incapable of doing anything, except to render what it dominates incapable of doing anything either, except for what this power allows it to do.",
+    "group": 27
    }
   ]
  },
@@ -10168,287 +10168,6 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
-  "id": "quote-ethical-slut",
-  "title": "The Ethical Slut",
-  "author": "Dossie Easton and Janet W. Hardy",
-  "genre": "Essays, letters & lives",
-  "kicker": "Dossie Easton and Janet W. Hardy · Essays, letters & lives",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "A ring around the finger does not cause a nerve block to the genitals.",
-    "group": 44
-   },
-   {
-    "type": "paragraph",
-    "text": "Learning new things takes time, so give yourself plenty. It can be useful to get clear with what you are working on learning right now - like how to feel safe and sexy and special when your partner is out on a date - and promise yourself you will learn the next thing, well, next.",
-    "group": 44
-   },
-   {
-    "type": "paragraph",
-    "text": "Great sluts are made, not born.",
-    "group": 44
-   },
-   {
-    "type": "paragraph",
-    "text": "No one \"makes\" you feel jealous or insecure - the person who makes you feel you that way is you.",
-    "group": 44
-   },
-   {
-    "type": "paragraph",
-    "text": "The problem is that when you blame someone else for how you feel, you disempower yourself.",
-    "group": 44
-   },
-   {
-    "type": "paragraph",
-    "text": "Everybody feels bad sometimes, so you are in excellent company.",
-    "group": 44
-   },
-   {
-    "type": "paragraph",
-    "text": "I ask for whatever I want and say no to whatever I don't.",
-    "group": 44
-   },
-   {
-    "type": "paragraph",
-    "text": "Remember, the most important sexual organ is always found between the ears.",
-    "group": 44
-   },
-   {
-    "type": "paragraph",
-    "text": "Our beliefs about traditional marriage date from agrarian cultures, where you made everything you ate or wore or used, where large extended families helped get this huge amount of work done so nobody starved, and where marriage was a working proposition."
-   },
-   {
-    "type": "paragraph",
-    "text": "accomplish the work of staying alive."
-   },
-   {
-    "type": "paragraph",
-    "text": "Controlling sexual behavior didn’t seem to be that important outside the propertied classes until the Industrial Revolution, which launched a whole new era of sex-negativity, perhaps because of the rising middle class and the limited space for children in urban cultures."
-   },
-   {
-    "type": "paragraph",
-    "text": "Marriage today is no longer essential for survival."
-   },
-   {
-    "type": "paragraph",
-    "text": "or Casanovas in our community, but perhaps it is not very satisfying for a thief to steal what is freely given."
-   },
-   {
-    "type": "paragraph",
-    "text": "We do not worry about being robbed of our sexual value by the people we share pleasure with."
-   },
-   {
-    "type": "paragraph",
-    "text": "But believing that God doesn’t like sex is like believing that God doesn’t like you."
-   },
-   {
-    "type": "paragraph",
-    "text": "Is there, we wonder, some virtue in being difficult?"
-   },
-   {
-    "type": "paragraph",
-    "text": "There is nothing that can be achieved within a long-term monogamous relationship that cannot be achieved without one."
-   },
-   {
-    "type": "paragraph",
-    "text": "if you’re having sexual or romantic feelings toward anyone but your primary partner, you’re not really in love."
-   },
-   {
-    "type": "paragraph",
-    "text": "If you believe that you have no other choice, we believe that you lack the agency that underlies informed consent."
-   },
-   {
-    "type": "paragraph",
-    "text": "men are the gas pedal and women the brakes, which is, we think, pretty hard on the engine."
-   },
-   {
-    "type": "paragraph",
-    "text": "Many people also believe that unashamed sexual desire, particularly desire for more than one person, inevitably destroys the family—yet we suspect that far more families have been destroyed by bitter divorces over cheating than have ever been disturbed by ethical consensual nonmonogamy."
-   },
-   {
-    "type": "paragraph",
-    "text": "Pleasure is a complete and worthwhile goal in and of itself: the worthiness of pleasure is one of the core values of ethical sluthood."
-   },
-   {
-    "type": "paragraph",
-    "text": "We believe that the fundamental sexual unit is one person;"
-   },
-   {
-    "type": "paragraph",
-    "text": "Many people believe, explicitly or implicitly, that our capacities for love, intimacy, and connection are finite, that there is never enough to go around, and that if you give some to one person, you must be taking some away from another."
-   },
-   {
-    "type": "paragraph",
-    "text": "“starvation economy.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Our belief is that the human capacity for sex and love and intimacy is far greater than most people think—possibly infinite—and that having a lot of satisfying connections simply makes it possible for you to have a lot more."
-   },
-   {
-    "type": "paragraph",
-    "text": "Many people, in fact, find that their outside relationships can increase their intimacy with their primary partner by reducing the pressures on that relationship."
-   },
-   {
-    "type": "paragraph",
-    "text": "Sluts come in all the various forms and styles that humans come in: in all cultures, from all parts of the world, of all religions and lifestyles, rich and poor, with formal and informal education."
-   },
-   {
-    "type": "paragraph",
-    "text": "Because there was no way to make assumptions, people had to treat each other with respect."
-   },
-   {
-    "type": "paragraph",
-    "text": "It is always okay to ask as long as it is okay for the other person to say no."
-   },
-   {
-    "type": "paragraph",
-    "text": "Maybe they have some ways of making connection that you could learn from."
-   },
-   {
-    "type": "paragraph",
-    "text": "when we all believe we would be better people if we were able to be monogamous, this is internalized oppression."
-   },
-   {
-    "type": "paragraph",
-    "text": "horizontal hostility."
-   },
-   {
-    "type": "paragraph",
-    "text": "It’s not easy being easy."
-   },
-   {
-    "type": "paragraph",
-    "text": "If we stopped clogging our legal system with consenting adults engaging in professional sex, perhaps our police would have more time and resources to end legitimate sexual crimes like rape, abuse, sex slavery, and child prostitution."
-   },
-   {
-    "type": "paragraph",
-    "text": "freedom from sexism and freedom from rape. These changes must take place at both the individual and community levels."
-   },
-   {
-    "type": "paragraph",
-    "text": "We can take some thoughts from Buddhism: What would it be like to love without attachment, to open our hearts to someone with no expectations, loving just for the joy of it, regardless of what we might get back?"
-   },
-   {
-    "type": "paragraph",
-    "text": "but people are not made of clay or stone, and it won’t work well to approach them with a chisel."
-   },
-   {
-    "type": "paragraph",
-    "text": "Your lovers have a lot in common—you, for example—and they may very well like each other."
-   },
-   {
-    "type": "paragraph",
-    "text": "When you figure out what you want and ask for it, you’ll be surprised how often the answer is yes."
-   },
-   {
-    "type": "paragraph",
-    "text": "nesting partner."
-   },
-   {
-    "type": "paragraph",
-    "text": "nonmonogamy could facilitate the formation of what he described as kinship networks, communities bound together by the intimacies of their sexual connections, perhaps serving the same functions as villages did in a smaller world."
-   },
-   {
-    "type": "paragraph",
-    "text": "Some of us have taken to referring to our groupings as tribes."
-   },
-   {
-    "type": "paragraph",
-    "text": "polyfidelity."
-   },
-   {
-    "type": "paragraph",
-    "text": "said, “I was talking to a friend of mine who’s monogamous, and it seemed like some odd sort of BDSM contract: an agreement to share their sexuality only with one person. Not wrong, of course, not if both people agree to it. Just…weird.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "The only objection we have to monogamy is not to the practice itself but to the widespread belief that it’s your only moral choice."
-   },
-   {
-    "type": "paragraph",
-    "text": "But when it comes to sex, love, and romance, it’s hard for most people to believe that more for you doesn’t mean less for me, and we often behave as if desperate starvation is just around the corner if we don’t stockpile some love right now."
-   },
-   {
-    "type": "paragraph",
-    "text": "you may need to let yourself feel deprived, simply to prove to yourself that feeling deprived isn’t the end of the world."
-   },
-   {
-    "type": "paragraph",
-    "text": "promise yourself you will learn the next thing, well, next."
-   },
-   {
-    "type": "paragraph",
-    "text": "AFOG,”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Forget about fairness. Ethical sluttery does not mean that all things come out equal. Different relationships have different boundaries, different limits, and different potentials."
-   },
-   {
-    "type": "paragraph",
-    "text": "We try to avoid ranking people as better or worse than each other and are unhappy with those who want to relate to our rank more than our selves."
-   },
-   {
-    "type": "paragraph",
-    "text": "a good slut speaks the truth even if blushing furiously."
-   },
-   {
-    "type": "paragraph",
-    "text": "By treating lovers as people and letting relationships take the shapes they want instead of the forms forced on them by the culture around them, ethical sluts can form relationships that last."
-   },
-   {
-    "type": "paragraph",
-    "text": "Please don’t feel that the only way to be a parent is to get married and buy a house in the suburbs—perfectly marvelous children come out of shared parenting arrangements, intentional communities, group marriages, and a multitude of other ways to nurture and support a child."
-   },
-   {
-    "type": "paragraph",
-    "text": "Let jealousy be your teacher. Jealousy can lead you to the very places where you most need healing. It can be your guide into your own dark side and show you the way to total self-realization."
-   },
-   {
-    "type": "paragraph",
-    "text": "Let us point out that monogamy is not a cure for jealousy."
-   },
-   {
-    "type": "paragraph",
-    "text": "avoidant strategies are how you feel safe, but risky strategies are how you grow."
-   },
-   {
-    "type": "paragraph",
-    "text": "you share something very important: the belief that your partner is the hottest thing on legs. They presumably have better things to do with their time and energy than sitting around plotting how to destroy your happiness."
-   },
-   {
-    "type": "paragraph",
-    "text": "Perhaps if being single were an acceptable, even valued, lifestyle, partnerships might develop more out of choice and less out of a sense of necessity or a desperate grab for salvation."
-   },
-   {
-    "type": "paragraph",
-    "text": "Sex that’s limited to perfunctory foreplay and then a race down the express track to orgasm is an insult to the human capacity for pleasure."
-   },
-   {
-    "type": "paragraph",
-    "text": "We like to think that all sensual stimulation is sexual, from a shared emotion to a shared orgasm."
-   },
-   {
-    "type": "paragraph",
-    "text": "We are not in the moment while we are planning the future."
-   },
-   {
-    "type": "paragraph",
-    "text": "None of us looks sexy enough."
-   },
-   {
-    "type": "paragraph",
-    "text": "We believe that if you are not free to say no, you can’t really say yes."
-   },
-   {
-    "type": "paragraph",
-    "text": "Thus sluthood can become a path to transcendence: a freeing of the mind and spirit as well as the body, a way of being in the world that allows expanded awareness, spiritual growth, and love beyond imagining."
-   }
-  ]
- },
- {
   "id": "quote-fondamenta",
   "title": "Fondamenta degli incurabili",
   "author": "Iosif Brodskij",
@@ -10474,283 +10193,6 @@ window.FN_QUOTE_BOOKS = [
     "type": "paragraph",
     "text": "L'arte moderna, [...] è profetica solo in quanto è povera.",
     "group": 15
-   }
-  ]
- },
- {
-  "id": "quote-land-is-a-big-deal",
-  "title": "Land Is a Big Deal",
-  "author": "Lars A. Doucet",
-  "genre": "Essays, letters & lives",
-  "kicker": "Lars A. Doucet · Essays, letters & lives",
-  "blocks": [
-   {
-    "type": "paragraph",
-    "text": "Wealth is produced when nature’s bounty is touched by human labor resulting in a tangible product that is the object of human desire."
-   },
-   {
-    "type": "paragraph",
-    "text": "It is never the amount of labor that has been exerted in bringing a thing into being that determines its value, but always the amount of labor that will be rendered in exchange for it."
-   },
-   {
-    "type": "paragraph",
-    "text": "Labor is the exertion of human beings."
-   },
-   {
-    "type": "paragraph",
-    "text": "They are certificates that represent claims on wealth. For any computer programmers in the audience, money is a pointer to wealth."
-   },
-   {
-    "type": "paragraph",
-    "text": "George points out that slaves are not wealth either, but represent “merely the power of one class to appropriate the earnings of another class.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "By George, all capital is wealth, but not all wealth is capital."
-   },
-   {
-    "type": "paragraph",
-    "text": "if you treat land the same way you would a bar of pig iron, an hour of work, or a dollar bill, before you know it, you’ll get poverty paradoxically advancing alongside progress, inexplicable bouts of industrial depression, literal genocides and holocausts (he’s dead serious about this), and The Rent Being Too Damn High."
-   },
-   {
-    "type": "paragraph",
-    "text": "“Earning is making.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "The existing school of thought says that because capital provides labor with both materials and maintenance, therefore if capital dries up, labor productivity must go down because workers will have nothing to work on, and nothing to eat or wear."
-   },
-   {
-    "type": "paragraph",
-    "text": "The kind of “limit” George objects to is the idea that you need capital just to get any work done at all, or that without capital to sustain it, labor will shrivel up."
-   },
-   {
-    "type": "paragraph",
-    "text": "“The real limitation is not"
-   },
-   {
-    "type": "paragraph",
-    "text": "the want of capital, but the want of its proper distribution.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“Too much capitalism does not mean too many capitalists, but too few cap..."
-   },
-   {
-    "type": "paragraph",
-    "text": "Riches were like [Manure]: When it lay, upon an heape, it gave but a stench, and ill odour; but when it was spread upon the ground, then it was cause of much fruit."
-   },
-   {
-    "type": "paragraph",
-    "text": "alleviation of poverty either by the increase of capital or the restriction of the number of laborers or the efficiency of their work, must be condemned.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Essentially, those that are doing well do so because they are more “fit,” and those that are less “fit” tend to perish, and furthermore, this brutal process will actively “improve” the human race."
-   },
-   {
-    "type": "paragraph",
-    "text": "“Good Christian Men” reframe their own greed and indifference as just plain good sense:"
-   },
-   {
-    "type": "paragraph",
-    "text": "India now is like a great estate owned by an absentee and alien landlord"
-   },
-   {
-    "type": "paragraph",
-    "text": "The laborer was just as effectually stripped by as merciless a horde of landlords, among whom the soil had been divided as their absolute possession, regardless of any rights of those who lived upon it."
-   },
-   {
-    "type": "paragraph",
-    "text": "Any increase in their land’s productivity goes to the landlord in the form of increased rents."
-   },
-   {
-    "type": "paragraph",
-    "text": "People were literally starving to death, but because of the structure of land ownership, they couldn’t even pay their rent, let alone purchase the food grown from their own lands and raised with their own hands."
-   },
-   {
-    "type": "paragraph",
-    "text": "they lived on the potato, because rack-rents stripped everything else from them."
-   },
-   {
-    "type": "paragraph",
-    "text": "The reward you get from production by owning Land is called Rent."
-   },
-   {
-    "type": "paragraph",
-    "text": "The reward you get from production by supplying Labor is called Wages."
-   },
-   {
-    "type": "paragraph",
-    "text": "The reward you get from production by supplying Capital is..."
-   },
-   {
-    "type": "paragraph",
-    "text": "George says the false assumption at the root of the old theories is in thinking of “capital as the prime factor in production, land as its instrument, and labor as its agent or tool.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "“Capital is not a necessary factor in production” Therefore, we should"
-   },
-   {
-    "type": "paragraph",
-    "text": "Furthermore, any piece of land has only one seller, and no producers. This further meets the definition of Monopoly— Greek for “one seller.” This is why you hear Georgists talking about “land monopoly.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "because unlike capital, land is a hard limit on labor—you can’t work without a place to work or without material that comes from"
-   },
-   {
-    "type": "paragraph",
-    "text": "Rent, in short, is the price of monopoly, arising from the reduction to individual ownership of natural elements which human exertion can neither produce nor increase."
-   },
-   {
-    "type": "paragraph",
-    "text": "George says landowners oppress both labor and capital, cheating both hard work and investment out of their fair share."
-   },
-   {
-    "type": "paragraph",
-    "text": "What else could explain why a family of four with an income of $100,000 in San Francisco is now considered to be living below the poverty line?"
-   },
-   {
-    "type": "paragraph",
-    "text": "George says the act of progressively exchanging things in a way that increases subjective value for all involved is analogous to the natural forces of nature that make living capital (like corn and cows) grow over time."
-   },
-   {
-    "type": "paragraph",
-    "text": "“where the value of land is highest, civilization exhibits the greatest luxury side by side with the most piteous destitution.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "Every neighbor that moves in to town makes you “richer” in this sense because they contribute to the total productive potential of your community."
-   },
-   {
-    "type": "paragraph",
-    "text": "Slaves are laborers who are compelled to pay all their wages in rent,"
-   },
-   {
-    "type": "paragraph",
-    "text": "don’t think it is a coincidence that real estate is one of the oldest investments on Earth and the principal concern of basically every war"
-   },
-   {
-    "type": "paragraph",
-    "text": "short, increased power of production has everywhere added to the value of land; nowhere has it added to the value of labor;"
-   },
-   {
-    "type": "paragraph",
-    "text": "Material progress cannot rid us of our dependence upon land; it can but add to the power of producing wealth from land; and hence, when land is monopolized, it might go on to infinity without increasing wages or improving the conditions of those who have but their labor."
-   },
-   {
-    "type": "paragraph",
-    "text": "“Deadweight"
-   },
-   {
-    "type": "paragraph",
-    "text": "Also, given labor and capital can move, if you try to tax them more than they like, they will just go somewhere else (note that land alone cannot do this)."
-   },
-   {
-    "type": "paragraph",
-    "text": "He admires the ideal, but says that such a society must “grow” rather than be “manufactured.”"
-   },
-   {
-    "type": "paragraph",
-    "text": "in the long run every system tends towards the consolidation of land ownership. Even if you go to the extreme, chop it all up and parcel it out, ownership will inevitably concentrate again and you’ll be back with the same problem you started with."
-   },
-   {
-    "type": "paragraph",
-    "text": "George says the solution is to make land common property."
-   },
-   {
-    "type": "paragraph",
-    "text": "He proposes instead to let everyone continue to “own” land"
-   },
-   {
-    "type": "paragraph",
-    "text": "exactly as they do now, but we should impose a special tax to neutralize the perverse incentives of land rent."
-   },
-   {
-    "type": "paragraph",
-    "text": "What you make on your own time with your own resources, is yours to do with as you please—use it, give it away, trade it, destroy it."
-   },
-   {
-    "type": "paragraph",
-    "text": "ownership of land leads to serfdom."
-   },
-   {
-    "type": "paragraph",
-    "text": "the Southern landowners just changed the brand name to “sharecropping” and were able to continue to extract tremendous wealth from “free” Black"
-   },
-   {
-    "type": "paragraph",
-    "text": "Nguyen"
-   },
-   {
-    "type": "paragraph",
-    "text": "Mr."
-   },
-   {
-    "type": "paragraph",
-    "text": "And that’s the real injustice of land rent—the community produces the value, but the landlord charges rent to access it."
-   },
-   {
-    "type": "paragraph",
-    "text": "With land value tax you only pay tax on the “ground rent,”"
-   },
-   {
-    "type": "paragraph",
-    "text": "labor,"
-   },
-   {
-    "type": "paragraph",
-    "text": "It is not necessary to confiscate land — only to confiscate rent."
-   },
-   {
-    "type": "paragraph",
-    "text": "You also are 100% the owner of the improvements on your land, which won’t be taxed."
-   },
-   {
-    "type": "paragraph",
-    "text": "Your house is still private property, but the value of the land it sits on is common property."
-   },
-   {
-    "type": "paragraph",
-    "text": "It is the greater that swallows up the less, not the less that swallows up the greater."
-   },
-   {
-    "type": "paragraph",
-    "text": "eliminate speculation, which"
-   },
-   {
-    "type": "paragraph",
-    "text": "Land Value Tax not only directly decreases the selling price of land, it also causes speculators to flee the market, reducing inflationary demand."
-   },
-   {
-    "type": "paragraph",
-    "text": "Won’t it enable an all-powerful centralized nanny state?"
-   },
-   {
-    "type": "paragraph",
-    "text": "at the expense of distant central authorities. Also, income taxes, wealth taxes, investment taxes, etc., require an ever-vigilant centralized bureaucracy peeking into every aspect of every individual’s life to catch tax evaders, who have eve..."
-   },
-   {
-    "type": "paragraph",
-    "text": "Deadweight Loss is the lost economic activity or value caused by some policy."
-   },
-   {
-    "type": "paragraph",
-    "text": "Since nobody produces land, it is the one thing you can tax without getting less of it."
-   },
-   {
-    "type": "paragraph",
-    "text": "not a tax on the market purchase price of a property, nor is it a fixed amount of tax per acre of land regardless of location or quality, but rather a tax which redirects the flow of land rents."
-   },
-   {
-    "type": "paragraph",
-    "text": "The unaffordability of housing appears to be not a mere symptom of inequality but rather a key driver of it."
-   },
-   {
-    "type": "paragraph",
-    "text": "“Fully capitalized” is a fancy way of saying that the price of land goes down proportionately to how much land income is taxed away."
    }
   ]
  },
@@ -11240,6 +10682,283 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
+  "id": "quote-land-is-a-big-deal",
+  "title": "Land Is a Big Deal",
+  "author": "Lars A. Doucet",
+  "genre": "Essays, letters & lives",
+  "kicker": "Lars A. Doucet · Essays, letters & lives",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Wealth is produced when nature’s bounty is touched by human labor resulting in a tangible product that is the object of human desire."
+   },
+   {
+    "type": "paragraph",
+    "text": "It is never the amount of labor that has been exerted in bringing a thing into being that determines its value, but always the amount of labor that will be rendered in exchange for it."
+   },
+   {
+    "type": "paragraph",
+    "text": "Labor is the exertion of human beings."
+   },
+   {
+    "type": "paragraph",
+    "text": "They are certificates that represent claims on wealth. For any computer programmers in the audience, money is a pointer to wealth."
+   },
+   {
+    "type": "paragraph",
+    "text": "George points out that slaves are not wealth either, but represent “merely the power of one class to appropriate the earnings of another class.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "By George, all capital is wealth, but not all wealth is capital."
+   },
+   {
+    "type": "paragraph",
+    "text": "if you treat land the same way you would a bar of pig iron, an hour of work, or a dollar bill, before you know it, you’ll get poverty paradoxically advancing alongside progress, inexplicable bouts of industrial depression, literal genocides and holocausts (he’s dead serious about this), and The Rent Being Too Damn High."
+   },
+   {
+    "type": "paragraph",
+    "text": "“Earning is making.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "The existing school of thought says that because capital provides labor with both materials and maintenance, therefore if capital dries up, labor productivity must go down because workers will have nothing to work on, and nothing to eat or wear."
+   },
+   {
+    "type": "paragraph",
+    "text": "The kind of “limit” George objects to is the idea that you need capital just to get any work done at all, or that without capital to sustain it, labor will shrivel up."
+   },
+   {
+    "type": "paragraph",
+    "text": "“The real limitation is not"
+   },
+   {
+    "type": "paragraph",
+    "text": "the want of capital, but the want of its proper distribution.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“Too much capitalism does not mean too many capitalists, but too few cap..."
+   },
+   {
+    "type": "paragraph",
+    "text": "Riches were like [Manure]: When it lay, upon an heape, it gave but a stench, and ill odour; but when it was spread upon the ground, then it was cause of much fruit."
+   },
+   {
+    "type": "paragraph",
+    "text": "alleviation of poverty either by the increase of capital or the restriction of the number of laborers or the efficiency of their work, must be condemned.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Essentially, those that are doing well do so because they are more “fit,” and those that are less “fit” tend to perish, and furthermore, this brutal process will actively “improve” the human race."
+   },
+   {
+    "type": "paragraph",
+    "text": "“Good Christian Men” reframe their own greed and indifference as just plain good sense:"
+   },
+   {
+    "type": "paragraph",
+    "text": "India now is like a great estate owned by an absentee and alien landlord"
+   },
+   {
+    "type": "paragraph",
+    "text": "The laborer was just as effectually stripped by as merciless a horde of landlords, among whom the soil had been divided as their absolute possession, regardless of any rights of those who lived upon it."
+   },
+   {
+    "type": "paragraph",
+    "text": "Any increase in their land’s productivity goes to the landlord in the form of increased rents."
+   },
+   {
+    "type": "paragraph",
+    "text": "People were literally starving to death, but because of the structure of land ownership, they couldn’t even pay their rent, let alone purchase the food grown from their own lands and raised with their own hands."
+   },
+   {
+    "type": "paragraph",
+    "text": "they lived on the potato, because rack-rents stripped everything else from them."
+   },
+   {
+    "type": "paragraph",
+    "text": "The reward you get from production by owning Land is called Rent."
+   },
+   {
+    "type": "paragraph",
+    "text": "The reward you get from production by supplying Labor is called Wages."
+   },
+   {
+    "type": "paragraph",
+    "text": "The reward you get from production by supplying Capital is..."
+   },
+   {
+    "type": "paragraph",
+    "text": "George says the false assumption at the root of the old theories is in thinking of “capital as the prime factor in production, land as its instrument, and labor as its agent or tool.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "“Capital is not a necessary factor in production” Therefore, we should"
+   },
+   {
+    "type": "paragraph",
+    "text": "Furthermore, any piece of land has only one seller, and no producers. This further meets the definition of Monopoly— Greek for “one seller.” This is why you hear Georgists talking about “land monopoly.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "because unlike capital, land is a hard limit on labor—you can’t work without a place to work or without material that comes from"
+   },
+   {
+    "type": "paragraph",
+    "text": "Rent, in short, is the price of monopoly, arising from the reduction to individual ownership of natural elements which human exertion can neither produce nor increase."
+   },
+   {
+    "type": "paragraph",
+    "text": "George says landowners oppress both labor and capital, cheating both hard work and investment out of their fair share."
+   },
+   {
+    "type": "paragraph",
+    "text": "What else could explain why a family of four with an income of $100,000 in San Francisco is now considered to be living below the poverty line?"
+   },
+   {
+    "type": "paragraph",
+    "text": "George says the act of progressively exchanging things in a way that increases subjective value for all involved is analogous to the natural forces of nature that make living capital (like corn and cows) grow over time."
+   },
+   {
+    "type": "paragraph",
+    "text": "“where the value of land is highest, civilization exhibits the greatest luxury side by side with the most piteous destitution.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Every neighbor that moves in to town makes you “richer” in this sense because they contribute to the total productive potential of your community."
+   },
+   {
+    "type": "paragraph",
+    "text": "Slaves are laborers who are compelled to pay all their wages in rent,"
+   },
+   {
+    "type": "paragraph",
+    "text": "don’t think it is a coincidence that real estate is one of the oldest investments on Earth and the principal concern of basically every war"
+   },
+   {
+    "type": "paragraph",
+    "text": "short, increased power of production has everywhere added to the value of land; nowhere has it added to the value of labor;"
+   },
+   {
+    "type": "paragraph",
+    "text": "Material progress cannot rid us of our dependence upon land; it can but add to the power of producing wealth from land; and hence, when land is monopolized, it might go on to infinity without increasing wages or improving the conditions of those who have but their labor."
+   },
+   {
+    "type": "paragraph",
+    "text": "“Deadweight"
+   },
+   {
+    "type": "paragraph",
+    "text": "Also, given labor and capital can move, if you try to tax them more than they like, they will just go somewhere else (note that land alone cannot do this)."
+   },
+   {
+    "type": "paragraph",
+    "text": "He admires the ideal, but says that such a society must “grow” rather than be “manufactured.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "in the long run every system tends towards the consolidation of land ownership. Even if you go to the extreme, chop it all up and parcel it out, ownership will inevitably concentrate again and you’ll be back with the same problem you started with."
+   },
+   {
+    "type": "paragraph",
+    "text": "George says the solution is to make land common property."
+   },
+   {
+    "type": "paragraph",
+    "text": "He proposes instead to let everyone continue to “own” land"
+   },
+   {
+    "type": "paragraph",
+    "text": "exactly as they do now, but we should impose a special tax to neutralize the perverse incentives of land rent."
+   },
+   {
+    "type": "paragraph",
+    "text": "What you make on your own time with your own resources, is yours to do with as you please—use it, give it away, trade it, destroy it."
+   },
+   {
+    "type": "paragraph",
+    "text": "ownership of land leads to serfdom."
+   },
+   {
+    "type": "paragraph",
+    "text": "the Southern landowners just changed the brand name to “sharecropping” and were able to continue to extract tremendous wealth from “free” Black"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nguyen"
+   },
+   {
+    "type": "paragraph",
+    "text": "Mr."
+   },
+   {
+    "type": "paragraph",
+    "text": "And that’s the real injustice of land rent—the community produces the value, but the landlord charges rent to access it."
+   },
+   {
+    "type": "paragraph",
+    "text": "With land value tax you only pay tax on the “ground rent,”"
+   },
+   {
+    "type": "paragraph",
+    "text": "labor,"
+   },
+   {
+    "type": "paragraph",
+    "text": "It is not necessary to confiscate land — only to confiscate rent."
+   },
+   {
+    "type": "paragraph",
+    "text": "You also are 100% the owner of the improvements on your land, which won’t be taxed."
+   },
+   {
+    "type": "paragraph",
+    "text": "Your house is still private property, but the value of the land it sits on is common property."
+   },
+   {
+    "type": "paragraph",
+    "text": "It is the greater that swallows up the less, not the less that swallows up the greater."
+   },
+   {
+    "type": "paragraph",
+    "text": "eliminate speculation, which"
+   },
+   {
+    "type": "paragraph",
+    "text": "Land Value Tax not only directly decreases the selling price of land, it also causes speculators to flee the market, reducing inflationary demand."
+   },
+   {
+    "type": "paragraph",
+    "text": "Won’t it enable an all-powerful centralized nanny state?"
+   },
+   {
+    "type": "paragraph",
+    "text": "at the expense of distant central authorities. Also, income taxes, wealth taxes, investment taxes, etc., require an ever-vigilant centralized bureaucracy peeking into every aspect of every individual’s life to catch tax evaders, who have eve..."
+   },
+   {
+    "type": "paragraph",
+    "text": "Deadweight Loss is the lost economic activity or value caused by some policy."
+   },
+   {
+    "type": "paragraph",
+    "text": "Since nobody produces land, it is the one thing you can tax without getting less of it."
+   },
+   {
+    "type": "paragraph",
+    "text": "not a tax on the market purchase price of a property, nor is it a fixed amount of tax per acre of land regardless of location or quality, but rather a tax which redirects the flow of land rents."
+   },
+   {
+    "type": "paragraph",
+    "text": "The unaffordability of housing appears to be not a mere symptom of inequality but rather a key driver of it."
+   },
+   {
+    "type": "paragraph",
+    "text": "“Fully capitalized” is a fancy way of saying that the price of land goes down proportionately to how much land income is taxed away."
+   }
+  ]
+ },
+ {
   "id": "quote-naval",
   "title": "Naval",
   "author": "Naval Ravikant",
@@ -11457,6 +11176,287 @@ window.FN_QUOTE_BOOKS = [
    {
     "type": "paragraph",
     "text": "I am forever haunted, as all living people always are, our minds the dwelling-places for the fears and hopes of those who came before"
+   }
+  ]
+ },
+ {
+  "id": "quote-ethical-slut",
+  "title": "The Ethical Slut",
+  "author": "Dossie Easton and Janet W. Hardy",
+  "genre": "Essays, letters & lives",
+  "kicker": "Dossie Easton and Janet W. Hardy · Essays, letters & lives",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "A ring around the finger does not cause a nerve block to the genitals.",
+    "group": 44
+   },
+   {
+    "type": "paragraph",
+    "text": "Learning new things takes time, so give yourself plenty. It can be useful to get clear with what you are working on learning right now - like how to feel safe and sexy and special when your partner is out on a date - and promise yourself you will learn the next thing, well, next.",
+    "group": 44
+   },
+   {
+    "type": "paragraph",
+    "text": "Great sluts are made, not born.",
+    "group": 44
+   },
+   {
+    "type": "paragraph",
+    "text": "No one \"makes\" you feel jealous or insecure - the person who makes you feel you that way is you.",
+    "group": 44
+   },
+   {
+    "type": "paragraph",
+    "text": "The problem is that when you blame someone else for how you feel, you disempower yourself.",
+    "group": 44
+   },
+   {
+    "type": "paragraph",
+    "text": "Everybody feels bad sometimes, so you are in excellent company.",
+    "group": 44
+   },
+   {
+    "type": "paragraph",
+    "text": "I ask for whatever I want and say no to whatever I don't.",
+    "group": 44
+   },
+   {
+    "type": "paragraph",
+    "text": "Remember, the most important sexual organ is always found between the ears.",
+    "group": 44
+   },
+   {
+    "type": "paragraph",
+    "text": "Our beliefs about traditional marriage date from agrarian cultures, where you made everything you ate or wore or used, where large extended families helped get this huge amount of work done so nobody starved, and where marriage was a working proposition."
+   },
+   {
+    "type": "paragraph",
+    "text": "accomplish the work of staying alive."
+   },
+   {
+    "type": "paragraph",
+    "text": "Controlling sexual behavior didn’t seem to be that important outside the propertied classes until the Industrial Revolution, which launched a whole new era of sex-negativity, perhaps because of the rising middle class and the limited space for children in urban cultures."
+   },
+   {
+    "type": "paragraph",
+    "text": "Marriage today is no longer essential for survival."
+   },
+   {
+    "type": "paragraph",
+    "text": "or Casanovas in our community, but perhaps it is not very satisfying for a thief to steal what is freely given."
+   },
+   {
+    "type": "paragraph",
+    "text": "We do not worry about being robbed of our sexual value by the people we share pleasure with."
+   },
+   {
+    "type": "paragraph",
+    "text": "But believing that God doesn’t like sex is like believing that God doesn’t like you."
+   },
+   {
+    "type": "paragraph",
+    "text": "Is there, we wonder, some virtue in being difficult?"
+   },
+   {
+    "type": "paragraph",
+    "text": "There is nothing that can be achieved within a long-term monogamous relationship that cannot be achieved without one."
+   },
+   {
+    "type": "paragraph",
+    "text": "if you’re having sexual or romantic feelings toward anyone but your primary partner, you’re not really in love."
+   },
+   {
+    "type": "paragraph",
+    "text": "If you believe that you have no other choice, we believe that you lack the agency that underlies informed consent."
+   },
+   {
+    "type": "paragraph",
+    "text": "men are the gas pedal and women the brakes, which is, we think, pretty hard on the engine."
+   },
+   {
+    "type": "paragraph",
+    "text": "Many people also believe that unashamed sexual desire, particularly desire for more than one person, inevitably destroys the family—yet we suspect that far more families have been destroyed by bitter divorces over cheating than have ever been disturbed by ethical consensual nonmonogamy."
+   },
+   {
+    "type": "paragraph",
+    "text": "Pleasure is a complete and worthwhile goal in and of itself: the worthiness of pleasure is one of the core values of ethical sluthood."
+   },
+   {
+    "type": "paragraph",
+    "text": "We believe that the fundamental sexual unit is one person;"
+   },
+   {
+    "type": "paragraph",
+    "text": "Many people believe, explicitly or implicitly, that our capacities for love, intimacy, and connection are finite, that there is never enough to go around, and that if you give some to one person, you must be taking some away from another."
+   },
+   {
+    "type": "paragraph",
+    "text": "“starvation economy.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Our belief is that the human capacity for sex and love and intimacy is far greater than most people think—possibly infinite—and that having a lot of satisfying connections simply makes it possible for you to have a lot more."
+   },
+   {
+    "type": "paragraph",
+    "text": "Many people, in fact, find that their outside relationships can increase their intimacy with their primary partner by reducing the pressures on that relationship."
+   },
+   {
+    "type": "paragraph",
+    "text": "Sluts come in all the various forms and styles that humans come in: in all cultures, from all parts of the world, of all religions and lifestyles, rich and poor, with formal and informal education."
+   },
+   {
+    "type": "paragraph",
+    "text": "Because there was no way to make assumptions, people had to treat each other with respect."
+   },
+   {
+    "type": "paragraph",
+    "text": "It is always okay to ask as long as it is okay for the other person to say no."
+   },
+   {
+    "type": "paragraph",
+    "text": "Maybe they have some ways of making connection that you could learn from."
+   },
+   {
+    "type": "paragraph",
+    "text": "when we all believe we would be better people if we were able to be monogamous, this is internalized oppression."
+   },
+   {
+    "type": "paragraph",
+    "text": "horizontal hostility."
+   },
+   {
+    "type": "paragraph",
+    "text": "It’s not easy being easy."
+   },
+   {
+    "type": "paragraph",
+    "text": "If we stopped clogging our legal system with consenting adults engaging in professional sex, perhaps our police would have more time and resources to end legitimate sexual crimes like rape, abuse, sex slavery, and child prostitution."
+   },
+   {
+    "type": "paragraph",
+    "text": "freedom from sexism and freedom from rape. These changes must take place at both the individual and community levels."
+   },
+   {
+    "type": "paragraph",
+    "text": "We can take some thoughts from Buddhism: What would it be like to love without attachment, to open our hearts to someone with no expectations, loving just for the joy of it, regardless of what we might get back?"
+   },
+   {
+    "type": "paragraph",
+    "text": "but people are not made of clay or stone, and it won’t work well to approach them with a chisel."
+   },
+   {
+    "type": "paragraph",
+    "text": "Your lovers have a lot in common—you, for example—and they may very well like each other."
+   },
+   {
+    "type": "paragraph",
+    "text": "When you figure out what you want and ask for it, you’ll be surprised how often the answer is yes."
+   },
+   {
+    "type": "paragraph",
+    "text": "nesting partner."
+   },
+   {
+    "type": "paragraph",
+    "text": "nonmonogamy could facilitate the formation of what he described as kinship networks, communities bound together by the intimacies of their sexual connections, perhaps serving the same functions as villages did in a smaller world."
+   },
+   {
+    "type": "paragraph",
+    "text": "Some of us have taken to referring to our groupings as tribes."
+   },
+   {
+    "type": "paragraph",
+    "text": "polyfidelity."
+   },
+   {
+    "type": "paragraph",
+    "text": "said, “I was talking to a friend of mine who’s monogamous, and it seemed like some odd sort of BDSM contract: an agreement to share their sexuality only with one person. Not wrong, of course, not if both people agree to it. Just…weird.”"
+   },
+   {
+    "type": "paragraph",
+    "text": "The only objection we have to monogamy is not to the practice itself but to the widespread belief that it’s your only moral choice."
+   },
+   {
+    "type": "paragraph",
+    "text": "But when it comes to sex, love, and romance, it’s hard for most people to believe that more for you doesn’t mean less for me, and we often behave as if desperate starvation is just around the corner if we don’t stockpile some love right now."
+   },
+   {
+    "type": "paragraph",
+    "text": "you may need to let yourself feel deprived, simply to prove to yourself that feeling deprived isn’t the end of the world."
+   },
+   {
+    "type": "paragraph",
+    "text": "promise yourself you will learn the next thing, well, next."
+   },
+   {
+    "type": "paragraph",
+    "text": "AFOG,”"
+   },
+   {
+    "type": "paragraph",
+    "text": "Forget about fairness. Ethical sluttery does not mean that all things come out equal. Different relationships have different boundaries, different limits, and different potentials."
+   },
+   {
+    "type": "paragraph",
+    "text": "We try to avoid ranking people as better or worse than each other and are unhappy with those who want to relate to our rank more than our selves."
+   },
+   {
+    "type": "paragraph",
+    "text": "a good slut speaks the truth even if blushing furiously."
+   },
+   {
+    "type": "paragraph",
+    "text": "By treating lovers as people and letting relationships take the shapes they want instead of the forms forced on them by the culture around them, ethical sluts can form relationships that last."
+   },
+   {
+    "type": "paragraph",
+    "text": "Please don’t feel that the only way to be a parent is to get married and buy a house in the suburbs—perfectly marvelous children come out of shared parenting arrangements, intentional communities, group marriages, and a multitude of other ways to nurture and support a child."
+   },
+   {
+    "type": "paragraph",
+    "text": "Let jealousy be your teacher. Jealousy can lead you to the very places where you most need healing. It can be your guide into your own dark side and show you the way to total self-realization."
+   },
+   {
+    "type": "paragraph",
+    "text": "Let us point out that monogamy is not a cure for jealousy."
+   },
+   {
+    "type": "paragraph",
+    "text": "avoidant strategies are how you feel safe, but risky strategies are how you grow."
+   },
+   {
+    "type": "paragraph",
+    "text": "you share something very important: the belief that your partner is the hottest thing on legs. They presumably have better things to do with their time and energy than sitting around plotting how to destroy your happiness."
+   },
+   {
+    "type": "paragraph",
+    "text": "Perhaps if being single were an acceptable, even valued, lifestyle, partnerships might develop more out of choice and less out of a sense of necessity or a desperate grab for salvation."
+   },
+   {
+    "type": "paragraph",
+    "text": "Sex that’s limited to perfunctory foreplay and then a race down the express track to orgasm is an insult to the human capacity for pleasure."
+   },
+   {
+    "type": "paragraph",
+    "text": "We like to think that all sensual stimulation is sexual, from a shared emotion to a shared orgasm."
+   },
+   {
+    "type": "paragraph",
+    "text": "We are not in the moment while we are planning the future."
+   },
+   {
+    "type": "paragraph",
+    "text": "None of us looks sexy enough."
+   },
+   {
+    "type": "paragraph",
+    "text": "We believe that if you are not free to say no, you can’t really say yes."
+   },
+   {
+    "type": "paragraph",
+    "text": "Thus sluthood can become a path to transcendence: a freeing of the mind and spirit as well as the body, a way of being in the world that allows expanded awareness, spiritual growth, and love beyond imagining."
    }
   ]
  },
@@ -13854,11 +13854,11 @@ window.FN_QUOTE_BOOKS = [
   "blocks": [
    {
     "type": "paragraph",
-    "text": "Her eyes are like two candles when you watch them gutter down into the sockets of iron candle-sticks.\n— As I Lay Dying, William Faulkner"
+    "text": "Few people want witnesses to their pain, and grief is the worst pain of all.\n— A Torch Against the Night, Sabaa Tahir"
    },
    {
     "type": "paragraph",
-    "text": "Il vincitore è schiavo del bottino\nAnthony Patch\n— The Beautiful and Damned, F. Scott Fitzgerald"
+    "text": "Her eyes are like two candles when you watch them gutter down into the sockets of iron candle-sticks.\n— As I Lay Dying, William Faulkner"
    },
    {
     "type": "paragraph",
@@ -13878,23 +13878,7 @@ window.FN_QUOTE_BOOKS = [
    },
    {
     "type": "paragraph",
-    "text": "Aveva adorato il potere con tale passione che avrebbe pagato per vendersi\n— L’educazione sentimentale, Gustave Flaubert"
-   },
-   {
-    "type": "paragraph",
-    "text": "She thought she would not mind being a knife, so long as it was this hand that wielded her.\n— The Everlasting, Alix E. Harrow"
-   },
-   {
-    "type": "paragraph",
     "text": "The Child who is not embraced by the Village will burn it down to feel its warmth\n— For Black Boys"
-   },
-   {
-    "type": "paragraph",
-    "text": "Era per destino una di quelle persone che vengono al mondo sprovviste di tutto, tranne che della provvisione di sè.\n— La foresta della notte, Djuna Barnes"
-   },
-   {
-    "type": "paragraph",
-    "text": "Amare la vita più che il senso di essa.\n— I fratelli Karamazov, Fëdor Dostoevskij"
    },
    {
     "type": "paragraph",
@@ -13902,15 +13886,39 @@ window.FN_QUOTE_BOOKS = [
    },
    {
     "type": "paragraph",
-    "text": "Reserving judgment is a matter of infinite hope.\n— The Great Gatsby, F. Scott Fitzgerald"
-   },
-   {
-    "type": "paragraph",
     "text": "Thus may we gather honey from the weed.\n— Henry V, William Shakespeare"
    },
    {
     "type": "paragraph",
+    "text": "Amare la vita più che il senso di essa.\n— I fratelli Karamazov, Fëdor Dostoevskij"
+   },
+   {
+    "type": "paragraph",
+    "text": "Laggiù aveva visto evocare sguardi di ogni sorta da far rabbrividire, e ora immaginava che quegli occhi, nel loro maestoso orrore, non si aprissero da fronti umane, ma al margine del cielo o nel cuore delle montagne, bagnati talvolta da un singhiozzo di luna che si cristallizzava sulle ciglia in stalattiti di cera.\n— Il palazzo dei sogni, Ismail Kadare"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sento per te quello che dovrei sentire soltanto per Dio.\n— Il rosso e il nero, Stendhal"
+   },
+   {
+    "type": "paragraph",
     "text": "L'oblio cura tutto e il canto è la sua forma più bella, perchè in una canzone l'uomo non ricorda quel che ama ricordare\n— Ivo Andrić"
+   },
+   {
+    "type": "paragraph",
+    "text": "Aveva adorato il potere con tale passione che avrebbe pagato per vendersi\n— L’educazione sentimentale, Gustave Flaubert"
+   },
+   {
+    "type": "paragraph",
+    "text": "Era per destino una di quelle persone che vengono al mondo sprovviste di tutto, tranne che della provvisione di sè.\n— La foresta della notte, Djuna Barnes"
+   },
+   {
+    "type": "paragraph",
+    "text": "come andavano affermando gli studi immunologici del tempo, per debellare una malattia era necessario inocularne il veleno nel corpo da difendere, vaccinandolo così con la stessa infezione.\n— Le relazioni pericolose, Pierre Choderlos de Laclos"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ah, the soul-destroying boredom - of long days of mild content.\n— Les Mouches, Jean-Paul Sartre"
    },
    {
     "type": "paragraph",
@@ -13919,10 +13927,6 @@ window.FN_QUOTE_BOOKS = [
    {
     "type": "paragraph",
     "text": "Quasi tutto quel che gli uomini han detto di meglio è stato detto in greco.\n— Marguerite Yourcenar"
-   },
-   {
-    "type": "paragraph",
-    "text": "Ah, the soul-destroying boredom - of long days of mild content.\n— Les Mouches, Jean-Paul Sartre"
    },
    {
     "type": "paragraph",
@@ -13938,19 +13942,7 @@ window.FN_QUOTE_BOOKS = [
    },
    {
     "type": "paragraph",
-    "text": "Laggiù aveva visto evocare sguardi di ogni sorta da far rabbrividire, e ora immaginava che quegli occhi, nel loro maestoso orrore, non si aprissero da fronti umane, ma al margine del cielo o nel cuore delle montagne, bagnati talvolta da un singhiozzo di luna che si cristallizzava sulle ciglia in stalattiti di cera.\n— Il palazzo dei sogni, Ismail Kadare"
-   },
-   {
-    "type": "paragraph",
     "text": "The house was a mere cottage, but so home -like in its\n— Recollections of a Happy Life, Marianne North"
-   },
-   {
-    "type": "paragraph",
-    "text": "come andavano affermando gli studi immunologici del tempo, per debellare una malattia era necessario inocularne il veleno nel corpo da difendere, vaccinandolo così con la stessa infezione.\n— Le relazioni pericolose, Pierre Choderlos de Laclos"
-   },
-   {
-    "type": "paragraph",
-    "text": "Sento per te quello che dovrei sentire soltanto per Dio.\n— Il rosso e il nero, Stendhal"
    },
    {
     "type": "paragraph",
@@ -13959,10 +13951,6 @@ window.FN_QUOTE_BOOKS = [
    {
     "type": "paragraph",
     "text": "Il fatto in sè di venire al mondo ed esistere è quanto più complicato possa esserci. Non ce ne rendiamo conto, ma tutti noi, nell'arco della vita, è come se fossimo costantemente in cura, sotto terapia.\n— Seni e uova, Mieko Kawakami"
-   },
-   {
-    "type": "paragraph",
-    "text": "May our means justify our ends\n— The Silvered Serpents, Roshani Chokshi"
    },
    {
     "type": "paragraph",
@@ -13978,15 +13966,27 @@ window.FN_QUOTE_BOOKS = [
    },
    {
     "type": "paragraph",
+    "text": "Il vincitore è schiavo del bottino\nAnthony Patch\n— The Beautiful and Damned, F. Scott Fitzgerald"
+   },
+   {
+    "type": "paragraph",
+    "text": "She thought she would not mind being a knife, so long as it was this hand that wielded her.\n— The Everlasting, Alix E. Harrow"
+   },
+   {
+    "type": "paragraph",
+    "text": "Reserving judgment is a matter of infinite hope.\n— The Great Gatsby, F. Scott Fitzgerald"
+   },
+   {
+    "type": "paragraph",
+    "text": "May our means justify our ends\n— The Silvered Serpents, Roshani Chokshi"
+   },
+   {
+    "type": "paragraph",
     "text": "Everybody worships. The only choice we get is what to worship.\n— This Is Water, David Foster Wallace"
    },
    {
     "type": "paragraph",
     "text": "“You are a little heartless today, aren’t you?” “Never,” I say. “There are seventeen under my bed.”\n— To Kill a Kingdom (Hundred Kingdoms, #1), Alexandra Christo"
-   },
-   {
-    "type": "paragraph",
-    "text": "Few people want witnesses to their pain, and grief is the worst pain of all.\n— A Torch Against the Night, Sabaa Tahir"
    },
    {
     "type": "paragraph",
