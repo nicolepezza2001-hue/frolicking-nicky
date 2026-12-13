@@ -8733,6 +8733,66 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
+  "id": "quote-akhmatova",
+  "title": "Poems",
+  "author": "Anna Akhmatova",
+  "genre": "Poetry",
+  "kicker": "Anna Akhmatova · Poetry",
+  "blocks": [
+   {
+    "type": "heading",
+    "text": "Я живу, как кукушка в часах · 1911"
+   },
+   {
+    "type": "note",
+    "text": "Anna Akhmatova, 1911. English by Andrey Kneller."
+   },
+   {
+    "type": "table",
+    "head": [
+     "Русский",
+     "English"
+    ],
+    "rows": [
+     [
+      "Я живу, как кукушка в часах,\nНе завидую птицам в лесах.\nЗаведут — и кукую.\nЗнаешь, долю такую\nЛишь врагу\nПожелать я могу.",
+      "I live, like a cuckoo in a clock,\nI don’t resent the forest flock.\nWind me — and I sing each time.\nSuch a fate as mine,\nYou know,\nI could only wish my foe."
+     ]
+    ]
+   },
+   {
+    "type": "note",
+    "text": "Translated by Andrey Kneller, with his permission."
+   },
+   {
+    "type": "link",
+    "text": "Andrey Kneller's translation, on Ruverses",
+    "href": "https://ruverses.com/anna-akhmatova/i-live-like-a-cuckoo-in-a-clock/4771/"
+   },
+   {
+    "type": "heading",
+    "text": "Последний тост · The Last Toast · 1934"
+   },
+   {
+    "type": "note",
+    "text": "Anna Akhmatova, «Последний тост» (The Last Toast), 1934. English by Claude, line by line and unrhymed."
+   },
+   {
+    "type": "table",
+    "head": [
+     "Русский",
+     "English"
+    ],
+    "rows": [
+     [
+      "Я пью за разорённый дом,\nЗа злую жизнь мою,\nЗа одиночество вдвоём,\nИ за тебя я пью, —\nЗа ложь меня предавших губ,\nЗа мёртвый холод глаз,\nЗа то, что мир жесток и груб,\nЗа то, что Бог не спас.",
+      "I drink to the ruined house,\nTo my bitter life,\nTo loneliness for two,\nAnd to you I drink, —\nTo the lie of lips that betrayed me,\nTo the dead cold of eyes,\nTo this: the world is cruel and coarse,\nTo this: God did not save."
+     ]
+    ]
+   }
+  ]
+ },
+ {
   "id": "quote-prophet",
   "title": "The Prophet",
   "author": "Kahlil Gibran",
@@ -9126,45 +9186,6 @@ window.FN_QUOTE_BOOKS = [
       "Умрёшь — начнёшь опять сначала\nИ повторится всё, как встарь:\nНочь, ледяная рябь канала,\nАптека, улица, фонарь."
      ]
     ]
-   }
-  ]
- },
- {
-  "id": "quote-akhmatova",
-  "title": "Я живу, как кукушка в часах",
-  "author": "Anna Akhmatova",
-  "genre": "Poetry",
-  "kicker": "Anna Akhmatova · Poetry",
-  "blocks": [
-   {
-    "type": "heading",
-    "text": "The whole poem"
-   },
-   {
-    "type": "note",
-    "text": "Anna Akhmatova, 1911. English by Andrey Kneller."
-   },
-   {
-    "type": "table",
-    "head": [
-     "Русский",
-     "English"
-    ],
-    "rows": [
-     [
-      "Я живу, как кукушка в часах,\nНе завидую птицам в лесах.\nЗаведут — и кукую.\nЗнаешь, долю такую\nЛишь врагу\nПожелать я могу.",
-      "I live, like a cuckoo in a clock,\nI don’t resent the forest flock.\nWind me — and I sing each time.\nSuch a fate as mine,\nYou know,\nI could only wish my foe."
-     ]
-    ]
-   },
-   {
-    "type": "note",
-    "text": "Translated by Andrey Kneller, with his permission."
-   },
-   {
-    "type": "link",
-    "text": "Andrey Kneller's translation, on Ruverses",
-    "href": "https://ruverses.com/anna-akhmatova/i-live-like-a-cuckoo-in-a-clock/4771/"
    }
   ]
  },
@@ -14499,7 +14520,7 @@ window.FN_POEMS = [
   "book": "quote-akhmatova",
   "title": "Я живу, как кукушка в часах",
   "author": "Anna Akhmatova",
-  "heading": "The whole poem",
+  "heading": "Я живу, как кукушка в часах · 1911",
   "versions": [
    {
     "lang": "ru",
@@ -14513,6 +14534,29 @@ window.FN_POEMS = [
     "label": "English",
     "stanzas": [
      "I live, like a cuckoo in a clock,\nI don’t resent the forest flock.\nWind me — and I sing each time.\nSuch a fate as mine,\nYou know,\nI could only wish my foe."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "akhmatova-last-toast",
+  "book": "quote-akhmatova",
+  "title": "Последний тост",
+  "author": "Anna Akhmatova",
+  "heading": "Последний тост · The Last Toast · 1934",
+  "versions": [
+   {
+    "lang": "ru",
+    "label": "Русский",
+    "stanzas": [
+     "Я пью за разорённый дом,\nЗа злую жизнь мою,\nЗа одиночество вдвоём,\nИ за тебя я пью, —\nЗа ложь меня предавших губ,\nЗа мёртвый холод глаз,\nЗа то, что мир жесток и груб,\nЗа то, что Бог не спас."
+    ]
+   },
+   {
+    "lang": "en",
+    "label": "English",
+    "stanzas": [
+     "I drink to the ruined house,\nTo my bitter life,\nTo loneliness for two,\nAnd to you I drink, —\nTo the lie of lips that betrayed me,\nTo the dead cold of eyes,\nTo this: the world is cruel and coarse,\nTo this: God did not save."
     ]
    }
   ]
