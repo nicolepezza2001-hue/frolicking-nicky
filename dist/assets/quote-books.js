@@ -8512,6 +8512,11 @@ window.FN_QUOTE_BOOKS = [
       "I drink to the ruined house,\nTo my bitter life,\nTo loneliness for two,\nAnd to you I drink, —\nTo the lie of lips that betrayed me,\nTo the dead cold of eyes,\nTo this: the world is cruel and coarse,\nTo this: God did not save."
      ]
     ]
+   },
+   {
+    "type": "link",
+    "text": "Katie Farris and Ilya Kaminsky's translation, in the Los Angeles Review",
+    "href": "https://losangelesreview.org/last-toast-anna-akhmatova/"
    }
   ]
  },
