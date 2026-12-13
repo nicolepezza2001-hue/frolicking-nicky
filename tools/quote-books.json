@@ -584,6 +584,12 @@
    "genre": "Poetry",
    "labels": []
   },
+  "nervo": {
+   "title": "En paz",
+   "author": "Amado Nervo",
+   "genre": "Poetry",
+   "labels": []
+  },
   "ulysses": {
    "title": "Ulysses",
    "author": "Alfred, Lord Tennyson",
@@ -1571,6 +1577,11 @@
   {
    "text": "The first gulp from the glass of natural sciences will turn you into an atheist, but at the bottom of the glass God is waiting for you.",
    "author": "Werner Heisenberg"
+  },
+  {
+   "text": "Perché vedo, alla fine del mio duro cammino,\nche sono stato io l’artefice del mio destino;\nche se dalle cose ho tratto miele o fiele,\nè perché vi ho messo io stesso fiele o dolce miele:\nquando ho piantato rosai, ho sempre raccolto rose.",
+   "author": "Amado Nervo",
+   "book": "En paz"
   }
  ]
 }

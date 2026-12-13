@@ -7370,6 +7370,60 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
+  "id": "quote-nervo",
+  "title": "En paz",
+  "author": "Amado Nervo",
+  "genre": "Poetry",
+  "kicker": "Amado Nervo · Poetry",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Perché vedo, alla fine del mio duro cammino,\nche sono stato io l’artefice del mio destino;\nche se dalle cose ho tratto miele o fiele,\nè perché vi ho messo io stesso fiele o dolce miele:\nquando ho piantato rosai, ho sempre raccolto rose."
+   },
+   {
+    "type": "heading",
+    "text": "The whole poem"
+   },
+   {
+    "type": "note",
+    "text": "Amado Nervo, written 20 March 1915, published in Elevación (Madrid, 1916). Epigraph: «Artifex vitae, artifex sui» (maker of his life, maker of himself). English by Claude, line by line and unrhymed."
+   },
+   {
+    "type": "table",
+    "head": [
+     "Español",
+     "English"
+    ],
+    "rows": [
+     [
+      "Muy cerca de mi ocaso, yo te bendigo, Vida,\nporque nunca me diste ni esperanza fallida,\nni trabajos injustos, ni pena inmerecida;",
+      "Very near my sunset, I bless you, Life,\nbecause you never gave me hope that failed,\nnor unjust labours, nor undeserved pain;"
+     ],
+     [
+      "porque veo al final de mi rudo camino\nque yo fui el arquitecto de mi propio destino;",
+      "because I see, at the end of my rough road,\nthat I was the architect of my own destiny;"
+     ],
+     [
+      "que si extraje las mieles o la hiel de las cosas,\nfue porque en ellas puse hiel o mieles sabrosas:\ncuando planté rosales, coseché siempre rosas.",
+      "that if I drew honey or gall from things,\nit was because I put in them gall or sweet honey:\nwhen I planted rose bushes, I always gathered roses."
+     ],
+     [
+      "Cierto, a mis lozanías va a seguir el invierno:\n¡mas tú no me dijiste que mayo fuese eterno!",
+      "True, winter will follow my bloom of youth:\nbut you never told me that May would last for ever!"
+     ],
+     [
+      "Hallé sin duda largas las noches de mis penas;\nmas no me prometiste tan sólo noches buenas;\ny en cambio tuve algunas santamente serenas…",
+      "No doubt I found the nights of my sorrows long;\nbut you never promised me only good nights;\nand in return I had some that were holy and serene…"
+     ],
+     [
+      "Amé, fui amado, el sol acarició mi faz.\n¡Vida, nada me debes! ¡Vida, estamos en paz!",
+      "I loved, I was loved, the sun caressed my face.\nLife, you owe me nothing! Life, we are at peace!"
+     ]
+    ]
+   }
+  ]
+ },
+ {
   "id": "quote-eurydice",
   "title": "Eurydice",
   "author": "H.D.",
@@ -14459,6 +14513,39 @@ window.FN_POEMS = [
     "label": "English",
     "stanzas": [
      "I live, like a cuckoo in a clock,\nI don’t resent the forest flock.\nWind me — and I sing each time.\nSuch a fate as mine,\nYou know,\nI could only wish my foe."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nervo-en-paz",
+  "book": "quote-nervo",
+  "title": "En paz",
+  "author": "Amado Nervo",
+  "heading": "The whole poem",
+  "versions": [
+   {
+    "lang": "es",
+    "label": "Español",
+    "stanzas": [
+     "Muy cerca de mi ocaso, yo te bendigo, Vida,\nporque nunca me diste ni esperanza fallida,\nni trabajos injustos, ni pena inmerecida;",
+     "porque veo al final de mi rudo camino\nque yo fui el arquitecto de mi propio destino;",
+     "que si extraje las mieles o la hiel de las cosas,\nfue porque en ellas puse hiel o mieles sabrosas:\ncuando planté rosales, coseché siempre rosas.",
+     "Cierto, a mis lozanías va a seguir el invierno:\n¡mas tú no me dijiste que mayo fuese eterno!",
+     "Hallé sin duda largas las noches de mis penas;\nmas no me prometiste tan sólo noches buenas;\ny en cambio tuve algunas santamente serenas…",
+     "Amé, fui amado, el sol acarició mi faz.\n¡Vida, nada me debes! ¡Vida, estamos en paz!"
+    ]
+   },
+   {
+    "lang": "en",
+    "label": "English",
+    "stanzas": [
+     "Very near my sunset, I bless you, Life,\nbecause you never gave me hope that failed,\nnor unjust labours, nor undeserved pain;",
+     "because I see, at the end of my rough road,\nthat I was the architect of my own destiny;",
+     "that if I drew honey or gall from things,\nit was because I put in them gall or sweet honey:\nwhen I planted rose bushes, I always gathered roses.",
+     "True, winter will follow my bloom of youth:\nbut you never told me that May would last for ever!",
+     "No doubt I found the nights of my sorrows long;\nbut you never promised me only good nights;\nand in return I had some that were holy and serene…",
+     "I loved, I was loved, the sun caressed my face.\nLife, you owe me nothing! Life, we are at peace!"
     ]
    }
   ]

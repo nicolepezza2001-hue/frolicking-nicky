@@ -194,7 +194,7 @@ a separate Europe close-up, the map legend or the trip buttons under the map on 
   `versions` (lang, label, stanzas; e.g. 中文, Pinyin `zh-Latn`, English, Italiano) and follows Nicky's quotes on that book page,
   English beside Italian, one stanza per row (Nicky's call: no Chinese or pinyin on the page; they stay for Learn by heart).
   Nicky prefers published translations to Claude's: use a free one when it exists (Su Shi's English is Qian Jia's, Stanford
-  Global Medieval Sourcebook, CC BY-NC-SA) and say so in the note; Claude's own only when none can be found. Her Chinese poems (and new ones she asked for: Su Shi, Li Zhiyi) share one **Chinese poetry** page (`po-chu-i`). Tennyson's **Ulysses** (Nov 2026) is English only, in his 1842 spelling, in ten parts to learn.
+  Global Medieval Sourcebook, CC BY-NC-SA) and say so in the note; Claude's own only when none can be found. Her Chinese poems (and new ones she asked for: Su Shi, Li Zhiyi) share one **Chinese poetry** page (`po-chu-i`). Tennyson's **Ulysses** (Nov 2026) is English only, in his 1842 spelling, in ten parts to learn. Amado Nervo's **En paz** (Dec 2026, book `nervo`): Spanish beside Claude's English (`es` is shown on the page too), with Nicky's Italian lines above it as her quote.
   **The Bible** (Nov 2026, book key `apocalisse` kept so her highlights and By heart progress stay): a Poetry page with her
   Italian Apocalisse lines first, then the King James verses she sent, under her five themes (`tools/quote-passages.json`:
   `lead`, `about`, `passages`). Each verse has its reference above it; clicking the verse or the reference opens a small

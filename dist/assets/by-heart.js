@@ -74,7 +74,7 @@
   const hint = word => { if (HAN.test(word)) return '〇'; const m = word.match(/^([^\p{L}\p{N}]*[\p{L}\p{N}])(.*)$/u); return m ? m[1] + m[2].replace(/[\p{L}\p{N}]/gu, '·') : word; };
 
   // ---- Reading aloud, in the browser's own voice --------------------------------------------------------------
-  const VOICES = { en: 'en-GB', it: 'it-IT', fr: 'fr-FR', ru: 'ru-RU', zh: 'zh-CN' };
+  const VOICES = { en: 'en-GB', it: 'it-IT', fr: 'fr-FR', ru: 'ru-RU', es: 'es-ES', zh: 'zh-CN' };
   // A quote has no language of its own: guess it from its letters and its commonest little words
   const SMALL = { it: /^(che|non|il|di|la|è|per|una|sono|mi|ma|del|della|gli|le|ho|come|più)$/, fr: /^(le|les|des|est|je|pas|une|et|qui|que|dans|ne|du|au|vous|il|elle)$/,
     en: /^(the|and|of|to|is|you|that|in|it|i|was|for|my|me|not|with|be)$/ };
