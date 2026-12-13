@@ -8509,7 +8509,7 @@ window.FN_QUOTE_BOOKS = [
     "rows": [
      [
       "Я пью за разорённый дом,\nЗа злую жизнь мою,\nЗа одиночество вдвоём,\nИ за тебя я пью, —\nЗа ложь меня предавших губ,\nЗа мёртвый холод глаз,\nЗа то, что мир жесток и груб,\nЗа то, что Бог не спас.",
-      "I drink to our ruined house,\nto the dolor of my life,\nto our loneliness together;\nand to you I raise my glass,\nto lying lips that have betrayed us,\nto dead-cold, pitiless eyes,\nand to the hard realities:\nthat the world is brutal and coarse,\nthat God in fact has not saved us."
+      "I drink to our ruined house,\nto the dolor of my life,\nto our loneliness together;\nand to you I raise my glass,\nto lying lips that have betrayed us,\nto dead-cold, pitiless eyes,\nthat the world is brutal and coarse,\nthat God in fact has not saved us."
      ]
     ]
    },
@@ -14565,7 +14565,7 @@ window.FN_POEMS = [
     "lang": "en",
     "label": "English",
     "stanzas": [
-     "I drink to our ruined house,\nto the dolor of my life,\nto our loneliness together;\nand to you I raise my glass,\nto lying lips that have betrayed us,\nto dead-cold, pitiless eyes,\nand to the hard realities:\nthat the world is brutal and coarse,\nthat God in fact has not saved us."
+     "I drink to our ruined house,\nto the dolor of my life,\nto our loneliness together;\nand to you I raise my glass,\nto lying lips that have betrayed us,\nto dead-cold, pitiless eyes,\nthat the world is brutal and coarse,\nthat God in fact has not saved us."
     ]
    }
   ]
