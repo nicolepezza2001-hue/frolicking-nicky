@@ -1542,6 +1542,141 @@ window.FN_FRENCH_LESSONS = [
     "title": "Past lessons",
     "blocks": [
       {
+        "added": "class-14-december",
+        "type": "heading",
+        "text": "14 December"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "la dernière fois = the last time"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "la fois précédente = the previous time"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "C'est bientôt = It's soon"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "un canapé = a couch"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "un canapé-lit = a sofa bed"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "Pour le nouvel an = For New Year"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "anesthésiste = anaesthetist"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "J'aurais préféré qu'il soit chirurgien esthétique = I would have preferred him to be a cosmetic surgeon"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "l'après-midi = the afternoon, in the afternoon"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "août = August"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "Ils se disputaient beaucoup = They argued a lot"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "tout le temps = all the time"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "Ma mère voulait prendre soin de mon père = My mother wanted to take care of my father"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "tromper quelqu'un = to cheat on someone"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "Ils aimaient tromper leur mari = They liked cheating on their husband"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "Leçon d'équitation = Horse-riding lesson"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "Son amant = Her/his lover"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "haut-parleur = loudspeaker"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "Enfant avec des handicaps = Child with disabilities"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "lourdeur = heaviness"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "handicap léger = mild disability"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "handicap lourd = severe disability"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "AESH (Accompagnant(e) des élèves en situation de handicap). = AESH = classroom assistant for pupils with disabilities"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "Détruire = To destroy"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "ennuyant = boring"
+      },
+      {
+        "added": "class-14-december",
+        "type": "note",
+        "text": "embêtant = annoying"
+      },
+      {
         "added": "class-2-december",
         "type": "heading",
         "text": "2 December"
@@ -4329,5 +4464,20 @@ window.FN_FRENCH_VOCAB = [
   "id": "fr-99",
   "word": "sauf (Il n’y a personne sauf nous.)",
   "en": "except"
+  },
+  {
+  "id": "fr-100",
+  "word": "tromper quelqu’un (Ils aimaient tromper leur mari.)",
+  "en": "to cheat on someone"
+  },
+  {
+  "id": "fr-101",
+  "word": "se disputer (Ils se disputaient beaucoup.)",
+  "en": "to argue, to fight"
+  },
+  {
+  "id": "fr-102",
+  "word": "prendre soin de (Ma mère voulait prendre soin de mon père.)",
+  "en": "to take care of"
   }
 ];
