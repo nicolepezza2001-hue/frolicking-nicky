@@ -2097,6 +2097,664 @@ window.FN_SILVER_AGE_LESSONS = [
     ]
   },
   {
+    "id": "silver-age-gumilev-acmeism",
+    "number": 7,
+    "title": "Nikolai Gumilev and Acmeism",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "The poet as traveller"
+      },
+      {
+        "type": "note",
+        "text": "Nikolai Stepanovich Gumilev (Николай Степанович Гумилёв, 1886–1921): poet, critic, translator and theorist of poetry, co-founder of Acmeism with Sergey Gorodetsky. His poetry joins romantic imagination, faraway geography, precise form and an ideal of personal courage. His life was all travel, war, literary quarrels and, at the end, political tragedy."
+      },
+      {
+        "type": "note",
+        "text": "In medieval times the poet was a traveller: the troubadour went from court to court with his songs. Gumilev keeps this tradition alive. He loved Kipling, the poet of adventure and far-off lands."
+      },
+      {
+        "type": "note",
+        "text": "Very few people knew him in his lifetime; the general public did not. Yet almost every poet after him was influenced by him (his African poems above all), Mayakovsky being the exception. Adventure poetry was unusual in Russia: before him only Lermontov, who writes about the Caucasus. So Gumilev was labelled a romantic poet."
+      },
+      {
+        "type": "note",
+        "text": "In Soviet times he was suppressed: not published for decades after his execution. He came back only with perestroika, at the end of the 1980s (he was officially rehabilitated in 1992)."
+      },
+      {
+        "type": "note",
+        "text": "The central question of this lesson: how did Gumilev turn the romantic poet-adventurer into a modernist poet?"
+      },
+      {
+        "type": "heading",
+        "text": "Beginnings: The Path of the Conquistadors"
+      },
+      {
+        "type": "note",
+        "text": "He started at nineteen, with his first collection, Путь конквистадоров (The Path of the Conquistadors, 1905), right at the height of the unrest of the 1905 revolution. Everybody was writing about the revolution; he wrote about completely different things: conquistadors like Cortés, explorers, warriors, solitary heroes."
+      },
+      {
+        "type": "note",
+        "text": "Why? Because for him the poet is not a news agency or a newspaper. The poet lives in a world of his own: the young Gumilev builds an alternative world, opposed to ordinary bourgeois life. You can hear French Symbolism in these poems, and romantic adventure books."
+      },
+      {
+        "type": "note",
+        "text": "The book opens with this sonnet, his calling card: the poet as a conquistador in iron armour, chasing a star."
+      },
+      {
+        "type": "table",
+        "head": [
+          "«Я конквистадор в панцире железном…» (1905)",
+          "“I am a conquistador in iron armour…”"
+        ],
+        "rows": [
+          [
+            "Я конквистадор в панцире железном,",
+            "I am a conquistador in iron armour,"
+          ],
+          [
+            "Я весело преследую звезду,",
+            "Merrily I chase a star,"
+          ],
+          [
+            "Я прохожу по пропастям и безднам",
+            "I pass over chasms and abysses"
+          ],
+          [
+            "И отдыхаю в радостном саду.",
+            "And rest in a joyful garden."
+          ],
+          [
+            "Как смутно в небе диком и беззвездном!",
+            "How dim it is in the wild and starless sky!"
+          ],
+          [
+            "Растет туман… но я молчу и жду",
+            "The mist is rising… but I keep silent and wait,"
+          ],
+          [
+            "И верю, я любовь свою найду…",
+            "And I believe that I will find my love…"
+          ],
+          [
+            "Я конквистадор в панцире железном.",
+            "I am a conquistador in iron armour."
+          ],
+          [
+            "И если нет полдневных слов звездам,",
+            "And if the stars have no words of noon,"
+          ],
+          [
+            "Тогда я сам мечту свою создам",
+            "Then I will create my dream myself"
+          ],
+          [
+            "И песней битв любовно зачарую.",
+            "And lovingly enchant it with a song of battles."
+          ],
+          [
+            "Я пропастям и бурям вечный брат,",
+            "I am the eternal brother of chasms and storms,"
+          ],
+          [
+            "Но я вплету в воинственный наряд",
+            "But into my warrior’s dress I will weave"
+          ],
+          [
+            "Звезду долин, лилею голубую.",
+            "The star of the valleys, the blue lily."
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "Notice the last line: the warrior weaves a blue lily into his armour. Even here Gumilev does not just throw himself into romantic dreaming; he tries to discipline it through form (a strict sonnet, with the first line coming back as a refrain)."
+      },
+      {
+        "type": "heading",
+        "text": "The critics"
+      },
+      {
+        "type": "note",
+        "text": "The critics were against him. He rejected the social task of the poet, the 19th-century idea that a writer must criticise society, and the literary critics of the time were very much on the left."
+      },
+      {
+        "type": "note",
+        "text": "Their charges: he is under the influence of the French Symbolists; romantic adventure is obsolete; he is trying to imitate 19th-century poetry; poetry that is not concerned with social issues has no place in modern times."
+      },
+      {
+        "type": "note",
+        "text": "He carried on regardless with two more collections, Романтические цветы (Romantic Flowers, 1908) and Жемчуга (Pearls, 1910), not political at all, on purpose. They show a growing technical confidence and a voice of his own. Little by little he moves away from the metaphysical abstraction of the Symbolists towards concrete images, action and physical experience."
+      },
+      {
+        "type": "heading",
+        "text": "Acmeism and the Guild of Poets"
+      },
+      {
+        "type": "note",
+        "text": "By 1910 the Symbolists were already thirty-five or forty years old, and the world had changed a great deal. The young poets did not see themselves in Symbolism: they needed a new poetic language."
+      },
+      {
+        "type": "note",
+        "text": "In 1911 they founded the Цех поэтов (Guild of Poets), named after a medieval craft guild: Gumilev, Akhmatova, Mandelstam, Gorodetsky, Narbut, Zenkevich and others. The Guild selected its members rigorously: poetry is not something fluid and intangible but a craft, a thing you can define and learn."
+      },
+      {
+        "type": "note",
+        "text": "Acmeism (акмеизм) comes from the Greek akmē, the highest point, the peak: they saw themselves as the summit of pre-revolutionary poetry. The movement took shape in St Petersburg in 1911–1912, and its manifestos came out in the journal Аполлон in 1913, among them Gumilev’s essay Наследие символизма и акмеизм (The Heritage of Symbolism and Acmeism)."
+      },
+      {
+        "type": "note",
+        "text": "The shift in one line: from the mysterious and transcendent to the tangible, the intelligible, the artistically constructed world."
+      },
+      {
+        "type": "heading",
+        "text": "Acmeism versus Symbolism: the problem of the real"
+      },
+      {
+        "type": "note",
+        "text": "For the Symbolists the visible world is a reflection of a deeper, invisible reality. Symbols suggest metaphysical meanings; the poetry is musical, ambiguous, suggestive; the poet is a mediator between the earthly and the transcendent."
+      },
+      {
+        "type": "note",
+        "text": "The Acmeists do not throw this away. Acmeism did not reject symbolism: the symbol is just different. It is not theoretical but practical, not vague but real and precise. Anything can be a symbol, and everyday actions are filled with symbolic meaning."
+      },
+      {
+        "type": "note",
+        "text": "Abstract things stop mattering; what matters are things you can smell, see and feel. The Acmeist principles: the value of the material world in itself, precise language and clear expression, attention to the concrete object and its physical qualities, craftsmanship and compositional discipline."
+      },
+      {
+        "type": "note",
+        "text": "The rich imagery is still there, but it is distant, not vague. Poetry should not dissolve reality into symbols; it should reveal the richness of reality through precise artistic language."
+      },
+      {
+        "type": "note",
+        "text": "That is why they called Pushkin “the first Acmeist”: simply because of his great technical precision."
+      },
+      {
+        "type": "heading",
+        "text": "The poet as explorer: Africa"
+      },
+      {
+        "type": "note",
+        "text": "To find inspiration and open up your mind you cannot sit in a living room in St Petersburg: you need to travel. Adventure becomes a metaphor for artistic and spiritual self-discovery. The poet is an active participant in the world: he observes, risks, explores."
+      },
+      {
+        "type": "note",
+        "text": "Lermontov went to the Caucasus as a representative of colonial power. Gumilev went much further, with no colonial intentions. Between 1908 and 1913 he travelled to Africa four times: Egypt, then Abyssinia (Ethiopia) and Somaliland."
+      },
+      {
+        "type": "note",
+        "text": "Why Abyssinia? Because of Pushkin: his great-grandfather, Abram Gannibal, was an African brought to the court of Peter the Great, and in Pushkin’s day he was believed to come from Abyssinia (historians now often place his birthplace further west, near Lake Chad). For a Russian poet, Africa was Pushkin’s ancestral land."
+      },
+      {
+        "type": "note",
+        "text": "He learnt Arabic and spoke to people in their own language. He loved being with local people and was deeply interested in their way of life."
+      },
+      {
+        "type": "note",
+        "text": "It was a way to experience new things, and he led his own expeditions. In 1913 he was sent by the Academy of Sciences (its Museum of Anthropology and Ethnography, the Kunstkamera) to explore little-known parts of Ethiopia and Somaliland, and he brought back photographs and objects for the museum. Africa, Abyssinia, the Sahara and distant islands keep coming back in his poems."
+      },
+      {
+        "type": "heading",
+        "text": "The Giraffe"
+      },
+      {
+        "type": "note",
+        "text": "Жираф (The Giraffe) was written in 1907 and published in Romantic Flowers (1908), dedicated to Anna Gorenko, the future Akhmatova. Gumilev takes an object, the giraffe, as the symbol: the image of beauty, rarity and otherness."
+      },
+      {
+        "type": "note",
+        "text": "He addresses Anna, who is sad, and offers her an imaginary escape, describing a faraway African landscape: in effect he asks the woman to come with him. But he knows she won’t, because she doesn’t love him enough."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Жираф (1907)",
+          "The Giraffe"
+        ],
+        "rows": [
+          [
+            "Сегодня, я вижу, особенно грустен твой взгляд",
+            "Today, I can see, your gaze is especially sad,"
+          ],
+          [
+            "И руки особенно тонки, колени обняв.",
+            "And your arms especially thin, hugging your knees."
+          ],
+          [
+            "Послушай: далёко, далёко, на озере Чад",
+            "Listen: far, far away, on Lake Chad"
+          ],
+          [
+            "Изысканный бродит жираф.",
+            "An exquisite giraffe roams."
+          ],
+          [
+            "Ему грациозная стройность и нега дана,",
+            "He has been given graceful slenderness and languor,"
+          ],
+          [
+            "И шкуру его украшает волшебный узор,",
+            "And a magic pattern adorns his hide,"
+          ],
+          [
+            "С которым равняться осмелится только луна,",
+            "Which only the moon would dare to rival,"
+          ],
+          [
+            "Дробясь и качаясь на влаге широких озёр.",
+            "Breaking and rocking on the water of the wide lakes."
+          ],
+          [
+            "Вдали он подобен цветным парусам корабля,",
+            "From afar he is like the coloured sails of a ship,"
+          ],
+          [
+            "И бег его плавен, как радостный птичий полёт.",
+            "And his run is smooth, like the joyful flight of a bird."
+          ],
+          [
+            "Я знаю, что много чудесного видит земля,",
+            "I know that the earth sees many wonderful things"
+          ],
+          [
+            "Когда на закате он прячется в мраморный грот.",
+            "When at sunset he hides in a marble grotto."
+          ],
+          [
+            "Я знаю весёлые сказки таинственных стран",
+            "I know merry tales of mysterious lands,"
+          ],
+          [
+            "Про чёрную деву, про страсть молодого вождя,",
+            "About a black maiden, about a young chief’s passion,"
+          ],
+          [
+            "Но ты слишком долго вдыхала тяжёлый туман,",
+            "But you have breathed the heavy fog too long,"
+          ],
+          [
+            "Ты верить не хочешь во что-нибудь, кроме дождя.",
+            "You do not want to believe in anything but rain."
+          ],
+          [
+            "И как я тебе расскажу про тропический сад,",
+            "And how can I tell you about a tropical garden,"
+          ],
+          [
+            "Про стройные пальмы, про запах немыслимых трав…",
+            "About slender palms, about the scent of unimaginable herbs…"
+          ],
+          [
+            "— Ты плачешь? Послушай… далёко, на озере Чад",
+            "You are crying? Listen… far away, on Lake Chad"
+          ],
+          [
+            "Изысканный бродит жираф.",
+            "An exquisite giraffe roams."
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "Look at the form: vivid colours and precise visual details give an almost painted effect, and a long, rocking rhythm carries it, with the short refrain line “Изысканный бродит жираф” at the start and the end. The poem is a story told through description and an emotional answer."
+      },
+      {
+        "type": "note",
+        "text": "The tension is between the speaker’s present, a woman weeping in heavy fog and rain, and the distant African world. The question to ask: does the exotic landscape overcome her sadness, or does its beauty only make the distance between reality and imagination more painful?"
+      },
+      {
+        "type": "heading",
+        "text": "Gumilev and Akhmatova"
+      },
+      {
+        "type": "note",
+        "text": "Gumilev and Akhmatova were a celebrity couple. They came from the same town, Tsarskoe Selo, and the same circle; he proposed to her several times before she accepted, and they married in 1910. Their son, Lev Gumilev, became a historian."
+      },
+      {
+        "type": "note",
+        "text": "It was a marriage between two very different people, and there was competition between them, because he was considered the head of the movement. Women weren’t considered equal to men, and Anna suffered from this."
+      },
+      {
+        "type": "note",
+        "text": "Both were Acmeists, but their voices were very different. Akhmatova’s early poems explore intimate feeling, psychological tension and the drama of personal relationships. Gumilev speaks of love through the language of adventure, distance, idealisation and heroism. They separated (divorcing in 1918), but their literary bond remained important."
+      },
+      {
+        "type": "heading",
+        "text": "War: The Quiver"
+      },
+      {
+        "type": "note",
+        "text": "When the First World War broke out, Gumilev volunteered. He served in the cavalry and received two St George’s Crosses for bravery."
+      },
+      {
+        "type": "note",
+        "text": "In Britain there were many war poets; in Russia there was really only Gumilev. And he is more positive about war than the British poets: war is a test of personality, of character. Many left-wing writers condemned the war, but he was not on the left; after the revolution he even openly called himself a monarchist."
+      },
+      {
+        "type": "note",
+        "text": "His collection Колчан (The Quiver, 1916) comes out of this experience. Courage, discipline, sacrifice and the acceptance of death become his themes. The romantic adventurer becomes a more complex figure, face to face with danger and death."
+      },
+      {
+        "type": "note",
+        "text": "His heroic ideal is not simply a celebration of violence: it is about self-discipline, responsibility and the ability to look danger in the face."
+      },
+      {
+        "type": "heading",
+        "text": "Revolution and Russia"
+      },
+      {
+        "type": "note",
+        "text": "Gumilev was in London and Paris in 1917, with the Russian expeditionary force, and could easily have stayed abroad. He came back in 1918 because he felt he had an obligation to Russia."
+      },
+      {
+        "type": "note",
+        "text": "It surprised people, because he rarely wrote about Russia. Blok, on the contrary, was “happy” to stay: he had become very political, and he could not have written abroad anyway. Relations between the two were strained, because Gumilev stayed out of politics while Blok had thrown himself into it."
+      },
+      {
+        "type": "note",
+        "text": "In Petrograd Gumilev went on working as a translator, editor and lecturer at the heart of the city’s literary life, and the young poets crowded to his workshops."
+      },
+      {
+        "type": "heading",
+        "text": "The late Gumilev: The Lost Tram"
+      },
+      {
+        "type": "note",
+        "text": "After the war he moves from Acmeism towards religious imagery and philosophical reflection: death, memory, the place of the individual in the universe. Костёр (The Bonfire, 1918) and above all Огненный столп (The Pillar of Fire, 1921) are more complex and experimental."
+      },
+      {
+        "type": "note",
+        "text": "Заблудившийся трамвай (The Lost Tram, written in 1919, published in The Pillar of Fire in 1921) is a modernist poem. The narrator jumps onto a tram that rushes through distorted space (the Neva, the Nile and the Seine) and shifting time, among visions of his own death."
+      },
+      {
+        "type": "note",
+        "text": "It is connected to Pushkin’s Медный всадник (The Bronze Horseman): the horseman’s hand in an iron glove that flies at him from beyond the bridge is Falconet’s statue of Peter the Great, which chases poor Evgeny through Petersburg in Pushkin’s poem. Mashenka is often read as Masha Mironova, the heroine of Pushkin’s The Captain’s Daughter, and the powdered pigtail and the Empress take us back to Catherine the Great’s century."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Заблудившийся трамвай (1919)",
+          "The Lost Tram"
+        ],
+        "rows": [
+          [
+            "Шёл я по улице незнакомой",
+            "I was walking down an unknown street"
+          ],
+          [
+            "И вдруг услышал вороний грай,",
+            "And suddenly I heard the cawing of crows,"
+          ],
+          [
+            "И звоны лютни, и дальние громы, —",
+            "And the sound of a lute, and distant thunder:"
+          ],
+          [
+            "Передо мною летел трамвай.",
+            "In front of me a tram was flying."
+          ],
+          [
+            "Как я вскочил на его подножку,",
+            "How I leapt onto its step"
+          ],
+          [
+            "Было загадкою для меня,",
+            "Was a mystery to me;"
+          ],
+          [
+            "В воздухе огненную дорожку",
+            "It left a fiery track in the air"
+          ],
+          [
+            "Он оставлял и при свете дня.",
+            "Even in broad daylight."
+          ],
+          [
+            "Мчался он бурей тёмной, крылатой,",
+            "It rushed like a dark, winged storm,"
+          ],
+          [
+            "Он заблудился в бездне времён…",
+            "It had lost its way in the abyss of time…"
+          ],
+          [
+            "Остановите, вагоновожатый,",
+            "Stop, driver,"
+          ],
+          [
+            "Остановите сейчас вагон.",
+            "Stop the carriage now."
+          ],
+          [
+            "Поздно. Уж мы обогнули стену,",
+            "Too late. We have already rounded the wall,"
+          ],
+          [
+            "Мы проскочили сквозь рощу пальм,",
+            "We have dashed through a grove of palms,"
+          ],
+          [
+            "Через Неву, через Нил и Сену",
+            "Across the Neva, across the Nile and the Seine"
+          ],
+          [
+            "Мы прогремели по трём мостам.",
+            "We thundered over three bridges."
+          ],
+          [
+            "И, промелькнув у оконной рамы,",
+            "And, flashing past the window frame,"
+          ],
+          [
+            "Бросил нам вслед пытливый взгляд",
+            "A beggar old man cast a searching look after us:"
+          ],
+          [
+            "Нищий старик, — конечно тот самый,",
+            "Of course, the very same one"
+          ],
+          [
+            "Что умер в Бейруте год назад.",
+            "Who died in Beirut a year ago."
+          ],
+          [
+            "Где я? Так томно и так тревожно",
+            "Where am I? So languid and so anxious"
+          ],
+          [
+            "Сердце моё стучит в ответ:",
+            "My heart beats in reply:"
+          ],
+          [
+            "«Видишь вокзал, на котором можно",
+            "“Do you see the station where you can"
+          ],
+          [
+            "В Индию Духа купить билет?»",
+            "Buy a ticket to the India of the Spirit?”"
+          ],
+          [
+            "Вывеска… кровью налитые буквы",
+            "A signboard… letters filled with blood"
+          ],
+          [
+            "Гласят — зеленная, — знаю, тут",
+            "Announce: Greengrocer. I know that here,"
+          ],
+          [
+            "Вместо капусты и вместо брюквы",
+            "Instead of cabbages and instead of swedes,"
+          ],
+          [
+            "Мёртвые головы продают.",
+            "They sell dead heads."
+          ],
+          [
+            "В красной рубашке, с лицом, как вымя,",
+            "In a red shirt, with a face like an udder,"
+          ],
+          [
+            "Голову срезал палач и мне,",
+            "The executioner cut off my head too;"
+          ],
+          [
+            "Она лежала вместе с другими",
+            "It lay together with the others"
+          ],
+          [
+            "Здесь, в ящике скользком, на самом дне.",
+            "Here, in a slippery box, at the very bottom."
+          ],
+          [
+            "А в переулке забор дощатый,",
+            "And in the side street a wooden fence,"
+          ],
+          [
+            "Дом в три окна и серый газон…",
+            "A house with three windows and a grey lawn…"
+          ],
+          [
+            "Остановите, вагоновожатый,",
+            "Stop, driver,"
+          ],
+          [
+            "Остановите сейчас вагон!",
+            "Stop the carriage now!"
+          ],
+          [
+            "Машенька, ты здесь жила и пела,",
+            "Mashenka, you lived and sang here,"
+          ],
+          [
+            "Мне, жениху, ковёр ткала,",
+            "You wove a carpet for me, your bridegroom;"
+          ],
+          [
+            "Где же теперь твой голос и тело,",
+            "Where now are your voice and your body,"
+          ],
+          [
+            "Может ли быть, что ты умерла!",
+            "Can it be that you have died!"
+          ],
+          [
+            "Как ты стонала в своей светлице,",
+            "How you moaned in your room,"
+          ],
+          [
+            "Я же с напудренною косой",
+            "While I, with my powdered pigtail,"
+          ],
+          [
+            "Шёл представляться Императрице",
+            "Went to be presented to the Empress"
+          ],
+          [
+            "И не увиделся вновь с тобой.",
+            "And never saw you again."
+          ],
+          [
+            "Понял теперь я: наша свобода —",
+            "Now I understand: our freedom"
+          ],
+          [
+            "Только оттуда бьющий свет,",
+            "Is only a light beating from over there;"
+          ],
+          [
+            "Люди и тени стоят у входа",
+            "People and shadows stand at the entrance"
+          ],
+          [
+            "В зоологический сад планет.",
+            "To the zoological garden of the planets."
+          ],
+          [
+            "И сразу ветер знакомый и сладкий,",
+            "And at once a wind, familiar and sweet,"
+          ],
+          [
+            "И за мостом летит на меня",
+            "And from beyond the bridge there flies at me"
+          ],
+          [
+            "Всадника длань в железной перчатке",
+            "The horseman’s hand in an iron glove"
+          ],
+          [
+            "И два копыта его коня.",
+            "And the two hooves of his horse."
+          ],
+          [
+            "Верной твердынею православья",
+            "As a faithful stronghold of Orthodoxy"
+          ],
+          [
+            "Врезан Исакий в вышине,",
+            "St Isaac’s is carved on high;"
+          ],
+          [
+            "Там отслужу молебен о здравьи",
+            "There I will have a prayer sung for the health"
+          ],
+          [
+            "Машеньки и панихиду по мне.",
+            "Of Mashenka, and a requiem for me."
+          ],
+          [
+            "И всё ж навеки сердце угрюмо,",
+            "And still my heart is gloomy for ever,"
+          ],
+          [
+            "И трудно дышать, и больно жить…",
+            "It is hard to breathe and it hurts to live…"
+          ],
+          [
+            "Машенька, я никогда не думал,",
+            "Mashenka, I never thought"
+          ],
+          [
+            "Что можно так любить и грустить.",
+            "That one could love and grieve so much."
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "Everyday city things (a tram, a greengrocer’s sign, a wooden fence) sit beside visions of other centuries, memories and death. The fragmented story and the shifting time came before modernist poetry and look ahead to it."
+      },
+      {
+        "type": "heading",
+        "text": "Arrest and death"
+      },
+      {
+        "type": "note",
+        "text": "After the revolution he did not leave, even though he could have. At the end of the Civil War, in August 1921, he was arrested by the Cheka, accused of taking part in the so-called Tagantsev conspiracy, an alleged anti-Bolshevik plot, and he was shot with dozens of others. He was thirty-five. Blok had died only a few weeks before."
+      },
+      {
+        "type": "note",
+        "text": "His death was the violent end of one of the most distinctive careers of the Silver Age. His poetry was then suppressed in the Soviet Union for a long time, and his legacy was restored only in the late Soviet years, above all during perestroika."
+      },
+      {
+        "type": "heading",
+        "text": "What Gumilev leaves"
+      },
+      {
+        "type": "note",
+        "text": "He started with very precise language, in the line of Lermontov, and ended up with something very fragmented and modernist, the kind of poetry that would come much later."
+      },
+      {
+        "type": "note",
+        "text": "He went to places not as a tourist or a conqueror, but as someone with real cultural interests. You travel to understand something deeper in yourself and in others."
+      },
+      {
+        "type": "note",
+        "text": "His significance: the central theorist and practitioner of Acmeism; a key figure in the transformation of Russian modernist poetry; a poet who joined classical discipline with romantic imagination; a writer whose work grew from geographical adventure to philosophical and metaphysical depth."
+      }
+    ]
+  },
+  {
     "id": "silver-age-bely-ivanov",
     "kicker": "Study notes · Silver Age poetry",
     "title": "Andrei Bely & Vyacheslav Ivanov",
