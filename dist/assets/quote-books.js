@@ -744,6 +744,71 @@ window.FN_QUOTE_BOOKS = [
   ]
  },
  {
+  "id": "quote-karamazov",
+  "title": "I fratelli Karamazov",
+  "author": "Fëdor Dostoevskij",
+  "genre": "Novels & stories",
+  "kicker": "Fëdor Dostoevskij · Novels & stories",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Amare la vita più che il senso di essa."
+   },
+   {
+    "type": "heading",
+    "text": "Gli insegnamenti di Zosima"
+   },
+   {
+    "type": "paragraph",
+    "text": "Le idee essenziali:"
+   },
+   {
+    "type": "note",
+    "text": "La responsabilità morale non si esaurisce nella colpa giuridica individuale: siamo tutti legati agli altri e partecipiamo alla condizione del mondo."
+   },
+   {
+    "type": "note",
+    "text": "L’amore autentico è un esercizio concreto e faticoso, non un sentimento astratto o un ideale romantico."
+   },
+   {
+    "type": "note",
+    "text": "Nessuno dovrebbe giudicare gli altri supponendosi completamente innocente."
+   },
+   {
+    "type": "note",
+    "text": "La natura e tutti gli esseri viventi meritano amore."
+   },
+   {
+    "type": "note",
+    "text": "L’inferno viene interpretato come la sofferenza di chi non riesce più ad amare."
+   },
+   {
+    "type": "paragraph",
+    "text": "In un certo senso, Ivan e Zosima partono entrambi dalla sofferenza degli innocenti. Ma mentre Ivan rifiuta di riconciliarsi con un mondo ingiusto, Zosima pone al centro la responsabilità di ciascuno nel ridurre quella sofferenza."
+   },
+   {
+    "type": "heading",
+    "text": "Надры́в (nadryv)"
+   },
+   {
+    "type": "paragraph",
+    "text": "Надры́в (nadryv) deriva da надорвать, «lacerare», «strappare parzialmente». L’immagine è quella di qualcosa che si lacera sotto una tensione eccessiva."
+   },
+   {
+    "type": "paragraph",
+    "text": "In Dostoevskij indica una forma di esasperazione emotiva in cui il dolore, l’orgoglio e il desiderio di umiliarsi diventano inseparabili. Non è semplice sofferenza: il personaggio contribuisce ad alimentare la propria sofferenza, talvolta ricavandone una sorta di gratificazione morale."
+   },
+   {
+    "type": "paragraph",
+    "text": "Pensa a Katerina: potrebbe liberarsi di Mitja, ma continua a sacrificarsi per lui. La sua sofferenza è autentica, eppure le permette anche di sentirsi moralmente superiore. È questo il paradosso del nadryv: persino l’umiltà può diventare una manifestazione di orgoglio."
+   },
+   {
+    "type": "paragraph",
+    "text": "È anche il titolo del Libro IV, Надрывы, al plurale."
+   }
+  ]
+ },
+ {
   "id": "quote-zhivago",
   "title": "Il dottor Živago",
   "author": "Boris Pasternak",
@@ -13896,10 +13961,6 @@ window.FN_QUOTE_BOOKS = [
    {
     "type": "paragraph",
     "text": "Thus may we gather honey from the weed.\n— Henry V, William Shakespeare"
-   },
-   {
-    "type": "paragraph",
-    "text": "Amare la vita più che il senso di essa.\n— I fratelli Karamazov, Fëdor Dostoevskij"
    },
    {
     "type": "paragraph",

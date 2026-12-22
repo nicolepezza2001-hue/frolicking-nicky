@@ -201,7 +201,9 @@ for (const [key, p] of Object.entries(passages)) {
   const book = books[key]; if (!book) continue;
   book.blocks.forEach(b => { const a = p.about?.[fp(b.text)]; if (a) Object.assign(b, a); });
   if (p.lead && book.blocks.length) book.blocks.unshift({ type: 'heading', text: p.lead });
-  (p.passages || []).forEach(x => book.blocks.push(x.heading ? { type: 'heading', text: x.heading } : { type: 'paragraph', text: x.text, ref: x.ref, about: x.about }));
+  // A passage can also be a bullet point ('bullet'), for notes like the Karamazov concepts
+  (p.passages || []).forEach(x => book.blocks.push(x.heading ? { type: 'heading', text: x.heading } : x.bullet ? { type: 'note', text: x.bullet }
+    : { type: 'paragraph', text: x.text, ref: x.ref, about: x.about }));
   // Each reference links to its whole chapter, and the page ends with links to read the whole books
   const chapter = ref => { const m = ref.match(/^(.+?) (\d+):[\d–-]+$/); return m && p.chapter?.replace('{chapter}', encodeURIComponent((p.names?.[m[1]] || m[1]) + ' ' + m[2]).replace(/%20/g, '+')); };
   book.blocks.forEach(b => { if (b.ref && chapter(b.ref)) b.chapter = chapter(b.ref); });
