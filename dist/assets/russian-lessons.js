@@ -1536,5 +1536,10 @@ window.FN_RUSSIAN_VOCAB = [
   "word": "притворяться / притвориться (+ instrumental: притворяться больным; or что…; also делать вид)",
   "en": "to pretend",
   "was": { "word": "притворяться / притвориться", "en": "to pretend (+ instrumental: притворяться больным; or что…); also делать вид" }
+  },
+  {
+  "id": "ru-134",
+  "word": "превращаться / превратиться (в + accusative: Вода превратилась в лёд. Она превратилась в ведьму. Мечта превратилась в кошмар.)",
+  "en": "to turn into, to transform into"
   }
 ];
