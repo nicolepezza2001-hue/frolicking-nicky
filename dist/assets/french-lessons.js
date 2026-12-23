@@ -4617,26 +4617,31 @@ window.FN_FRENCH_VOCAB = [
   },
   {
   "id": "fr-103",
+  "gone": true,
   "word": "aveugle (Il est aveugle.)",
   "en": "blind"
   },
   {
   "id": "fr-104",
+  "gone": true,
   "word": "sourd (Il est un peu sourd.)",
   "en": "deaf"
   },
   {
   "id": "fr-105",
+  "gone": true,
   "word": "un puits (les puits)",
   "en": "a well"
   },
   {
   "id": "fr-106",
+  "gone": true,
   "word": "un trou",
   "en": "a hole"
   },
   {
   "id": "fr-107",
+  "gone": true,
   "word": "une charrette (les charrettes)",
   "en": "a cart"
   },
@@ -4652,6 +4657,7 @@ window.FN_FRENCH_VOCAB = [
   },
   {
   "id": "fr-110",
+  "gone": true,
   "word": "un colocataire, une colocataire (also une colocatrice)",
   "en": "a flatmate"
   },

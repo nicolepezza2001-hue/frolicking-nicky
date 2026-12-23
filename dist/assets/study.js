@@ -437,7 +437,9 @@
   // Imported words join the list once; a word Nicky removes or edits afterwards stays that way
   Object.entries(SEED).forEach(([id, seed]) => {
     const list = (state.vocab[id] ||= []), done = (state.seeded ||= {})[id] || [];
-    seed.forEach(w => { if (!done.includes(w.id) && !list.some(v => v.id === w.id)) list.push({ id: w.id, word: w.word, en: w.en }); });
+    seed.forEach(w => { if (!w.gone && !done.includes(w.id) && !list.some(v => v.id === w.id)) list.push({ id: w.id, word: w.word, en: w.en }); });
+    // A seed taken back (`gone`, e.g. too many words from one class) leaves her list, unless she changed or starred it
+    seed.forEach(w => { if (!w.gone) return; const i = list.findIndex(v => v.id === w.id && v.word === w.word && v.en === w.en && !v.star); if (i >= 0) list.splice(i, 1); });
     // A seed word corrected later (its old wording kept in `was`) is updated too, unless Nicky changed it herself
     seed.forEach(w => list.forEach(v => { if (w.was && v.id === w.id && v.word === w.was.word && v.en === w.was.en) { v.word = w.word; v.en = w.en; } }));
     state.seeded[id] = seed.map(w => w.id); save();
