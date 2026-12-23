@@ -2755,6 +2755,435 @@ window.FN_SILVER_AGE_LESSONS = [
     ]
   },
   {
+    "id": "silver-age-akhmatova-lesson",
+    "number": 8,
+    "title": "Anna Akhmatova: a life in poetry",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "A life in poetry"
+      },
+      {
+        "type": "note",
+        "text": "Anna Andreyevna Akhmatova (Анна Андреевна Ахматова, 1889–1966) was born Anna Gorenko near Odessa and grew up in Tsarskoe Selo, near St Petersburg. She is one of the leading voices of twentieth-century Russian poetry. She began publishing in the 1910s and became famous with her first collections; then she lived through the Revolution, the Stalinist terror, the Second World War and the post-war ideological campaigns."
+      },
+      {
+        "type": "note",
+        "text": "Of the great poets of her generation she lived the longest, and she was very generous. Akhmatova is a pseudonym: her father did not want her to use his surname for poetry, so she took the surname of a Tatar great-grandmother."
+      },
+      {
+        "type": "note",
+        "text": "Her poetry moved from intimate lyrics to monumental historical testimony. The central question of this lesson: how can poetry keep both individual experience and the collective memory of a people alive in an age of political catastrophe?"
+      },
+      {
+        "type": "heading",
+        "text": "A new female readership"
+      },
+      {
+        "type": "note",
+        "text": "By her time the situation had changed: women were literate, and so a female readership grew. Nineteenth-century Russia had had no famous women writers, unlike England or America. Before the First World War every young woman owned her books."
+      },
+      {
+        "type": "note",
+        "text": "She and Gumilev went to neighbouring schools in Tsarskoe Selo, a special place, in Pushkin’s shade, blessed by genius (Pushkin had studied at the Lyceum there). Male critics always said her work was insignificant, “female poetry”."
+      },
+      {
+        "type": "note",
+        "text": "Poets and prose writers had different jobs. The “voice of a generation” was usually a prose writer; poets talked about the life of the soul, not the life of the country. Pushkin too lived through a great deal, but only towards the end of his life did he start writing about history."
+      },
+      {
+        "type": "note",
+        "text": "Nekrasov broke this rule: he was the first poet to write about political things. Akhmatova grew up with the idea that poets are deeply involved in their country. She became the voice of the collective memory of the people: she speaks on behalf of all those who cannot express themselves in a poetic voice."
+      },
+      {
+        "type": "heading",
+        "text": "Acmeism: her own decision"
+      },
+      {
+        "type": "note",
+        "text": "Akhmatova came out of the Silver Age, a period of extraordinary experiment in poetry, and was associated with Acmeism, founded by Nikolai Gumilev and Sergei Gorodetsky around 1912. Being an Acmeist was her own decision, separate from Gumilev’s."
+      },
+      {
+        "type": "note",
+        "text": "Like the other Acmeists she was reacting against the obscurity and excessive mysticism of Symbolism. They wanted precision, material objects, architectural clarity and the expressive power of concrete detail: poetry should transform the visible world rather than escape from it. Her fellow Acmeists included Osip Mandelstam; Mikhail Kuzmin, close to them, was another important contemporary."
+      },
+      {
+        "type": "note",
+        "text": "The Acmeists draw attention to seemingly insignificant everyday actions that everybody performs, which are actually important."
+      },
+      {
+        "type": "heading",
+        "text": "Evening and Rosary: the glove"
+      },
+      {
+        "type": "note",
+        "text": "Her first collection was Вечер (Evening, 1912); the second, Чётки (Rosary, 1914), made her widely famous. She writes about love from her own experience (unlike Emily Dickinson). Love is not an abstract ideal but a complex psychological experience; gesture, silence, clothes, rooms and everyday objects reveal the emotional conflict."
+      },
+      {
+        "type": "note",
+        "text": "The most famous example: putting the right-hand glove on the left hand (in the poem, the left glove on the right hand). A mundane, everyday action that is uncomfortable, and it stands for a woman being abandoned by her partner."
+      },
+      {
+        "type": "table",
+        "head": [
+          "«Песня последней встречи» (1911)",
+          "“Song of the Last Meeting”"
+        ],
+        "rows": [
+          [
+            "Так беспомощно грудь холодела,",
+            "So helplessly my breast grew cold,"
+          ],
+          [
+            "Но шаги мои были легки.",
+            "But my steps were light."
+          ],
+          [
+            "Я на правую руку надела",
+            "On my right hand I put"
+          ],
+          [
+            "Перчатку с левой руки.",
+            "The glove from my left hand."
+          ],
+          [
+            "Показалось, что много ступеней,",
+            "It seemed there were many steps,"
+          ],
+          [
+            "А я знала — их только три!",
+            "But I knew there were only three!"
+          ],
+          [
+            "Между кленов шепот осенний",
+            "Among the maples an autumn whisper"
+          ],
+          [
+            "Попросил: «Со мною умри!",
+            "Begged: “Die with me!"
+          ],
+          [
+            "Я обманут моей унылой,",
+            "I have been deceived by my dreary,"
+          ],
+          [
+            "Переменчивой, злой судьбой».",
+            "Fickle, cruel fate.”"
+          ],
+          [
+            "Я ответила: «Милый, милый!",
+            "I answered: “Darling, darling!"
+          ],
+          [
+            "И я тоже. Умру с тобой…»",
+            "I too. I will die with you…”"
+          ],
+          [
+            "Это песня последней встречи.",
+            "This is the song of the last meeting."
+          ],
+          [
+            "Я взглянула на темный дом.",
+            "I looked up at the dark house."
+          ],
+          [
+            "Только в спальне горели свечи",
+            "Only in the bedroom candles burned"
+          ],
+          [
+            "Равнодушно-желтым огнем.",
+            "With an indifferent yellow flame."
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "She starts in medias res, in the middle of a dramatic situation. A nineteenth-century poet would have given a full description first. Akhmatova is modern: the speed of life had picked up, and poetic language reflects the change."
+      },
+      {
+        "type": "note",
+        "text": "Her female speaker is not just sitting and observing: her poetic voice is very active, remembering, judging, speaking. Since there were hardly any female poets before her, this was surprising. For Pushkin a woman is not an actor but a recipient with no feelings of her own: she only arouses feelings in men, and they act on them. Pushkin, Lermontov, all the best of them still had the same boring view of women. Akhmatova shows women as actors, doing things."
+      },
+      {
+        "type": "note",
+        "text": "She transformed the traditional love lyric into a psychological grammar of the female point of view, a concise psychological drama, and so it was very controversial. Gumilev himself was jealous of her success, especially as she grew more popular than him."
+      },
+      {
+        "type": "heading",
+        "text": "War and revolution: why she stayed"
+      },
+      {
+        "type": "note",
+        "text": "The First World War changed her vision. Белая стая (White Flock, 1917) moves beyond private love towards religious, historical and national themes. The Revolution of 1917 brought the collapse of the old cultural world."
+      },
+      {
+        "type": "note",
+        "text": "Why didn’t she leave? She had her son Lev, and she could have left, but she felt tied to Russia. Tsvetaeva, who did leave, suffered greatly: she could not be a poet outside Russia, cut off from the voice of her language. Akhmatova did not support the Bolsheviks, but she supported the country."
+      },
+      {
+        "type": "note",
+        "text": "In August 1921 her former husband Gumilev was shot by the Bolsheviks (they had divorced in 1918); Blok had died that same month. By 1921 the Silver Age was basically gone. She felt an obligation to survive, to be the last remnant of that age in order to tell its story: an extraordinary historical optimism, always thinking of the time when she would be able to tell it."
+      },
+      {
+        "type": "note",
+        "text": "The key question: what does it mean for a poet to stay in a country whose political system is destroying the culture the poet belongs to? Her poetry increasingly explores loss, historical rupture and the responsibility of surviving as an artist."
+      },
+      {
+        "type": "heading",
+        "text": "The poet and the city"
+      },
+      {
+        "type": "note",
+        "text": "St Petersburg was the place of great poetry. In her work it is more than a setting: it is a cultural and historical identity, linking her to Pushkin, the imperial past and the Silver Age. For many years she lived in the Sheremetev Palace, the Fountain House (Фонтанный дом), on the Fontanka."
+      },
+      {
+        "type": "note",
+        "text": "In her later poetry Petersburg becomes Leningrad, marked by revolution, terror, war and the siege. The transformation of the city is the transformation of Russia itself: her Petersburg is both a remembered cultural landscape and a witness to catastrophe."
+      },
+      {
+        "type": "heading",
+        "text": "Silence and survival under Stalin"
+      },
+      {
+        "type": "note",
+        "text": "After Gumilev’s execution she was more and more exposed. Her poetry was effectively kept out of print for much of the 1920s and 1930s. Her silence was not simply an absence of writing: it was a condition imposed by repression, the conflict between artistic expression and state control."
+      },
+      {
+        "type": "note",
+        "text": "Her son, Lev Gumilev, was arrested in 1935 and again in 1938, and spent years in prison and exile (he was arrested once more in 1949). Her third husband, the art historian Nikolai Punin, was arrested too and died in a labour camp in 1953."
+      },
+      {
+        "type": "note",
+        "text": "She was personally struck by the machine. Lev was always angry with her: he felt she had not done enough to save him. Pasternak, to stay safe, said nothing at all; he died in 1960, after the Nobel affair, when he was forced to refuse the prize (1958)."
+      },
+      {
+        "type": "note",
+        "text": "She survived through translation, which earned her some money, through literary scholarship (on Pushkin above all) and through the support of friends. In 1946 Andrei Zhdanov attacked her in public as “half nun, half harlot”, and she was expelled from the Writers’ Union."
+      },
+      {
+        "type": "heading",
+        "text": "Requiem (1935–1940)"
+      },
+      {
+        "type": "note",
+        "text": "Реквием is a cycle of poems describing life in the Soviet Union in the shadow of the terror, for everyone whose relatives were imprisoned. It begins with a short prose piece, «Вместо предисловия» (Instead of a preface): she spent seventeen months in the prison queues in Leningrad, and one day a woman with blue lips behind her whispered, “А это вы можете описать?” (Can you describe this?). She answered, “Могу” (I can). Personal suffering becomes collective testimony."
+      },
+      {
+        "type": "note",
+        "text": "The epigraph, written in 1961, says why she stayed:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Requiem, epigraph (1961)",
+          "“No, not under a foreign sky”"
+        ],
+        "rows": [
+          [
+            "Нет, и не под чуждым небосводом,",
+            "No, not under a foreign sky,"
+          ],
+          [
+            "И не под защитой чуждых крыл, —",
+            "Nor in the shelter of foreign wings:"
+          ],
+          [
+            "Я была тогда с моим народом,",
+            "I was with my people then,"
+          ],
+          [
+            "Там, где мой народ, к несчастью, был.",
+            "There where my people, unhappily, were."
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "Russia as an idea is always shown as a woman, as most countries are: for Blok she was a wife, for many others a mother. In Requiem the mother is the figure of Russia, waiting in the queue. She is also the Mother of God, waiting for Jesus to be executed, and so is every mother in the queue."
+      },
+      {
+        "type": "note",
+        "text": "The Acmeists were less interested in religion than the Symbolists, but Akhmatova was, and biblical associations come back here, together with lament and the Russian poetic tradition. From the tenth poem, «Распятие» (Crucifixion):"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Requiem X, «Распятие»",
+          "“Crucifixion”"
+        ],
+        "rows": [
+          [
+            "Магдалина билась и рыдала,",
+            "Magdalene struggled and sobbed,"
+          ],
+          [
+            "Ученик любимый каменел,",
+            "The beloved disciple turned to stone,"
+          ],
+          [
+            "А туда, где молча Мать стояла,",
+            "But where the Mother stood in silence"
+          ],
+          [
+            "Так никто взглянуть и не посмел.",
+            "No one even dared to look."
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "It was impossible to publish. Since keeping a written copy was dangerous, she memorised it together with trusted friends (Lydia Chukovskaya among them), who kept it in their memories, and she put it together in the 1960s. Even then it could not be published in the Soviet Union: it came out in Munich in 1963, and in Russia only in 1987."
+      },
+      {
+        "type": "note",
+        "text": "In the epilogue she asks that if a monument is ever raised to her, it should stand by the prison where she queued:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Requiem, Epilogue II",
+          "“Where I stood for three hundred hours”"
+        ],
+        "rows": [
+          [
+            "А здесь, где стояла я триста часов",
+            "But here, where I stood for three hundred hours"
+          ],
+          [
+            "И где для меня не открыли засов.",
+            "And where they never drew back the bolt for me."
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "The place where she stood in line is now a memorial: since 2006 her statue has faced the Kresty prison across the Neva."
+      },
+      {
+        "type": "heading",
+        "text": "The siege and Courage"
+      },
+      {
+        "type": "note",
+        "text": "At the start of the Second World War she stayed in Leningrad; in 1941 she was evacuated to Tashkent, where she lived until 1944. The siege of Leningrad became one of the defining experiences of her generation. Unlike Moscow, taken by Napoleon, St Petersburg had never been taken by anyone."
+      },
+      {
+        "type": "note",
+        "text": "The courage of the people is also the act of speaking the language, keeping it alive: language as resistance. Her poem Мужество (Courage, 1942) ties national survival to the preservation of the language: to keep the language is to keep the possibility of national and historical continuity. Its last lines:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "«Мужество» (1942), closing lines",
+          "“Courage”"
+        ],
+        "rows": [
+          [
+            "Не страшно под пулями мертвыми лечь,",
+            "It is not frightening to lie dead under the bullets,"
+          ],
+          [
+            "Не горько остаться без крова,",
+            "It is not bitter to be left without a roof,"
+          ],
+          [
+            "И мы сохраним тебя, русская речь,",
+            "And we will keep you, Russian speech,"
+          ],
+          [
+            "Великое русское слово.",
+            "Great Russian word."
+          ],
+          [
+            "Свободным и чистым тебя пронесем,",
+            "We will carry you through, free and pure,"
+          ],
+          [
+            "И внукам дадим, и от плена спасем",
+            "Give you to our grandchildren, and save you from captivity"
+          ],
+          [
+            "Навеки.",
+            "For ever."
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "Language is something that can keep us alive, and she says so. She is alluding to the Gospel of John: in the beginning was the Word, and the Word was God. Her wartime poetry speaks of solidarity with the people and the city; in class we also talked about how Russian people were treated on the Eastern Front."
+      },
+      {
+        "type": "heading",
+        "text": "Poem Without a Hero (1940–1965)"
+      },
+      {
+        "type": "note",
+        "text": "Поэма без героя is her most formally complex work. Begun in 1940, she revised it for more than twenty years. It returns to Petersburg in 1913, the world of the Silver Age on the eve of the war: historical figures, literary allusions, memories, masks and theatre all side by side."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Poem Without a Hero, Introduction",
+          "“From the year nineteen-forty”"
+        ],
+        "rows": [
+          [
+            "Из года сорокового,",
+            "From the year nineteen-forty,"
+          ],
+          [
+            "Как с башни, на всё гляжу.",
+            "As from a tower, I look at everything."
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "The title: poems about battles always used to have a hero. Pushkin’s Медный всадник (The Bronze Horseman) broke the rule: its battle is one man’s only, and Evgeny is an insignificant clerk, not a hero. Akhmatova remembers this, and alludes to the lack of heroes."
+      },
+      {
+        "type": "note",
+        "text": "It is not about one person but about every single one of us who went through that time. The past is not remembered as a straight line (if it is, we are creating a narrative). Memory is patchy: important things are forgotten, unimportant ones remembered. So the past comes as a collection of fragments that need interpreting."
+      },
+      {
+        "type": "note",
+        "text": "Reading it to work out who each figure really is, is hard. She asks a question: people either stay, or leave, or die, and here she tries to unite all three. Why stay, why leave, why die?"
+      },
+      {
+        "type": "note",
+        "text": "She carried a historical guilt as a survivor: was staying the right choice? The poem examines the moral responsibility of a whole generation and the link between art, memory and guilt. Memory itself is a matter of ethics: the existence of memory is an act. Choosing to remember, and putting it on paper, returns these people to life. Key concept: memory as an ethical act."
+      },
+      {
+        "type": "heading",
+        "text": "Recognition"
+      },
+      {
+        "type": "note",
+        "text": "In her last years she received growing international recognition: the Etna-Taormina prize in Italy in 1964, and an honorary doctorate from Oxford in 1965. She was nominated for the Nobel Prize. As we heard in class, after Pasternak the Committee did not want to give any more prizes to Russians, until Solzhenitsyn (1970), who in her teacher’s view was rewarded more for his civic courage than for his prose, which is not the greatest. (In fact Mikhail Sholokhov, the official Soviet novelist, won in 1965, the year she was nominated.)"
+      },
+      {
+        "type": "note",
+        "text": "She died on 5 March 1966 and is buried at Komarovo, near Leningrad. Requiem and Poem Without a Hero became central texts of twentieth-century Russian literature."
+      },
+      {
+        "type": "heading",
+        "text": "What Akhmatova leaves"
+      },
+      {
+        "type": "note",
+        "text": "A Symbolist could never have written clearly about historical catastrophe. She took on herself the obligation to be a witness, the voice of a dying generation."
+      },
+      {
+        "type": "note",
+        "text": "Her poetry is not just lyricism, and not just ethics, but a mix of both: it joins the intimate experience of one person with the historical fate of a people."
+      },
+      {
+        "type": "note",
+        "text": "Her contribution: she turned the female love lyric into a subtle form of psychological expression; she developed Acmeist precision into a language able to speak of historical catastrophe; she kept the memory of those silenced by terror; and she showed that poetry can be both artistic creation and historical witness."
+      }
+    ]
+  },
+  {
     "id": "silver-age-bely-ivanov",
     "kicker": "Study notes · Silver Age poetry",
     "title": "Andrei Bely & Vyacheslav Ivanov",
