@@ -2,7 +2,7 @@
    Nicky's own lessons are copied to a secret gist on her GitHub account and fetched back on her other devices.
    The gist key (a GitHub token allowed only to read and write gists) is remembered on each device she connects. */
 (() => {
-  const KEYS = ['fn-study-v1', 'fn-study-lessons-v1', 'fn-study-annotations-v1', 'fn-study-heart-v1', 'fn-study-verbs-v1', 'fn-study-exercises-v1'];
+  const KEYS = ['fn-study-v1', 'fn-study-lessons-v1', 'fn-study-annotations-v1', 'fn-study-heart-v1', 'fn-study-verbs-v1', 'fn-study-exercises-v1', 'fn-study-recover-v1'];
   const SELF = 'fn-study-sync-v1', FILE = 'study.json', NAME = 'Frolicking Nicky study (private sync)';
   const API = 'https://api.github.com';
   let conf = {};
@@ -42,7 +42,9 @@
     return JSON.parse(text);
   };
 
-  let timer = 0, busy = false, again = false;
+  // Until this device has heard from the gist, saves made while the page opens (like new words being added to her lists)
+  // are not her changes: counting them made an old copy look newest and overwrite her stars on every device (Dec 2026)
+  let timer = 0, busy = false, again = false, heard = !conf.token, held = false;
   const ui = { status: null };
   const say = text => { if (ui.status) ui.status.textContent = text; };
   const when = t => new Date(t).toLocaleString(undefined, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
@@ -69,16 +71,70 @@
         conf.syncedAt = Date.now(); keep();
       } else { conf.syncedAt = Date.now(); keep(); }
       settled();
+      if (!heard) { heard = true; if (held) { held = false; window.fnStudyChanged(); } }
+      if (id) recoverStars(id);
     } catch (e) {
       say((navigator.onLine === false ? 'Offline. Changes will sync when you are back online.' : 'Could not sync: ' + e.message));
+      if (!heard) { heard = true; if (held) { held = false; window.fnStudyChanged(); } }
     } finally {
       busy = false;
       if (again) { again = false; sync(); }
     }
   };
 
+  // Stars lost to that bug are still in the gist's history. Once (for every device, the mark syncs), look back through the
+  // saved versions since stars arrived (11 Dec 2026): wherever 3 or more stars vanished between two looks, they were lost, not
+  // unstarred one by one, so they come back on the words still in her list. The page then reopens with them.
+  const RECOVER = 'fn-study-recover-v1';
+  let recovering = false;
+  const recoverStars = async id => {
+    if (recovering) return;
+    try { if (localStorage.getItem(RECOVER)) return; } catch (_) { return; }
+    recovering = true;
+    try {
+      const list = [];
+      for (let page = 1; page <= 30; page++) {
+        const got = await call('/gists/' + id + '/commits?per_page=100&page=' + page);
+        list.push(...got.filter(c => c.committed_at >= '2026-12-11T17:00:00Z'));
+        if (got.length < 100 || got.some(c => c.committed_at < '2026-12-11T17:00:00Z')) break;
+      }
+      // Newest first; about 60 looks spread evenly across them, always including the newest and the oldest
+      const step = Math.max(1, Math.ceil(list.length / 60)), picks = [];
+      for (let i = 0; i < list.length; i += step) picks.push(list[i]);
+      if (list.length && picks[picks.length - 1] !== list[list.length - 1]) picks.push(list[list.length - 1]);
+      const starsAt = async c => {
+        const g = await call('/gists/' + id + '/' + c.version), f = g.files?.[FILE];
+        if (!f) return null;
+        const text = f.truncated ? await (await fetch(f.raw_url, { cache: 'no-store' })).text() : f.content;
+        const study = JSON.parse(JSON.parse(text).data?.['fn-study-v1'] || '{}'), out = {};
+        Object.entries(study.vocab || {}).forEach(([lang, words]) => { out[lang] = new Set((words || []).filter(w => w.star).map(w => w.id)); });
+        return out;
+      };
+      const lost = {};
+      let newer = null;
+      for (const c of picks) {
+        let older = null; try { older = await starsAt(c); } catch (_) {}
+        if (!older) continue;
+        if (newer) Object.entries(older).forEach(([lang, ids]) => {
+          const gone = [...ids].filter(x => !newer[lang]?.has(x));
+          if (gone.length >= 3) gone.forEach(x => (lost[lang] ||= new Set()).add(x));
+        });
+        newer = older;
+      }
+      const study = JSON.parse(localStorage.getItem('fn-study-v1') || '{}');
+      let back = 0;
+      Object.entries(lost).forEach(([lang, ids]) => (study.vocab?.[lang] || []).forEach(w => { if (ids.has(w.id) && !w.star) { w.star = true; back++; } }));
+      if (back) localStorage.setItem('fn-study-v1', JSON.stringify(study));
+      localStorage.setItem(RECOVER, JSON.stringify({ at: Date.now(), back }));
+      window.fnStudyChanged();
+      if (back) location.reload(); // the newer stamp makes the reopened page send them to the gist
+    } catch (_) { /* try again next time the page opens */ }
+    finally { recovering = false; }
+  };
+
   // study.js, lesson-editor.js and study-annotations.js call this after every save
   window.fnStudyChanged = () => {
+    if (!heard) { held = true; return; }
     const h = fingerprint(current()); if (h === conf.hash) return;
     conf.hash = h; conf.changedAt = Date.now(); keep();
     if (!conf.token) return;
