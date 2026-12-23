@@ -1542,6 +1542,141 @@ window.FN_FRENCH_LESSONS = [
     "title": "Past lessons",
     "blocks": [
       {
+        "added": "class-23-december",
+        "type": "heading",
+        "text": "23 December"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "Il est aveugle = He is blind"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "Il est un peu sourd = He is a bit deaf"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "la Casamance = Casamance (the region in the south of Senegal)"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "eau & assainissement = water and sanitation"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "Un puits = a well"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "Tu as besoin de bouillir l'eau = You need to boil the water"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "Un trou = a hole"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "Pour les champs = for the fields"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "93 = quatre-vingt-treize"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "73 = soixante-treize"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "Il y avait très peu de voitures = There were very few cars"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "Les charrettes = The carts"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "C'était mieux avant = It was better before"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "Elle était très déçue = She was very disappointed"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "L'atmosphère apaisée du Mexique me manque = I miss the calm atmosphere of Mexico"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "SNCF = the French national railway company"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "Ouigo = the SNCF's low-cost high-speed trains"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "Mon colocataire = My flatmate (a man)"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "Ma colocatrice = My flatmate (a woman)"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "Il faut que j'aille à la poste aujourd'hui = I have to go to the post office today"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "J'ai besoin d'aller à la poste cette semaine = I need to go to the post office this week"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "Il fallait que j'aille au supermarché avant qu'il ferme = I had to go to the supermarket before it closed"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "Il faudrait que j'achète une maison avant que les prix augmentent = I should buy a house before prices go up"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "Il aurait fallu que j'achète une maison avant que les prix augmentent = I should have bought a house before prices went up"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "En hiver, il faut chauffer la maison = In winter, you have to heat the house"
+      },
+      {
+        "added": "class-23-december",
+        "type": "note",
+        "text": "au milieu = in the middle"
+      },
+      {
         "added": "class-14-december",
         "type": "heading",
         "text": "14 December"
@@ -4479,5 +4614,50 @@ window.FN_FRENCH_VOCAB = [
   "id": "fr-102",
   "word": "prendre soin de (Ma mère voulait prendre soin de mon père.)",
   "en": "to take care of"
+  },
+  {
+  "id": "fr-103",
+  "word": "aveugle (Il est aveugle.)",
+  "en": "blind"
+  },
+  {
+  "id": "fr-104",
+  "word": "sourd (Il est un peu sourd.)",
+  "en": "deaf"
+  },
+  {
+  "id": "fr-105",
+  "word": "un puits (les puits)",
+  "en": "a well"
+  },
+  {
+  "id": "fr-106",
+  "word": "un trou",
+  "en": "a hole"
+  },
+  {
+  "id": "fr-107",
+  "word": "une charrette (les charrettes)",
+  "en": "a cart"
+  },
+  {
+  "id": "fr-108",
+  "word": "déçu, déçue (Elle était très déçue.)",
+  "en": "disappointed"
+  },
+  {
+  "id": "fr-109",
+  "word": "manquer à quelqu’un (L’atmosphère apaisée du Mexique me manque.)",
+  "en": "to be missed by someone (to miss)"
+  },
+  {
+  "id": "fr-110",
+  "word": "un colocataire, une colocataire (also une colocatrice)",
+  "en": "a flatmate"
+  },
+  {
+  "id": "fr-111",
+  "word": "au milieu (au milieu de la nuit)",
+  "en": "in the middle"
   }
 ];
